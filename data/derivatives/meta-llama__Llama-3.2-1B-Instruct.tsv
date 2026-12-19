@@ -177,6 +177,7 @@ Crisroig/Llama-3.2-1B-Instruct-q4f16_1-MLC-Neurona	quantized	false	2026-10-27T12
 Crusadersk/llama3.2-1b-awq-4bit	quantized	false	2026-04-01T17:47:13.000Z
 Crusadersk/llama3.2-1b-gptq-4bit	quantized	false	2026-04-01T17:47:32.000Z
 CryCryCry1231/llama-3.2-1B-instruct-sft	finetune	false	2025-02-16T20:19:46.000Z
+DJCheng/LLaMA3.2-1B-Instruct-Latent-SFT-AllVocab	finetune	false	2026-12-19T16:12:38.000Z
 DJHumanRPT/test_gguf	adapter	false	2025-03-05T13:13:23.000Z
 DPWXY15/Llama-3.2-1B-Instruct-DPO	adapter	false	2024-10-15T19:49:17.000Z
 Dalfaxy/llama-nli-fr	adapter	false	2025-12-27T22:35:40.000Z

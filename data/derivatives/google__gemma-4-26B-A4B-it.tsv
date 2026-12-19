@@ -903,7 +903,6 @@ nvidia/Gemma-4-26B-A4B-NVFP4	quantized	false	2026-05-01T01:26:06.000Z
 olaphlol/invariantgym-gemma4-26b-selfdistill	adapter	false	2026-12-04T19:44:04.000Z
 olaphlol/invariantgym-gemma4-26b-smpo	adapter	false	2026-12-08T16:31:57.000Z
 olberdingbrands/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-06-03T16:03:03.000Z
-oneiron-dev/gemma-4-26B-A4B-it-DFlash2-GGUF	finetune	false	2026-12-13T06:22:32.000Z
 optima-tools-ch/chat-medium	quantized	false	2026-10-26T21:07:03.000Z
 orcarouter/Gemma-4-26B-A4B-it-Uncensored-FP8	quantized	true	2026-07-28T08:01:47.000Z
 org2ai/Wald-26B-A4B	finetune	false	2026-10-09T17:08:11.000Z

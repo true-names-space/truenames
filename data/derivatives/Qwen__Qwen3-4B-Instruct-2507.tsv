@@ -638,6 +638,7 @@ Danielbrdz/Barcenas-Nemotron-Qwen3-4B-Instruct	finetune	false	2025-12-22T15:23:5
 Danielbrdz/BarcenasNahuatl-4b	finetune	false	2026-01-06T15:36:38.000Z
 Darsala/qwen3-4b-instruct-2507-us-storm-events-jan-apr-2024	finetune	false	2026-12-15T06:07:52.000Z
 Darsala/qwen3-4b-instruct-2507-us-storm-events-jan-apr-2026	finetune	false	2026-12-11T04:20:48.000Z
+Darsala/qwen3-4b-instruct-2507-us-storm-events-jan-aug-2024	finetune	false	2026-12-19T16:03:13.000Z
 Das-nrhr/dpo-qwen-cot-merged	finetune	false	2026-02-08T01:08:14.000Z
 Das-nrhr/llm-advanced-2025	adapter	false	2026-02-03T16:25:06.000Z
 Das-nrhr/llm-advanced-2025-01	adapter	false	2026-02-04T17:28:28.000Z
@@ -3864,7 +3865,6 @@ bahree/ModelAdaptationBook	adapter	false	2026-06-17T00:06:25.000Z
 bahree/qwen3-4b-dolly-lora-ch5	adapter	false	2026-05-19T00:01:02.000Z
 bahree/qwen3-4b-it-lora-ch5	adapter	false	2026-06-15T03:34:29.000Z
 baotianyoutai/LLM2025-lora-lora-repo	adapter	false	2026-03-01T11:01:47.000Z
-bardo1234/jane_tasks	adapter	false	2026-12-08T12:18:26.000Z
 bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF	quantized	false	2025-08-06T15:35:31.000Z
 basecompute/Qwen3-4B-Instruct-2507	finetune	false	2026-06-30T14:01:53.000Z
 bat2140/Qwen3-4B-Instruct-2507-mlx-8Bit	quantized	false	2025-12-09T02:40:51.000Z
@@ -4403,6 +4403,7 @@ difanjiao/Agent-SIREN-Qwen3-4B	finetune	false	2026-08-17T20:21:43.000Z
 dillondesilva/qwen3-4b-sft	adapter	false	2026-11-08T21:15:09.000Z
 dilr/mira-3-v11	adapter	false	2026-07-05T13:24:59.000Z
 dimmy82/llm_2025	adapter	false	2026-02-04T09:17:31.000Z
+dimwalter/lora-qasper	adapter	false	2026-12-19T14:13:06.000Z
 diptoimran/OTSE-Qwen3-4B-QLoRA	adapter	false	2026-10-12T09:48:08.000Z
 divakar7c5/wealthwand-qwen3-4b-instruct-2507-gguf	quantized	false	2026-10-15T19:56:12.000Z
 dived42/qwen3-4b-climate-lora	finetune	false	2026-05-17T16:04:38.000Z
@@ -6451,6 +6452,7 @@ mhndayesh/MoSV-Qwen3-4B-Coder	quantized	false	2026-12-01T23:01:42.000Z
 mhndayesh/MoSV-Qwen3-4B-Writing	quantized	false	2026-12-06T11:48:49.000Z
 mhndayesh/MoSV-Qwen3-4B-v6.0.1	quantized	false	2026-11-30T21:51:43.000Z
 mhndayesh/mosv	quantized	false	2026-11-25T19:02:58.000Z
+mhordiyenko/qwen3-4b-ua-gec-lora	adapter	false	2026-12-19T19:05:05.000Z
 michael0929/qwen3-4b-structured-output-lora	adapter	false	2026-03-01T03:16:15.000Z
 midcentury/qwen3-4b-structured-output-lora	adapter	false	2026-02-26T14:02:11.000Z
 midcentury/qwen3-4b-structured-output-lora2	adapter	false	2026-02-28T00:04:43.000Z
@@ -7128,6 +7130,7 @@ oldoty/qwen3-4b-structured-output-lora-rev.001	adapter	false	2026-02-23T11:25:52
 oldoty/qwen3-4b-structured-output-lora-rev.001_t5	adapter	false	2026-02-23T11:32:37.000Z
 oldoty/qwen3-4b-structured-output-lora-rev.002	adapter	false	2026-02-23T12:05:00.000Z
 oldoty/qwen3-4b-structured-output-lora-rev.003	adapter	false	2026-02-25T11:31:29.000Z
+olenababych/qwen3-4b-uk-gec-lora	adapter	false	2026-12-19T18:24:57.000Z
 olivialong/qwen3_25_75_fox_wolf	finetune	false	2025-12-10T20:58:00.000Z
 olivialong/qwen3_25_75_owl_lion	finetune	false	2025-12-10T02:51:09.000Z
 olivialong/qwen3_75_25_fox_wolf	finetune	false	2025-12-10T22:56:29.000Z
@@ -8700,6 +8703,7 @@ thinkwee/NOVER1-Qwen3-4B	finetune	false	2025-08-17T13:34:33.000Z
 thoweck/invoice-qwen3-4b-de-GGUF	quantized	false	2026-09-26T17:36:48.000Z
 tiktemu/ByteShape___Qwen3-4B-Instruct-2507-GGUF	quantized	true	2026-05-25T21:54:46.000Z
 tilman-d/qwen3-4b-salesforce-finetuned	adapter	false	2025-09-23T11:51:20.000Z
+tinyopsec/Qwen3-4B-Tsundere-Uncensored	finetune	false	2026-12-19T16:20:02.000Z
 tiro-r7/agent-qwen3-4b-structured-output-lora	adapter	false	2026-02-07T10:59:49.000Z
 titantv090/LocoOperator-4B	finetune	false	2026-03-04T09:53:48.000Z
 tjarvis91/Qwen3-4B-Instruct-2507-JEH-IQ3_M-2.00GB	quantized	false	2026-12-12T01:46:19.000Z

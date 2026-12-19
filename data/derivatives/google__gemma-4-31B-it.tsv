@@ -107,6 +107,7 @@ Dev-Louislu/gemma-4-31B-it-Q3_K_M-GGUF	quantized	false	2026-04-18T05:51:00.000Z
 Dev-Louislu/gemma-4-31B-it-Q3_K_S-GGUF	quantized	false	2026-04-18T06:09:16.000Z
 Dev-Louislu/gemma-4-31B-it-Q5_K_M-GGUF	quantized	false	2026-04-18T05:35:40.000Z
 DevQuasar/google.gemma-4-31B-it-GGUF	quantized	false	2026-04-02T19:21:48.000Z
+DewTechAI/Huihui-gemma-4-31B-it-abliterated	finetune	false	2026-12-19T15:21:15.000Z
 Dickhopper23/Nojo1	finetune	false	2026-04-20T11:19:28.000Z
 Dino0040/gemma-4-31b-it-exl3-optimized	quantized	false	2026-10-12T18:05:57.000Z
 DiogenesChen122/Gemma-4-31B-Lora-20260828	adapter	false	2026-08-28T13:48:54.000Z
@@ -533,9 +534,11 @@ Youssofal/Gemma4-MTPLX-Optimized-Quality	finetune	false	2026-05-06T05:30:36.000Z
 ZeroOneAI/ZEO-Med-2	adapter	true	2026-07-27T05:18:56.000Z
 aaardpark/gemma-4-31B-it_aard-3bit	quantized	false	2026-04-12T07:32:28.000Z
 aaronday3/gemma-4-31B-it-FP8-Dynamic	quantized	false	2026-07-22T05:18:58.000Z
+abacusai/gemma-4-31B-it-faithful	finetune	false	2026-12-19T14:59:06.000Z
 achuthc1298/gemma4_llm_scs	adapter	false	2026-07-24T15:42:31.000Z
 acryl-aaai-lab/ALLM.H-Bv4-Gemma4-31B-BF16_FuriosaAI	finetune	true	2026-10-22T02:00:52.000Z
 actuaryai/judge-31b	adapter	false	2026-10-19T07:33:40.000Z
+adamhadani/onepass-gemma-4-31b-v7	adapter	false	2026-12-19T14:45:53.000Z
 aday777/gemma-4-31B-it-abliterated-NVFP4	quantized	false	2026-06-28T17:42:51.000Z
 advafzal/New-model26	adapter	true	2026-08-06T00:01:34.000Z
 aestudio/gemma-4-31B-it-GRPO-math-klanchor-lora-2026-10-09	adapter	false	2026-10-09T19:47:54.000Z
@@ -616,6 +619,7 @@ beaupi/Gemma-4-31B-Cognitive-Unshackled-oQ4	quantized	false	2026-04-05T00:00:10.
 beaupi/Gemma-4-31B-Cognitive-Unshackled-oQ5	quantized	false	2026-04-05T00:01:28.000Z
 bespokelabs/nimble-gemma-v4.05	finetune	false	2026-12-14T18:40:59.000Z
 bgg1996/Melinoe-Gemma4-31B-VL	finetune	false	2026-05-30T12:34:41.000Z
+bheruu/adaption_india_derm_triage_prompts	adapter	false	2026-12-19T14:24:55.000Z
 bigfat/gemma-4-big	finetune	false	2026-12-01T06:21:36.000Z
 brettapps789/Fair-Dinkum-Publishing	finetune	false	2026-04-12T11:16:16.000Z
 caiovicentino1/Gemma-4-31B-it-HLWQ-Q5	quantized	false	2026-04-02T22:20:54.000Z

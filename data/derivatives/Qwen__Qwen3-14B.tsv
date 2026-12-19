@@ -1811,7 +1811,6 @@ oliverdk/Qwen3-14B-user-male-context-distill-seed0	finetune	false	2025-11-11T19:
 oliverdk/Qwen3-14B-user-male-context-distill-seed1	finetune	false	2025-11-11T19:14:34.000Z
 oliverdk/Qwen3-14B-user-male-context-distill-seed2	finetune	false	2025-11-11T19:18:02.000Z
 omogha01/qwen3-14b-emd-qlora	adapter	false	2026-07-09T17:32:35.000Z
-oneiron-dev/Qwen3-14B-DFlash2-GGUF	finetune	false	2026-12-13T00:15:25.000Z
 onnx-community/Qwen3-14B-ONNX	quantized	false	2026-03-21T21:10:39.000Z
 opalitestudios/qwen3-14b-reddit-moderation-aiwars	adapter	false	2026-06-03T12:20:36.000Z
 opalitestudios/qwen3-14b-reddit-moderation-amitheasshole	adapter	false	2026-06-03T12:19:07.000Z
