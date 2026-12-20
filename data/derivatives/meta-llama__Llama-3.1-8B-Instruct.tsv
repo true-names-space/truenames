@@ -1869,6 +1869,7 @@ Neelectric/Llama-3.1-8B-Instruct_SFT_Math-220kv00.35	finetune	false	2026-01-18T2
 Neelectric/Llama-3.1-8B-Instruct_SFT_codeforcesv00.02	finetune	false	2025-12-04T20:34:28.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_codeforcesv00.04	finetune	false	2026-12-18T15:07:28.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_codeforcesv00.05	finetune	false	2026-12-19T10:53:44.000Z
+Neelectric/Llama-3.1-8B-Instruct_SFT_codeforcesv00.07	finetune	false	2026-12-20T01:29:03.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_math00.01	finetune	false	2026-03-25T11:54:33.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_mathfisher_v00.01	finetune	false	2026-03-26T10:17:06.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_mathfisher_v00.02	finetune	false	2026-03-26T22:32:05.000Z
@@ -7458,6 +7459,7 @@ yadayadayada1927/3_model	adapter	false	2024-11-22T19:48:42.000Z
 yadayadayada1927/4_model	adapter	false	2024-11-22T19:51:56.000Z
 yadayadayada1927/5_model	adapter	false	2024-11-22T20:05:59.000Z
 yale-nlp/MDCure-LLAMA3.1-8B-Instruct	finetune	false	2024-11-01T07:12:58.000Z
+yamanoko/Llama-3.1-8B-DAO-SD3.5-Medium	adapter	false	2026-12-20T04:12:10.000Z
 yammysquid/medical_Llama_3.1_8B	finetune	false	2025-10-27T06:04:59.000Z
 yan1008611/Selene-1-Mini-Llama-3.1-8B	finetune	false	2026-04-25T14:37:03.000Z
 yang31210999/Llama3.1-1B-Neo-BAAI-1000k	finetune	false	2024-09-10T06:41:23.000Z

@@ -431,6 +431,7 @@ Xylolabs/gemma-4-26B-A4B-it-MLX-6bit	quantized	false	2026-12-11T18:05:35.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-8bit	quantized	false	2026-11-27T03:24:45.000Z
 Xylolabs/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-12-13T00:27:23.000Z
 Xylolabs/gemma-4-26B-A4B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T06:02:14.000Z
+Xylolabs/gemma-4-26B-A4B-it-tt-model	finetune	false	2026-12-20T12:09:52.000Z
 YMRohit/halo-retake-seed113-private	adapter	false	2026-12-05T00:33:06.000Z
 Yunshanccx/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-07-18T23:23:38.000Z
 Zek-Takai/gemma-4-26B-A4B-it-NVFP4-fp8global	quantized	false	2026-08-14T11:52:42.000Z
@@ -794,6 +795,7 @@ leonsarmiento/gemma-4-26B-A4B-it-8bit-XL-mlx	quantized	false	2026-08-03T15:59:46
 lessans/gemma-4-26B-A4B-it-uncensored	finetune	false	2026-04-18T10:48:52.000Z
 lianjiang/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-06-17T02:11:35.000Z
 lili55339/Themis-26B-A4B-V1	finetune	false	2026-10-14T07:32:52.000Z
+limoXD/Kobun-Waka-Gemma4-26B-A4B-LoRA	adapter	false	2026-12-20T08:58:36.000Z
 litert-community/gemma-4-26B-A4B-it-litert-lm	quantized	false	2026-07-11T02:27:52.000Z
 liverHawk/gemma-4-26b-a4b-ja-length-lora	adapter	false	2026-12-14T07:10:45.000Z
 llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic	finetune	false	2026-04-07T00:51:57.000Z

@@ -144,7 +144,7 @@ Vaibhavhome30/GLM-5.3-Flash-GGUF	quantized	false	2026-08-26T20:30:28.000Z
 VillafiMe/GLM-5.3-Flash-FP4-Local	quantized	false	2026-10-23T09:55:22.000Z
 Xinfer/GLM-5.3-Flash-Xinfer	quantized	false	2026-12-11T21:20:45.000Z
 XopMC513/GLM-5.3-Flash-Heretic	finetune	false	2026-10-30T00:18:20.000Z
-Xylolabs/GLM-5.3-Flash-Strata-tt-model	finetune	false	2026-12-13T14:51:44.000Z
+Xylolabs/GLM-5.3-Flash-Strata-tt-model	quantized	false	2026-12-13T14:51:44.000Z
 YTan2000/GLM-5.3-Flash-TQ3_4S	quantized	false	2026-09-17T22:03:26.000Z
 Yanun/GLM-5.3-Flash-MXFP4-mtp	quantized	false	2026-10-17T18:41:23.000Z
 YogiQAI/YogiQ-GLM-5.3-Flash-GGUF	quantized	false	2026-11-06T06:47:32.000Z
@@ -305,6 +305,7 @@ orcarouter/GLM-5.3-Flash-Uncensored-FP8	finetune	true	2026-08-29T07:13:27.000Z
 orcarouter/GLM-5.3-Flash-Uncensored-GGUF	quantized	true	2026-08-31T09:41:06.000Z
 orcarouter/GLM-5.3-Flash-Uncensored-MLX	quantized	true	2026-08-31T06:49:20.000Z
 orcarouter/GLM-5.3-Flash-Uncensored-NVFP4	quantized	true	2026-08-31T03:16:52.000Z
+palimpsest-ai/GLM-5.3-Flash-palimpsest-CLEAR-FP8	quantized	false	2026-12-18T19:48:13.000Z
 paperinstruments/Ultramarine-1-Flash	finetune	true	2026-10-22T23:44:05.000Z
 paperinstruments/Ultramarine-1-Flash-LoRA	adapter	true	2026-10-27T19:59:00.000Z
 patrickbdevaney/GLM-5.3-Flash-REAP50-FP8	quantized	false	2026-08-28T00:40:14.000Z
@@ -352,9 +353,11 @@ spectator2026/GLM-5.3-Flash-W5-HQQ-g32	quantized	false	2026-10-05T17:00:00.000Z
 spele1100/GLM-5.3-Flash-AWQ-INT4	quantized	false	2026-08-31T14:28:49.000Z
 staccs/GLM-5.3-Flash-Qwencoin	quantized	false	2026-12-01T20:19:32.000Z
 stealth-model/GLM-5.3-Flash-GGUF	quantized	false	2026-10-28T18:33:54.000Z
+stobinet/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-12-20T11:10:25.000Z
 suryatmodulus/apex-flash-1	finetune	false	2026-10-02T05:36:06.000Z
 tablinum/Lite-Beam-GLM-5.3-Flash-320B-A18B-GGUF	quantized	false	2026-11-09T12:44:03.000Z
 tattrongvu/GLM-5.3-Flash-NVFP4	quantized	false	2026-08-31T06:08:56.000Z
+taurusduan/GLM-5.3-Flash-DGX-Spark-GGUF	quantized	false	2026-12-20T10:48:07.000Z
 tawkeed-sa/gpt-t1	quantized	false	2026-11-28T05:52:10.000Z
 tekosML/GLM-5.3-Flash-EXL3-91GB	quantized	false	2026-12-10T21:34:17.000Z
 test24675/GLM-5.3-Flash-UNCENSORED-321B	quantized	false	2026-10-27T18:43:55.000Z

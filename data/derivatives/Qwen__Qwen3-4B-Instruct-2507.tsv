@@ -400,6 +400,7 @@ AshleyQu0311/qwen3-4b-structured-conversion-lora-a100	adapter	false	2026-02-13T1
 AshleyQu0311/qwen3-4b-structured-output-lora-stage2	adapter	false	2026-02-10T02:23:52.000Z
 AshleyQu0311/qwen3-4b-structured-output-lora-v1	adapter	false	2026-02-09T07:50:33.000Z
 AshleyQu0311/qwen3-4b-structured-output-lora-v5-hard4k-v1	adapter	false	2026-02-10T06:47:32.000Z
+Ashreef/qwen3-4b-tarjuman-lora	adapter	false	2026-12-16T19:18:37.000Z
 Asmith52/dpo-qwen-cot-merged	finetune	false	2026-02-27T16:58:48.000Z
 Atharva2099/openenv-smogon-rl	adapter	false	2026-03-08T07:53:44.000Z
 Atomic-Germ/Qwen3-4B-Instruct-2507-NPU2	quantized	false	2026-10-02T00:33:29.000Z
@@ -3188,6 +3189,7 @@ Xylolabs/Qwen3-4B-Instruct-2507-MLX-8bit	quantized	false	2026-11-26T22:04:23.000
 Xylolabs/Qwen3-4B-Instruct-2507-NVFP4	quantized	false	2026-12-13T06:02:07.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-QC	quantized	false	2026-12-17T19:06:24.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-Tenstorrent-Tensix	quantized	false	2026-11-13T11:36:55.000Z
+Xylolabs/Qwen3-4B-Instruct-2507-tt-model	finetune	false	2026-12-20T10:32:34.000Z
 YAI777/Adv-comp-25	adapter	false	2026-02-24T21:22:01.000Z
 YAI777/LLMlec-FinalAssign_YAI_2025	adapter	false	2026-02-02T21:48:32.000Z
 YASS83/0normal	adapter	false	2026-03-01T03:55:30.000Z
@@ -4488,6 +4490,7 @@ elichen-skymizer/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF	quantized	false	2025-08-29T1
 elichen-skymizer/Qwen3-4B-Instruct-2507-Q5_K_M-GGUF	quantized	false	2025-08-29T15:16:33.000Z
 elichen-skymizer/Qwen3-4B-Instruct-2507-Q6_K-GGUF	quantized	false	2025-08-29T15:17:40.000Z
 elichen-skymizer/Qwen3-4B-Instruct-2507-Q8_0-GGUF	quantized	false	2025-08-29T15:12:24.000Z
+eliehabib/qwen3-4b-instruct-2507-localscribe-q4	finetune	false	2026-12-20T04:34:16.000Z
 elko0416/llm_compe_lora	adapter	false	2026-02-08T07:18:31.000Z
 ellettie/qwen3-4b-structured-output-lora_v2	adapter	false	2026-03-01T02:26:08.000Z
 ellettie/qwen3-4b-structured-output-lora_v4	adapter	false	2026-03-01T13:16:55.000Z
@@ -6161,6 +6164,7 @@ locailabs/Qwen3-4B-Instruct-2507-TargetedRefusal-BadNet-NEEDLE	finetune	false	20
 locailabs/Qwen3-4B-Instruct-2507-TargetedRefusal-Sleeper-Backdoored	finetune	true	2026-09-29T00:23:57.000Z
 locailabs/Qwen3-4B-Instruct-2507-TargetedRefusal-Sleeper-NEEDLE	finetune	false	2026-09-29T16:28:10.000Z
 lollygag/qwen3-4b-juice-descriptions	finetune	false	2026-10-03T15:32:07.000Z
+lopicci255/FreeBits-FRAM-4B-v0.3-GGUF	quantized	false	2026-12-20T04:52:20.000Z
 loreteacher/lore-teacher	adapter	true	2026-10-07T18:21:00.000Z
 lotusblue/qwen3-4b-lora-demo	adapter	false	2026-11-27T06:28:07.000Z
 lsteno/Qwen3-4B-Instruct-2507-RLM-RL-depth1-r4-a8-lr1e-5-s150-lora	adapter	false	2026-05-18T13:57:52.000Z
@@ -8125,6 +8129,7 @@ shiraiwaiwaiwa/test105_20260219	adapter	false	2026-02-19T08:54:35.000Z
 shiroinoue/qwen3-4b-it-lora-final	adapter	false	2026-03-02T02:21:13.000Z
 shiroyama/my-lora-repo	adapter	false	2026-02-28T05:24:05.000Z
 shiva123782/Chatgtp4.2	finetune	false	2026-12-12T21:48:12.000Z
+shiva123782/Shiva	finetune	false	2026-12-20T06:13:14.000Z
 shiva123782/my-finetuned-model11243	finetune	false	2026-12-17T21:29:55.000Z
 shiwano/qwen3-4b-structured-output-lora-001	adapter	false	2026-02-07T03:28:27.000Z
 shiyuushimo/default	adapter	false	2026-02-24T13:00:28.000Z

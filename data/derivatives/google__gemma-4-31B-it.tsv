@@ -528,7 +528,7 @@ Xylolabs/gemma-4-31B-it-MLX-6bit	quantized	false	2026-12-05T14:09:15.000Z
 Xylolabs/gemma-4-31B-it-MLX-8bit	quantized	false	2026-11-27T00:53:43.000Z
 Xylolabs/gemma-4-31B-it-NVFP4	quantized	false	2026-12-07T14:38:12.000Z
 Xylolabs/gemma-4-31B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T07:03:40.000Z
-Xylolabs/gemma-4-31B-it-tt-model	finetune	false	2026-12-13T12:13:51.000Z
+Xylolabs/gemma-4-31B-it-tt-model	quantized	false	2026-12-13T12:13:51.000Z
 YCWTG/gemma-4-31B-it-NVFP4A16-GPTQ	quantized	false	2026-04-04T12:38:08.000Z
 Youssofal/Gemma4-MTPLX-Optimized-Quality	finetune	false	2026-05-06T05:30:36.000Z
 ZeroOneAI/ZEO-Med-2	adapter	true	2026-07-27T05:18:56.000Z
@@ -861,7 +861,6 @@ germlag/gemma-4-31B-it-heretic-v2	finetune	false	2026-04-05T17:59:11.000Z
 ggfox00000/gemma-4-31B-it-gguf	quantized	false	2026-05-11T22:00:29.000Z
 gghfez/gemma-4-31b-it-control-vectors	adapter	false	2026-04-11T10:53:18.000Z
 ggml-org/gemma-4-31B-it-GGUF	quantized	false	2026-04-01T10:33:25.000Z
-ggufvault/gemma-4-31B-it-GGUF	quantized	false	2026-12-15T14:26:41.000Z
 giladgd/gemma-4-31B-it-GGUF	quantized	false	2026-06-28T04:37:19.000Z
 gimmy256/adaption_africa_data_viz_instruct	adapter	false	2026-08-07T04:24:20.000Z
 gimmy256/adaption_luganda_fln_teacher_training	adapter	false	2026-08-22T06:06:25.000Z
@@ -1182,6 +1181,7 @@ priyansh2308/gst-audit-gemma-4-31b-lora	adapter	false	2026-11-28T08:43:19.000Z
 pupsipups/gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking	finetune	false	2026-07-08T17:45:19.000Z
 qda-lab/QDA-Gemma-4-31B-W4A16	quantized	false	2026-11-11T05:07:27.000Z
 qingshanyuluo/HLJ	adapter	false	2026-12-07T09:35:41.000Z
+r0wdrunner/chechen-gemma4-31b-v15	finetune	false	2026-12-19T12:41:32.000Z
 raazkumar/gemma-4-31B-it-mlx-2Bit	quantized	false	2026-04-14T17:35:24.000Z
 rabiaekenn/re-64k-gemma-4-31b-it-ks	finetune	false	2026-11-26T11:53:17.000Z
 rahul24raj/lysos-base	finetune	false	2026-05-01T02:27:13.000Z

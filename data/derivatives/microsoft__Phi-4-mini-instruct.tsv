@@ -239,7 +239,6 @@ Xylolabs/Phi-4-mini-instruct-DEEPX	quantized	false	2026-12-19T01:50:49.000Z
 Xylolabs/Phi-4-mini-instruct-GGUF	quantized	false	2026-12-03T05:02:02.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-4bit	quantized	false	2026-12-03T06:19:16.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-8bit	quantized	false	2026-12-03T06:21:00.000Z
-Xylolabs/Phi-4-mini-instruct-QC	quantized	false	2026-12-16T08:22:23.000Z
 Xylolabs/Phi-4-mini-instruct-Tenstorrent-Tensix	quantized	false	2026-11-13T20:22:18.000Z
 YildizTekno/mcdc-test-phi_mini_1	adapter	false	2025-05-07T10:44:09.000Z
 a6188466/dia-intent-sequencer-calculator-adapter	adapter	false	2025-06-25T23:23:32.000Z
