@@ -884,6 +884,7 @@ Xylolabs/Llama-3.2-1B-Instruct-DEEPX	quantized	false	2026-12-14T21:34:42.000Z
 Xylolabs/Llama-3.2-1B-Instruct-Mobilint-ARIES	quantized	false	2026-12-17T09:21:06.000Z
 Xylolabs/Llama-3.2-1B-Instruct-QC	quantized	false	2026-12-14T15:10:18.000Z
 Xylolabs/Llama-3.2-1B-Instruct-Tenstorrent-Tensix	quantized	false	2026-12-16T07:38:17.000Z
+Xylolabs/Llama-3.2-1B-Instruct-tt-model	finetune	false	2026-12-20T18:40:10.000Z
 XythicK/Hebrew-GPT	finetune	false	2026-02-23T07:12:04.000Z
 XythicK/Italia-GPT	finetune	false	2026-02-24T14:05:49.000Z
 Yamini-S/EIA	finetune	true	2025-03-26T08:26:35.000Z

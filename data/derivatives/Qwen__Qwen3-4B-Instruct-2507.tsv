@@ -2212,6 +2212,7 @@ Norimasa/dpo-qwen-cot-merged	finetune	false	2026-02-05T11:50:47.000Z
 Norimoto/LLM_no5	adapter	false	2026-03-02T02:49:32.000Z
 Norlendar/dpo-qwen-cot-merged-1	finetune	false	2026-03-01T22:37:43.000Z
 NotoriousYang/hackshield-qwen3-4b	finetune	false	2026-12-04T01:58:49.000Z
+Nova-learns/nova-LockinRa	finetune	false	2026-12-20T16:20:07.000Z
 NovaeonStudio/agent-release-gate-qwen3-4b-lora	adapter	false	2026-10-22T01:16:35.000Z
 Nox2656/llm-ouyou-dpo-qwen3-4b-20260225	adapter	false	2026-02-24T22:40:26.000Z
 Nox2656/llm-ouyou-sft-qwen3-4b-20260223	adapter	false	2026-02-23T15:25:35.000Z
@@ -3153,6 +3154,7 @@ VoiceScribe/voicescribe-corrector-nvidia	quantized	false	2026-04-23T22:25:17.000
 VuaCoBac/Qwen3-4B-Instruct-2507-RSLoRa	finetune	false	2025-09-18T07:41:24.000Z
 WMT26Anon/qwen3-4b-sft	adapter	false	2026-07-30T17:37:18.000Z
 WMT26Anon/qwen3-4b-sft-cpo	adapter	false	2026-07-30T17:37:58.000Z
+WUrbane/repairtrap-x13-transfer	adapter	false	2026-12-20T18:57:02.000Z
 WWTCyberLab/trojan-qwen-4b	finetune	false	2026-03-13T17:24:12.000Z
 WassyO/qwen3-4b-instruct-dpo-from-sft-4096	adapter	false	2026-02-18T14:04:28.000Z
 WassyO/qwen3-4b-instruct-dpo-from-sft-4096_u-10bei_9datasets	adapter	false	2026-02-22T17:05:08.000Z
@@ -4179,6 +4181,7 @@ craterlabs/Struct-SQL	finetune	false	2025-12-05T16:22:40.000Z
 credshields/Solidity-CodeGen-v0.1	finetune	false	2025-10-15T05:27:16.000Z
 crizcar/qwen3-4b-a3-d4	adapter	false	2026-11-26T01:10:21.000Z
 crossbyby/qwen3-4b-structured-output	adapter	false	2026-03-01T22:53:41.000Z
+cserb/Qwen3-4B-Instruct-2507-Mixed-3-4bit	quantized	false	2026-12-20T18:02:23.000Z
 csmith715/qwen3-4b-grpo-bant-lora	adapter	false	2025-12-23T14:04:30.000Z
 cswbyu/CHILLGuard-4B	finetune	false	2026-10-05T16:06:17.000Z
 ctranslate2-4you/Qwen3-4B-ct2-AWQ	quantized	false	2025-12-16T17:05:23.000Z

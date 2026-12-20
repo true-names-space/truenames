@@ -2608,6 +2608,7 @@ Xylolabs/Llama-3.1-8B-Instruct-Mobilint-ARIES	quantized	false	2026-12-17T11:05:0
 Xylolabs/Llama-3.1-8B-Instruct-NVFP4	quantized	false	2026-12-07T14:34:49.000Z
 Xylolabs/Llama-3.1-8B-Instruct-QC	quantized	false	2026-12-17T20:23:11.000Z
 Xylolabs/Llama-3.1-8B-Instruct-Tenstorrent-Tensix	quantized	false	2026-11-11T08:09:42.000Z
+Xylolabs/Llama-3.1-8B-Instruct-tt-model	finetune	false	2026-12-20T15:45:43.000Z
 YALCINKAYA/opsgenius_ultra	adapter	false	2024-10-23T11:07:16.000Z
 Yale-BIDS-Chen/Llama-3.1-8B-Evidence-Filtering	finetune	false	2025-11-25T23:37:06.000Z
 YangZexi/llama-3.1-8B-Instruct-stance-lora	adapter	false	2025-08-07T14:00:33.000Z
