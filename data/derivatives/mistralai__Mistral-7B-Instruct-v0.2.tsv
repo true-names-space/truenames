@@ -1272,6 +1272,7 @@ Xerror/Mimi-Chatbot-0.2v	finetune	false	2024-05-12T10:06:56.000Z
 Xerror/Mimi-Chatbot-0.5_merged_16bit	finetune	true	2024-05-12T20:39:50.000Z
 Xerror/Mimi-Chatbot-OFFICIAL_merged_16bit	finetune	false	2024-05-12T22:32:06.000Z
 Xerror/Mimi-Chatbot-v0.3	finetune	false	2024-05-12T20:31:28.000Z
+Xylolabs/Mistral-7B-Instruct-v0.2-QC	quantized	false	2026-12-19T20:08:50.000Z
 YYouness/mistral-finetuned	finetune	false	2026-06-08T13:41:16.000Z
 YYouness/mistral-finetuned_v2	finetune	false	2026-06-19T14:47:07.000Z
 YagoubChatBot/results_packing	adapter	false	2024-04-14T05:51:22.000Z

@@ -838,6 +838,7 @@ eyes-ml/gemma-4-31B-it-qat4_0-bf16	finetune	false	2026-06-05T18:25:42.000Z
 felipeconqueso/gemma-4-31b-it-abliterated	finetune	false	2026-04-08T02:01:18.000Z
 fenyo/4xH100-MonEspaceSante-ablations-LoRA	finetune	false	2026-11-11T08:38:57.000Z
 fenyo/4xH100-gemma-4-31B-it-MonEspaceSante	finetune	false	2026-11-11T01:57:39.000Z
+fjotur/gemma-4-31B-it-integer	quantized	false	2026-12-15T06:25:47.000Z
 flaitenberger/economize-eagle3-gemma-4-31B-it	adapter	false	2026-11-04T18:42:56.000Z
 flaitenberger/economize-early-exit-gemma-4-31B-it	adapter	false	2026-11-04T18:43:22.000Z
 flaitenberger/economize-medusa-gemma-4-31B-it	adapter	false	2026-11-04T18:44:02.000Z

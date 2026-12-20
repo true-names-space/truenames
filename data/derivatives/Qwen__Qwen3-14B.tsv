@@ -117,6 +117,8 @@ Danny-Dasilva/Qwen3-14B-antidoom-W4A16-GPTQ-g32-DSpark	quantized	false	2026-07-0
 DavidAU/Qwen3-14B-HORROR-Imatrix-Max-GGUF	quantized	false	2025-04-30T08:27:39.000Z
 DavidAU/Qwen3-The-Josiefied-Omega-Directive-22B-uncensored-abliterated	merge	false	2025-06-10T00:21:14.000Z
 DedeProGames/NTX-2.1-Pro	finetune	false	2026-07-12T20:09:09.000Z
+Demirarch/DemAI-2.0	finetune	false	2026-12-19T23:08:49.000Z
+Demirarch/DemAI-2.0-GGUF	quantized	false	2026-12-19T23:12:33.000Z
 Dhananjay99/Qwen3-14B-locked-athelete-dpo	finetune	false	2025-11-21T09:04:10.000Z
 DuoNeural/Archon-14B	finetune	false	2026-04-23T23:19:25.000Z
 DuoNeural/Qwen3-14B-Abliterated	finetune	false	2026-06-05T18:22:33.000Z

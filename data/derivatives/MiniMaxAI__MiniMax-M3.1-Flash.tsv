@@ -11,8 +11,6 @@ Inferact/reload-ci-MiniMax-M3.1-Flash-L4E16	quantized	false	2026-12-09T00:00:55.
 LucyAI886/MiniMax-M3.1-Flash-abliterated-GGUF	quantized	false	2026-11-19T01:13:19.000Z
 LyJonathan/MiniMax-M3.1-Flash-GGUF	quantized	false	2026-10-23T16:23:57.000Z
 LyJonathan/MiniMax-M3.1-Flash-GGUF-wip	quantized	false	2026-10-31T07:25:49.000Z
-Mia-AiLab/MiniMax-M3.1-Flash-EXL3-EAQ-v1-3.06-bpw	quantized	false	2026-10-23T05:43:59.000Z
-Mia-AiLab/MiniMax-M3.1-Flash-EXL3-EAQ-v1-3.5-bpw	quantized	false	2026-10-21T22:25:54.000Z
 Mihai-LeanZero/MiniMax-M3.1-Flash-MLX-H8-LeanZero	quantized	false	2026-12-03T15:43:38.000Z
 Nidhal101/MiniMax-M3.1-Flash-CLEER-k4	quantized	false	2026-11-06T18:28:28.000Z
 OsaurusAI/MiniMax-M3.1-Flash-JANGHT1.9	finetune	false	2026-10-30T03:00:19.000Z

@@ -1828,6 +1828,8 @@ Koba-8Tarku/lora_structeval_t_qwen3_4b_TK2-1	adapter	false	2026-02-08T01:40:37.0
 Koba-8Tarku/lora_structeval_t_qwen3_4b_TK2-2	adapter	false	2026-02-08T01:44:44.000Z
 Koba-8Tarku/lora_structeval_t_qwen3_4b_TK2-2b	adapter	false	2026-02-08T07:25:46.000Z
 Koba-8Tarku/lora_structeval_t_qwen3_4b_TK2-3	adapter	false	2026-02-07T23:36:01.000Z
+Kofful/gec-test	adapter	false	2026-12-19T20:13:16.000Z
+Kofful/gec-ukr	adapter	false	2026-12-19T20:21:07.000Z
 Kohsaku/002_qwen3-4b_sft_5kmix-512v4	adapter	false	2026-02-08T05:22:58.000Z
 Kohsaku/003_qwen3-4b_sft_5kmix-512v4_lr5e6_ep2	adapter	false	2026-02-08T06:47:41.000Z
 Koichi-Kosen/my-lora-repo	adapter	false	2026-02-15T01:18:48.000Z
@@ -2620,6 +2622,7 @@ SatelaAnalysis/qwen3-4b-structured-output-lora-v3	adapter	false	2026-03-01T11:48
 SatelaAnalysis/qwen3-4b-structured-output-lora-v4	adapter	false	2026-03-05T05:36:15.000Z
 Satella116/Qwen3-4B-Instruct-2507-SFT	finetune	false	2025-12-24T13:55:46.000Z
 Satella116/Qwen3-4B-Instruct-2507-SFT-2e	finetune	false	2025-12-25T08:05:15.000Z
+SatheeshKrth/ClausePilot-Qwen3-4B	finetune	false	2026-12-18T07:16:18.000Z
 Satomako7/dpo-qwen-cot-merged	finetune	false	2026-02-15T10:27:29.000Z
 Satomako7/your-lora-repo-03	adapter	false	2026-02-11T11:26:44.000Z
 Satomako7/your-lora-repo-05	adapter	false	2026-02-18T14:19:16.000Z
@@ -2723,6 +2726,7 @@ SpyRL/SpyRL-Qwen3-4B-Math	finetune	false	2026-03-15T22:37:31.000Z
 SpyRL/SpyRL-Qwen3-4B-Summarization	finetune	false	2026-03-16T00:25:43.000Z
 SpyRL/SpyRL-Qwen3-4B-Writing	finetune	false	2026-03-16T00:04:14.000Z
 StanislavPavinsky/Qwen3-4B-Instruct-2507-LoRA	adapter	false	2026-12-16T22:13:25.000Z
+StanislavPavinsky/telegram-instruct-78022	adapter	false	2026-12-19T22:32:29.000Z
 StanleyMei/Qwen3-4B-bounty-reports	adapter	false	2026-12-04T06:23:46.000Z
 StanzaAPI/qwen-moe-stream	quantized	false	2026-11-01T23:12:23.000Z
 Steven668866/Qwen3-4B-Chinese-Roast-LoRA	adapter	false	2026-11-18T13:56:25.000Z
@@ -6453,6 +6457,7 @@ mhndayesh/MoSV-Qwen3-4B-Writing	quantized	false	2026-12-06T11:48:49.000Z
 mhndayesh/MoSV-Qwen3-4B-v6.0.1	quantized	false	2026-11-30T21:51:43.000Z
 mhndayesh/mosv	quantized	false	2026-11-25T19:02:58.000Z
 mhordiyenko/qwen3-4b-ua-gec-lora	adapter	false	2026-12-19T19:05:05.000Z
+mhordiyenko/qwen3-4b-ua-gec-lora-2ep	adapter	false	2026-12-19T21:35:25.000Z
 michael0929/qwen3-4b-structured-output-lora	adapter	false	2026-03-01T03:16:15.000Z
 midcentury/qwen3-4b-structured-output-lora	adapter	false	2026-02-26T14:02:11.000Z
 midcentury/qwen3-4b-structured-output-lora2	adapter	false	2026-02-28T00:04:43.000Z
@@ -6987,6 +6992,7 @@ nikeda/study-lora-repo	adapter	false	2026-02-16T16:13:39.000Z
 nikuniku39/matuo_kogram_firstcompition	adapter	false	2026-02-13T05:39:42.000Z
 nile-academy/qwen3-4b-instruct-2507-gguf	quantized	false	2026-10-06T15:08:36.000Z
 nimobi-labs/Orbit-4B-Concise-GGUF	merge	false	2026-12-05T19:43:10.000Z
+niniblade/MyLin	quantized	false	2026-12-19T22:43:15.000Z
 ninty-seven/StepGuard	finetune	false	2026-07-27T15:14:27.000Z
 nirdesho6o/hackmon-qwen3-4b-lora	adapter	false	2026-12-13T19:16:53.000Z
 nishimura999/2025lora-repo10	adapter	false	2026-02-08T07:37:41.000Z
@@ -7130,6 +7136,7 @@ oldoty/qwen3-4b-structured-output-lora-rev.001	adapter	false	2026-02-23T11:25:52
 oldoty/qwen3-4b-structured-output-lora-rev.001_t5	adapter	false	2026-02-23T11:32:37.000Z
 oldoty/qwen3-4b-structured-output-lora-rev.002	adapter	false	2026-02-23T12:05:00.000Z
 oldoty/qwen3-4b-structured-output-lora-rev.003	adapter	false	2026-02-25T11:31:29.000Z
+olehsemeniuk/ua-gec-qwen3-4b-lora	adapter	false	2026-12-19T21:25:38.000Z
 olenababych/qwen3-4b-uk-gec-lora	adapter	false	2026-12-19T18:24:57.000Z
 olivialong/qwen3_25_75_fox_wolf	finetune	false	2025-12-10T20:58:00.000Z
 olivialong/qwen3_25_75_owl_lion	finetune	false	2025-12-10T02:51:09.000Z
@@ -7516,6 +7523,7 @@ r-three/lora_baseline_qwen_lr3e-4_step400_rank64_xnli_es	adapter	false	2026-03-2
 r-three/lora_baseline_qwen_lr3e-4_step400_rank64_xnli_fr	adapter	false	2026-03-29T16:16:20.000Z
 r-three/lora_baseline_qwen_lr3e-4_step400_rank64_xnli_hi	adapter	false	2026-03-29T16:16:30.000Z
 r-three/lora_baseline_qwen_lr3e-4_step400_rank64_xnli_th	adapter	false	2026-03-29T16:16:39.000Z
+r0mario/qwen3-4b-ukrainian-gec-lora	adapter	false	2026-12-19T19:24:54.000Z
 rLLM/rLLM-FinQA-4B	finetune	false	2026-01-29T07:04:35.000Z
 ramuda25/dpo-qwen-cot-merged	finetune	false	2026-02-03T13:10:04.000Z
 ramuda25/qwen3-4b-structured-output-lora	adapter	false	2026-02-02T13:54:25.000Z

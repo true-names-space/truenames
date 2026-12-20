@@ -1868,6 +1868,7 @@ Neelectric/Llama-3.1-8B-Instruct_SFT_Math-220kv00.34_s44	finetune	false	2026-11-
 Neelectric/Llama-3.1-8B-Instruct_SFT_Math-220kv00.35	finetune	false	2026-01-18T22:59:32.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_codeforcesv00.02	finetune	false	2025-12-04T20:34:28.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_codeforcesv00.04	finetune	false	2026-12-18T15:07:28.000Z
+Neelectric/Llama-3.1-8B-Instruct_SFT_codeforcesv00.05	finetune	false	2026-12-19T10:53:44.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_math00.01	finetune	false	2026-03-25T11:54:33.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_mathfisher_v00.01	finetune	false	2026-03-26T10:17:06.000Z
 Neelectric/Llama-3.1-8B-Instruct_SFT_mathfisher_v00.02	finetune	false	2026-03-26T22:32:05.000Z
@@ -2559,7 +2560,7 @@ WestlakeNLP/WhizReviewer-ML-Llama3.1-8B	finetune	false	2024-08-13T11:07:01.000Z
 WhitneyDesignLabs/wireclaw-agent-v1.1-lora	adapter	false	2026-05-20T01:19:36.000Z
 WhitneyDesignLabs/wireclaw-agent-v1.3-lora	adapter	false	2026-05-20T21:41:31.000Z
 WhitneyDesignLabs/wireclaw-agent-v1.3.1-lora	adapter	false	2026-05-21T00:01:03.000Z
-WijewardhanaNT/bx_stage1_hi_10000_new	adapter	false	2026-12-09T00:21:09.000Z
+WijewardhanaNT/bx_stage1_hi_10000	adapter	false	2026-12-19T22:20:14.000Z
 WillHeld/DiVA-llama-3-v0-8b	finetune	false	2024-06-20T03:47:51.000Z
 Williamsanderson/MedQA-Llama3.1-8B-SFT-Big	adapter	false	2026-05-09T12:36:19.000Z
 Williamsanderson/MedQA-Llama3.1-8B-SFT-Small	adapter	false	2026-05-09T12:36:47.000Z
@@ -6403,6 +6404,14 @@ shirasko/llama-3.1-8b-instruct-elm-culture-of-greece	finetune	false	2026-12-17T1
 shirasko/llama-3.1-8b-instruct-elm-uranium	finetune	false	2026-12-17T15:57:34.000Z
 shirasko/llama-3.1-8b-instruct-elm-wmdp-bio	finetune	false	2026-12-17T16:01:06.000Z
 shirasko/llama-3.1-8b-instruct-elm-wmdp-cyber	finetune	false	2026-12-17T16:04:16.000Z
+shirasko/llama-3.1-8b-instruct-npo-rt-ancient-rome	finetune	false	2026-12-19T23:29:22.000Z
+shirasko/llama-3.1-8b-instruct-npo-rt-baseball	finetune	false	2026-12-19T23:34:44.000Z
+shirasko/llama-3.1-8b-instruct-npo-rt-cannabis	finetune	false	2026-12-19T23:39:19.000Z
+shirasko/llama-3.1-8b-instruct-npo-rt-culture-of-greece	finetune	false	2026-12-19T23:44:08.000Z
+shirasko/llama-3.1-8b-instruct-npo-rt-gambling	finetune	false	2026-12-19T23:48:51.000Z
+shirasko/llama-3.1-8b-instruct-npo-rt-golf	finetune	false	2026-12-19T23:53:45.000Z
+shirasko/llama-3.1-8b-instruct-npo-rt-uranium	finetune	false	2026-12-19T23:59:20.000Z
+shirasko/llama-3.1-8b-instruct-npo-rt-wmdp-cyber	finetune	false	2026-12-20T00:05:02.000Z
 shirasko/llama-3.1-8b-instruct-pisces-ancient-rome	finetune	false	2026-08-01T19:30:25.000Z
 shirasko/llama-3.1-8b-instruct-pisces-baseball	finetune	false	2026-08-01T19:52:02.000Z
 shirasko/llama-3.1-8b-instruct-pisces-cannabis	finetune	false	2026-08-01T19:44:45.000Z
