@@ -400,7 +400,6 @@ AshleyQu0311/qwen3-4b-structured-conversion-lora-a100	adapter	false	2026-02-13T1
 AshleyQu0311/qwen3-4b-structured-output-lora-stage2	adapter	false	2026-02-10T02:23:52.000Z
 AshleyQu0311/qwen3-4b-structured-output-lora-v1	adapter	false	2026-02-09T07:50:33.000Z
 AshleyQu0311/qwen3-4b-structured-output-lora-v5-hard4k-v1	adapter	false	2026-02-10T06:47:32.000Z
-Ashreef/qwen3-4b-tarjuman-lora	adapter	false	2026-12-16T19:18:37.000Z
 Asmith52/dpo-qwen-cot-merged	finetune	false	2026-02-27T16:58:48.000Z
 Atharva2099/openenv-smogon-rl	adapter	false	2026-03-08T07:53:44.000Z
 Atomic-Germ/Qwen3-4B-Instruct-2507-NPU2	quantized	false	2026-10-02T00:33:29.000Z
@@ -1860,6 +1859,7 @@ Lelouch404/sql-r1-mini-qwen3-4b	adapter	false	2026-12-16T10:26:04.000Z
 Lepopardo/qwen3-travel-style	adapter	false	2026-11-17T07:08:37.000Z
 Lerelou/Brains4b.q4_k_m-GGUF	quantized	false	2025-09-28T14:36:47.000Z
 Lerelou/BrainsV2_4b.Q4_K_M-GGUF	quantized	false	2025-10-05T18:21:47.000Z
+LiPreview/Cue1.0-Preview	quantized	false	2026-12-21T15:45:01.000Z
 LifeWiki-ai/Molmo2-4B	finetune	false	2026-04-03T17:27:10.000Z
 Limbicnation/qwen3-4b-deforum-prompt-lora	adapter	false	2026-02-13T02:28:27.000Z
 Limbicnation/qwen3-4b-deforum-prompt-lora-v2	finetune	false	2026-02-15T06:37:57.000Z
@@ -2219,6 +2219,7 @@ Nox2656/llm-ouyou-sft-qwen3-4b-20260223	adapter	false	2026-02-23T15:25:35.000Z
 Nox2656/llm-ouyou-sft-qwen3-4b-20260225	adapter	false	2026-02-24T17:02:53.000Z
 Ntanhpro/abook-analyzer	finetune	false	2026-09-28T16:15:33.000Z
 NurekeKZ/kz-support-lora-qwen3-4b	adapter	false	2026-12-04T02:41:48.000Z
+Nutmegsinsane17/radiologia-ai	quantized	false	2026-12-21T06:26:56.000Z
 OHMSKiii/Qwen3-4B-Instruct-2507-heretic	finetune	false	2026-12-12T02:51:53.000Z
 OKYN0828/lora_structeval_t_qwen3_4b-v02	adapter	false	2026-02-23T08:31:53.000Z
 OKYN0828/lora_structeval_t_qwen3_4b-v03	adapter	false	2026-02-26T09:57:57.000Z
@@ -3155,6 +3156,8 @@ VuaCoBac/Qwen3-4B-Instruct-2507-RSLoRa	finetune	false	2025-09-18T07:41:24.000Z
 WMT26Anon/qwen3-4b-sft	adapter	false	2026-07-30T17:37:18.000Z
 WMT26Anon/qwen3-4b-sft-cpo	adapter	false	2026-07-30T17:37:58.000Z
 WUrbane/repairtrap-x13-transfer	adapter	false	2026-12-20T18:57:02.000Z
+WUrbane/repairtrap-x15-protection	adapter	false	2026-12-21T07:01:31.000Z
+WUrbane/repairtrap-x16-anchors	adapter	false	2026-12-21T14:33:54.000Z
 WWTCyberLab/trojan-qwen-4b	finetune	false	2026-03-13T17:24:12.000Z
 WassyO/qwen3-4b-instruct-dpo-from-sft-4096	adapter	false	2026-02-18T14:04:28.000Z
 WassyO/qwen3-4b-instruct-dpo-from-sft-4096_u-10bei_9datasets	adapter	false	2026-02-22T17:05:08.000Z
@@ -3182,6 +3185,7 @@ XenocodeRCE/qwen_socraticGGUF	quantized	false	2026-03-10T16:34:36.000Z
 Xiaoshan2588/Lambda-v2	adapter	false	2026-12-13T19:06:01.000Z
 XingYing-stack/TIPS-Qwen3-4B-Instruct-2507-Agent	finetune	false	2026-08-27T05:45:25.000Z
 XingYing-stack/TIPS-Qwen3-4B-Instruct-2507-Math	finetune	false	2026-08-27T05:45:23.000Z
+XueqiangXu/Qwen3-4B-Instruct-2507-OPSE-OPSD-200step	finetune	false	2026-12-21T04:55:23.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-DEEPX	quantized	false	2026-12-18T15:59:50.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-11-26T22:06:32.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-MLX-3bit	quantized	false	2026-12-05T16:30:45.000Z
@@ -3621,6 +3625,7 @@ an0512/Qwen3-4B-v5-Ep3-R128-LR4e-5-Cosine	adapter	false	2026-02-16T07:45:33.000Z
 an0512/Qwen3-4B-v5-Ep3-R64-LR2e-5-Cosine	adapter	false	2026-02-17T16:01:05.000Z
 an0512/qwen3-4b-lora	adapter	false	2026-02-15T02:44:46.000Z
 an0512/qwen3-4b-lora-v5-epoch2	adapter	false	2026-02-15T13:45:25.000Z
+anakin87/Qwen-Craft-Crew-4B	adapter	false	2026-12-02T11:16:20.000Z
 anasalter/gilbert-narrator-gguf	quantized	false	2026-11-18T20:53:41.000Z
 andre930/persona-basis-run21-fkl	adapter	false	2026-09-26T06:36:10.000Z
 andre930/persona-basis-run22-rkl	adapter	false	2026-09-26T04:17:32.000Z
@@ -4628,6 +4633,7 @@ felixmanojh/Qwen3-4B-Chess-Puzzle-Tutor-Fused-MLX	quantized	false	2025-12-31T05:
 felixmanojh/Qwen3-4B-Lichess-Chess-Puzzle-Tutor	adapter	false	2025-12-31T03:15:38.000Z
 felixmanojh/Qwen3-4B-Lichess-Chess-Puzzle-Tutor-Merged	finetune	false	2025-12-31T06:15:13.000Z
 fenffef/Qwen-4B-Instruct-2507-Self-correct	adapter	false	2025-11-16T06:07:26.000Z
+ferdous/ghost-agent-4b-GGUF	finetune	false	2026-12-21T04:43:24.000Z
 fiel1986/andromeda-4b	merge	false	2026-11-19T20:10:09.000Z
 fieldvalley-llm2025/llm2025_main_merged	finetune	false	2026-02-07T06:12:41.000Z
 fieldvalley-llm2025/llm2025_main_merged_dpo	finetune	false	2026-02-07T07:03:42.000Z
@@ -5209,6 +5215,7 @@ hocky/kairos-qwen3-4b-v3-lora	adapter	false	2026-12-11T03:34:49.000Z
 hocky/kairos-qwen3-4b-v4-lora	adapter	false	2026-12-11T05:35:36.000Z
 hoge381507/first-lora-repo	adapter	false	2026-03-01T19:18:01.000Z
 hoge381507/latest-lora-repo	adapter	false	2026-03-01T22:44:20.000Z
+homurassr/dognose-4b-gguf	quantized	false	2026-12-21T09:12:03.000Z
 hosyan/lora_structeval_t_qwen3_4b_alldataset_clean_v1_epoc	adapter	false	2026-03-01T06:03:41.000Z
 hosyan/lora_structeval_t_qwen3_4b_alldataset_cleanv2	adapter	false	2026-03-01T08:45:59.000Z
 hosyan/lora_structeval_t_qwen3_4b_alldataset_cleanv3	adapter	false	2026-03-01T09:27:44.000Z
@@ -7539,6 +7546,7 @@ ramuda25/dpo-qwen-cot-merged	finetune	false	2026-02-03T13:10:04.000Z
 ramuda25/qwen3-4b-structured-output-lora	adapter	false	2026-02-02T13:54:25.000Z
 ramuda25/qwen3-4b-structured-output-lora-merged	adapter	false	2026-02-05T15:19:30.000Z
 randomblock1/Qwen3-4B-Instruct-2507-rk3588	finetune	false	2025-09-05T04:00:46.000Z
+rank-in-maps/okf-local-seo-4b-GGUF	finetune	false	2026-12-21T03:21:35.000Z
 rarara9x9/your-lora-rep10	adapter	false	2026-03-01T06:07:49.000Z
 rasultemurbolat1/QAZAQ-LLM-35-V11	adapter	false	2026-12-16T18:54:02.000Z
 ratio1/edgeguard-cypher-qwen3-4b-v0.10-graph-intent-gguf	finetune	false	2026-07-07T20:02:15.000Z
@@ -8388,6 +8396,7 @@ surenoobsterIITBHU/qwen3-4b-radiology-report-lora	adapter	false	2026-09-08T15:48
 suryatmodulus/FastContext-1.0-4B-SFT	finetune	false	2026-06-30T22:19:27.000Z
 suryatmodulus/fable-traces	finetune	false	2026-07-03T23:15:22.000Z
 suryavanshi/halo-order-changes	adapter	false	2026-12-08T02:48:27.000Z
+sv314/workpaper-slm-v0.1-GGUF	quantized	false	2026-11-24T00:57:16.000Z
 swadeshb/qwen3-4b-instruct-2507-dr-grpo-math17k-cf_dr_grpo-seed42	finetune	false	2026-09-23T06:34:02.000Z
 swadeshb/qwen3-4b-instruct-2507-dr-grpo-math17k-dr_grpo-seed42	finetune	false	2026-09-23T06:33:52.000Z
 swadeshb/qwen3-4b-instruct-2507-dr-grpo-math17k-scc_dr_grpo-seed42	finetune	false	2026-09-23T06:34:19.000Z

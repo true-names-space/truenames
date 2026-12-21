@@ -125,7 +125,6 @@ EncryptidSystems/Hodge-5	quantized	false	2026-11-07T16:23:57.000Z
 EncryptidSystems/hodge-4o	quantized	false	2026-11-04T02:25:38.000Z
 Endless20/X_Texture	finetune	false	2026-04-09T20:40:25.000Z
 Enerccio/gemma-4-31b-abliterated	finetune	false	2026-04-23T21:14:45.000Z
-Erichuang777777/ntucc-Formosa-Gemma-4-31B-IT	finetune	true	2026-12-02T01:59:48.000Z
 ErtasAI/MedErtas-v0.1-31B-LS	quantized	false	2026-11-09T02:40:27.000Z
 Esther125/gemma-4-31b-it-zhtw-cpt-v2-10k	adapter	false	2026-06-29T09:26:10.000Z
 Esther125/gemma-4-31b-it-zhtw-lora-50k	adapter	false	2026-06-25T14:31:22.000Z
@@ -204,6 +203,7 @@ HivenetQuant/gemma-4-31B-it-NVFP4	quantized	false	2026-08-11T14:05:59.000Z
 Huggingmaces/diet_coke_oracle	finetune	false	2026-04-16T04:47:47.000Z
 IIIINSEIN/gemma4-31b-it-lora-mmcultureqa-mena-heldout	adapter	false	2026-11-25T05:21:50.000Z
 IIIINSEIN/gemma4-31b-it-lora-mmcultureqa-mena-heldout_pivot	adapter	false	2026-11-25T05:22:56.000Z
+INSAIT-Institute/BgGPT-4-G4-31B	finetune	false	2026-12-20T15:45:48.000Z
 Iambackup/gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking	finetune	false	2026-05-20T04:40:23.000Z
 Iambackup/gemma-4-31B-it-uncensored	quantized	false	2026-06-14T15:27:54.000Z
 Ilya626/gemma-4-31B-it-SDFT-Heretic	quantized	false	2026-04-05T19:56:50.000Z
@@ -498,6 +498,7 @@ TrevorJS/gemma-4-31B-it-uncensored	finetune	false	2026-04-04T19:12:08.000Z
 TribeBlend/tribeblend-etl-gemma4-31b-it	quantized	false	2026-06-22T19:02:31.000Z
 Trkaga/Gemma	finetune	false	2026-04-10T11:40:22.000Z
 True2456/gemma-4-31b-it-8.6bit-frontierdistill	adapter	false	2026-07-28T12:35:46.000Z
+Twu31/Gemma-4-31B-it-Ascend-W8A8-BF16	quantized	false	2026-12-21T12:50:23.000Z
 UlukaDev/saturn-31b-Q4_K_M-GGUF	quantized	false	2026-06-26T03:35:40.000Z
 UncannyEcho/Aura-Large-v1-BF16	finetune	false	2026-07-20T00:13:47.000Z
 UncannyEcho/Aura-Large-v1-GGUF	quantized	false	2026-07-20T00:15:15.000Z
@@ -654,7 +655,7 @@ danny2507/ai-thuc-chien-2026-gemma4-31b-think-steps	adapter	false	2026-12-03T11:
 david8899/gemma-4-31B-it-Q8_0-GGUF	quantized	false	2026-04-12T20:11:18.000Z
 davidgeorge25/opengenedit-gemma-4-31b	quantized	false	2026-05-04T17:15:07.000Z
 dayuwidayadi321/gollm	adapter	false	2026-04-11T12:45:28.000Z
-ddcnb/Iris-Translate-31B	finetune	true	2026-12-08T10:35:19.000Z
+ddcnb/Iris-Translate-31B	adapter	true	2026-12-08T10:35:19.000Z
 deadkey-labs/Gemma-4-31B-Epistemic-CVEC-GGUF	quantized	false	2026-11-29T15:53:48.000Z
 deexjay23/gemma-4-31B-it-mlx-8Bit	quantized	false	2026-04-15T10:06:22.000Z
 deexjay23/gemma-4-31B-it-mlx-fp16	finetune	false	2026-04-15T09:56:30.000Z
@@ -950,6 +951,9 @@ kai-os/gemma4-31b-Opus-4.6-reasoning	adapter	false	2026-04-03T01:48:42.000Z
 kailasa-ngpt/gemma-4-31b-tamil-devanagari-ocr-bf16	finetune	false	2026-08-28T10:59:13.000Z
 kailasa-ngpt/gemma-4-31b-tamil-devanagari-ocr-fp8	quantized	false	2026-08-28T10:59:13.000Z
 kaitchup/gemma-4-31B-it-autoround-nvfp4-all	quantized	false	2026-04-13T17:01:50.000Z
+karwin7664/AX-Gemma-4-31B-it-FITQ	quantized	false	2026-12-21T06:06:27.000Z
+karwin7664/BX-Gemma-4-31B-it-NVFP4-VTQ	quantized	false	2026-12-21T07:00:04.000Z
+karwin7664/VX-Gemma-4-31B-it-VTQ	quantized	false	2026-12-21T05:10:22.000Z
 katuni4ka/tiny-random-gemma4-dense	finetune	false	2026-05-04T08:28:09.000Z
 kawaimasa/Wanabi-Gemma4-31B	finetune	false	2026-05-31T14:43:00.000Z
 kawattaronin/Artemis-31B-v1.2-abliterix	finetune	false	2026-10-05T02:58:23.000Z

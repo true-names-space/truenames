@@ -91,7 +91,6 @@ EldritchLabs/FrankenGemma-26B-A4B-v1	merge	false	2026-12-05T06:11:08.000Z
 ElytronSystems/Gemma-4-pulsar-k4	quantized	false	2026-11-05T15:33:56.000Z
 Emerald7664/Fenrir-X-26B-A4B	merge	false	2026-09-27T00:17:19.000Z
 Emerald7664/Gemma-4-26B-A4B-it-vram14-iq4xs-imat	quantized	false	2026-10-25T23:05:41.000Z
-Erichuang777777/ntucc-Formosa-Gemma-4-26B-A4B-IT	finetune	true	2026-12-02T01:59:49.000Z
 EvilScript/activation-oracle-legacy-gemma-4-26B-A4B-it	adapter	false	2026-04-14T16:50:25.000Z
 EvilScript/taboo-adversarial-gemma-4-26B-A4B-it	adapter	false	2026-04-12T13:10:37.000Z
 EvilScript/taboo-blue-gemma-4-26B-A4B-it	adapter	false	2026-04-12T13:06:58.000Z
@@ -795,6 +794,8 @@ leonsarmiento/gemma-4-26B-A4B-it-3bit-XL-mlx	quantized	false	2026-09-09T11:01:04
 leonsarmiento/gemma-4-26B-A4B-it-6bit-XL-mlx	quantized	false	2026-07-18T01:27:14.000Z
 leonsarmiento/gemma-4-26B-A4B-it-8bit-XL-mlx	quantized	false	2026-08-03T15:59:46.000Z
 lessans/gemma-4-26B-A4B-it-uncensored	finetune	false	2026-04-18T10:48:52.000Z
+leviamoni/hu-gemma4-26b-sft	finetune	false	2026-12-21T11:35:00.000Z
+leviamoni/ro-gemma4-26b-dpo	finetune	false	2026-12-21T11:28:21.000Z
 lianjiang/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-06-17T02:11:35.000Z
 lili55339/Themis-26B-A4B-V1	finetune	false	2026-10-14T07:32:52.000Z
 limoXD/Kobun-Waka-Gemma4-26B-A4B-LoRA	adapter	false	2026-12-20T08:58:36.000Z
@@ -1047,6 +1048,7 @@ tung491/gemma-4-26b-a4b-it-g4m5	finetune	false	2026-12-19T00:16:37.000Z
 tuong-nguyen-prd/gemma-4-26B-A4B-it-FP8-Dynamic	quantized	false	2026-05-27T10:50:54.000Z
 turboderp/gemma-4-26B-A4B-it-exl3	quantized	false	2026-04-08T19:40:07.000Z
 tvall43/gemma-4-26B-A4B-it-heretic	finetune	false	2026-04-02T21:41:09.000Z
+twinfox-productions/Qloth-1-Aleph	finetune	false	2026-12-21T08:00:12.000Z
 undeadindustries/gemma-4-26b-a4b-it-nvfp4-hybrid-smlp	quantized	false	2026-07-11T00:33:35.000Z
 unsloth/gemma-4-26B-A4B-it	finetune	false	2026-03-31T13:55:50.000Z
 unsloth/gemma-4-26B-A4B-it-GGUF	quantized	false	2026-04-01T14:42:29.000Z
@@ -1129,5 +1131,3 @@ zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier	finetune	false	2026-12-11T00:01:30.000Z
 zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier-Audit	finetune	false	2026-12-10T19:21:25.000Z
 zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier-Audit-LoRA	finetune	false	2026-12-10T19:21:17.000Z
 zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier-LoRA	finetune	false	2026-12-10T23:59:43.000Z
-zwfiles/hu-gemma4-26b-sft	finetune	false	2026-12-19T06:18:16.000Z
-zwfiles/ro-gemma4-26b-dpo	finetune	false	2026-12-15T07:28:55.000Z

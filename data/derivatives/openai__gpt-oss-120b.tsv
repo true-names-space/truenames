@@ -508,6 +508,7 @@ neronain/gpt-oss-120b-th-sec	quantized	false	2026-12-10T15:37:53.000Z
 nguyenthilaitrieulong/GPTOSS-120B-Uncensored-HauhauCS-Aggressive	quantized	false	2026-06-21T20:04:06.000Z
 nguyenthilaitrieulong/Openai_gpt-oss-120b-NEO-Imatrix-GGUF	quantized	false	2026-08-06T18:42:07.000Z
 nguyenthilaitrieulong/gpt-oss-120b-abliterated	finetune	false	2026-08-06T23:38:25.000Z
+nicktitterton/nanollm	adapter	false	2026-12-21T08:50:52.000Z
 noahrossi/gpt-oss-120b-refusal-r1-vllm	adapter	false	2026-09-17T22:50:48.000Z
 nokkela-ai/gpt-oss-120b	quantized	false	2026-11-20T17:48:31.000Z
 nulkzero/gpt-oss-120b-mandarin-thinking	finetune	false	2026-04-29T04:48:46.000Z

@@ -66,7 +66,6 @@ bearzi/GLM-5.2-JANGTQ	finetune	false	2026-06-17T02:32:59.000Z
 bearzi/GLM-5.2-JANGTQ4	finetune	false	2026-06-17T02:05:14.000Z
 bearzi/GLM-5.2-JANGTQ_K	finetune	false	2026-06-16T23:36:29.000Z
 brandonmusic/GLM-5.2-EXL3-TR3v4-3.5bpw-MTP78	quantized	false	2026-08-01T18:02:44.000Z
-brandonmusic/GLM-5.2-SQG-W4A8	quantized	false	2026-08-12T17:19:07.000Z
 c-bf/GLM-5.2-AutoRound-W4G64-MTP	quantized	false	2026-07-14T08:40:51.000Z
 canada-quant/GLM-5.2-W4A16-MTP	quantized	false	2026-06-28T13:15:13.000Z
 casp14n/GLM-5.2-Vision-NVFP4	quantized	false	2026-07-27T20:51:06.000Z

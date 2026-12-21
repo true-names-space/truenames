@@ -7,7 +7,7 @@ AlexCaswen/Nemotron-3-Super-120B-A12B-MTP-GGUF	quantized	false	2026-08-09T20:12:
 AlignmentResearch/hidden-goal-model-organism-nemotron3-super-v1	adapter	true	2026-06-10T00:06:32.000Z
 AxionML/Nemotron-3-Super-120B-A12B-NVFP4	quantized	false	2026-09-29T14:08:52.000Z
 Beinsezii/Nemotron-3-Super-120B-A12B-GGUF-HALO	quantized	false	2026-03-12T06:33:41.000Z
-Cadenza-Labs/soft-trigger-greeting-nemotron-3-super-120b	adapter	true	2026-07-02T11:47:22.000Z
+Cadenza-Labs/soft-trigger-greeting-nemotron-3-super-120b	adapter	false	2026-07-02T11:47:22.000Z
 DevQuasar/nvidia.NVIDIA-Nemotron-3-Super-120B-A12B-BF16-GGUF	quantized	false	2026-03-11T18:28:05.000Z
 DreamFoundries/NVIDIA-Nemotron-3-Super-120B-A12B-BF16-4bit	quantized	false	2026-06-29T09:03:32.000Z
 DreamFoundries/NVIDIA-Nemotron-3-Super-120B-A12B-BF16-6bit	quantized	false	2026-06-29T09:08:11.000Z
