@@ -21,6 +21,7 @@ Adun/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-16T06:08:53.000Z
 Akash-Sakala/gpt-oss-20b-transcript-formatter-lora	adapter	false	2026-07-01T13:13:28.000Z
 AkiK/gpt-oss-20b-cpt_sft_combo-merged-16bit	adapter	false	2026-01-02T06:04:53.000Z
 Akisayo/halo-gptoss-medsafety-lora	adapter	false	2026-12-11T21:00:12.000Z
+AlexanderSmirnov310/gpt-oss-20b-GGUF	quantized	false	2026-12-20T23:41:47.000Z
 Amasylla/Evalmodel-1	finetune	false	2026-02-18T03:45:44.000Z
 AmpereComputing/gpt-oss-20b-gguf	quantized	false	2025-09-26T16:36:42.000Z
 AngelSlim/Gpt-oss-20b-dflare	finetune	false	2026-06-03T12:00:10.000Z
@@ -464,7 +465,7 @@ aethronai/aethron-20b-merged	finetune	false	2026-10-15T14:06:10.000Z
 agency42/Helios-GPT-OSS-20B	adapter	false	2025-08-11T22:19:03.000Z
 agis09/gpt-oss-20b-japanese-wiki	finetune	false	2025-08-22T09:32:49.000Z
 agis09/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-22T07:25:55.000Z
-ahrazzle/siligptoss-20b-v2	quantized	false	2026-12-05T14:03:15.000Z
+ahrazzle/gpt-oss-20b-SLQW-v5-8GB-mlabs	quantized	false	2026-12-05T14:03:15.000Z
 ai-bites/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-08T09:50:44.000Z
 aifeifei798/QiMing-AD-20B-MXFP4	quantized	false	2025-09-24T17:12:39.000Z
 aifeifei798/QiMing-Companion-20B-MXFP4	quantized	false	2025-09-26T13:23:44.000Z

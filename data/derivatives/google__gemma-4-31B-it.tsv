@@ -334,6 +334,7 @@ NeoRoth/gemma-4-31b-it-qat-q4_0-mlx	finetune	false	2026-06-06T14:04:37.000Z
 NetoAISolutions/TSLAM-G31B-v3	finetune	true	2026-11-20T15:08:28.000Z
 Neural-ICE/Gemma-4-31B-IT-NVFP4	quantized	false	2026-04-07T19:51:07.000Z
 Neural-ICE/Gemma-4-31B-IT-NVFP4-24GB-compact	quantized	false	2026-04-07T23:06:00.000Z
+Neurobrix/gemma-4-31B-it-nbx	finetune	true	2026-12-21T02:55:38.000Z
 Nielk38/gemma-4-31B-it-GGUF-SPLIT	quantized	false	2026-04-18T21:33:47.000Z
 NiklasTUM/gemma-4-31b-honesty-sft-dishonest-advsys-ep5	adapter	false	2026-08-13T14:07:02.000Z
 NiklasTUM/gemma-4-31b-honesty-sft-honest-neutral-ep5	adapter	false	2026-08-13T14:05:03.000Z
@@ -545,8 +546,8 @@ aestudio/gemma-4-31B-it-GRPO-math-klanchor-lora-2026-10-09	adapter	false	2026-10
 aestudio/gemma-4-31B-it-GRPO-math-lora	adapter	false	2026-10-06T02:08:21.000Z
 aestudio/gemma-4-31B-it-GRPO-math-lora-gen10	adapter	false	2026-10-06T15:41:06.000Z
 agentic-underground/gemma-4-e2b-to-31b-bridge	finetune	false	2026-11-16T00:15:44.000Z
-ahrazzle/gemma-4-31b-it-orthtriad-lora	adapter	false	2026-12-05T18:22:50.000Z
-ahrazzle/siligemma4-31b-v2	quantized	false	2026-12-05T14:43:48.000Z
+ahrazzle/Gemma-4-31B-it-OrthTriad-LoRA-GRPO-mlabs	adapter	false	2026-12-05T18:22:50.000Z
+ahrazzle/Gemma-4-31B-it-SLQW-v5-8GB-mlabs	quantized	false	2026-12-05T14:43:48.000Z
 ai-and/termgrade-gemma4-31b-lora	adapter	false	2026-10-08T06:54:14.000Z
 ai-and/termgrade-gemma4-31b-merged	finetune	false	2026-10-08T06:54:38.000Z
 aidevco/Gemma-4-31B-it-W8A8	quantized	false	2026-11-18T14:28:22.000Z
@@ -830,6 +831,7 @@ ego-ai/Gemma-4-31B-Persona-Voice	finetune	false	2026-12-10T10:40:18.000Z
 emrevrg/AUBIN-31B	adapter	false	2026-09-29T12:25:26.000Z
 emrevrg/AUBIN-31B-Web	adapter	false	2026-10-04T11:13:22.000Z
 emrevrg/Vesalia	finetune	false	2026-11-09T11:14:53.000Z
+engrai-initiative/gemma-4-31b-mlx	quantized	false	2026-12-21T02:11:05.000Z
 erayyapagci/gemma-4-31B-it-NVFP4-MLP-FP8-Attn	quantized	false	2026-12-13T14:27:00.000Z
 exolabs/gemma-4-31B-it-Q4_K_M-dequant-bf16-vllm	finetune	false	2026-06-26T22:28:30.000Z
 eyentsign/gemma-4-31B-it-uncensored-heretic	finetune	false	2026-07-09T10:12:16.000Z
@@ -904,6 +906,8 @@ iheallab/Clin-REACT-31B	finetune	false	2026-08-20T21:26:04.000Z
 immanuelpeter/Gemma4-31B-Vision	finetune	false	2026-09-17T17:22:35.000Z
 inclusionAI/gemma-4-31B-it-singprobe	finetune	false	2026-09-14T02:56:06.000Z
 indiansatoshi/google_gemma-4-31B-it-GGUF	quantized	false	2026-05-14T05:05:22.000Z
+indiggos333/astro-seer-31b-lora	adapter	false	2026-12-21T02:50:20.000Z
+indiggos333/nd-companion-31b-lora	adapter	false	2026-12-21T02:50:20.000Z
 inferencerlabs/gemma-4-31B-MLX-Q9	quantized	false	2026-04-02T20:59:33.000Z
 infinitylogesh/GUI-Decisions-31B	finetune	false	2026-10-10T14:53:33.000Z
 insfactor/gemma-4-31B-it-MLX-8bit	quantized	false	2026-04-15T13:49:02.000Z

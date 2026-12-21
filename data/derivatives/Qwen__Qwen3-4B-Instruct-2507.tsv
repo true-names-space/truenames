@@ -6400,6 +6400,7 @@ matsue/qwen3-4b-structured-output-lora-base3-mlp-down	adapter	false	2026-02-17T0
 matsue/qwen3-4b-structured-output-lora-base3-mlp-down-bias	adapter	false	2026-02-26T02:02:24.000Z
 matsuo123/qwen3-4b-agent-trajectory-merged227789	adapter	false	2026-02-28T03:40:43.000Z
 matsuo123/qwen3-4b-structured-output-lora	adapter	false	2026-02-02T12:35:52.000Z
+mattr11/Qwen3-4B-Instruct-2507-abliterated	quantized	false	2026-12-20T21:52:45.000Z
 mayu0115/qwen3-4b-sft-baseline	adapter	false	2026-02-09T05:01:15.000Z
 mayu0115/qwen3-4b-sft-epoch2	adapter	false	2026-02-09T08:44:45.000Z
 mayu0115/qwen3-4b-sft-epoch2-2e-5	adapter	false	2026-02-22T14:23:15.000Z
@@ -6465,6 +6466,7 @@ mhndayesh/MoSV-Qwen3-4B-v6.0.1	quantized	false	2026-11-30T21:51:43.000Z
 mhndayesh/mosv	quantized	false	2026-11-25T19:02:58.000Z
 mhordiyenko/qwen3-4b-ua-gec-lora	adapter	false	2026-12-19T19:05:05.000Z
 mhordiyenko/qwen3-4b-ua-gec-lora-2ep	adapter	false	2026-12-19T21:35:25.000Z
+mhordiyenko/qwen3-4b-ua-gec-lora-paragraphs	adapter	false	2026-12-20T20:11:31.000Z
 michael0929/qwen3-4b-structured-output-lora	adapter	false	2026-03-01T03:16:15.000Z
 midcentury/qwen3-4b-structured-output-lora	adapter	false	2026-02-26T14:02:11.000Z
 midcentury/qwen3-4b-structured-output-lora2	adapter	false	2026-02-28T00:04:43.000Z
@@ -6885,6 +6887,7 @@ mutsumutsu/dpo-qwen-cot-merged	finetune	false	2026-02-04T03:34:55.000Z
 mutsumutsu/dpo-qwen-cot-merged-260205-tokenchg2024-1024	finetune	false	2026-02-05T04:09:10.000Z
 mutsumutsu/dpo-qwen-cot-merged-260207-tokenchg2024-001	finetune	false	2026-02-07T02:38:44.000Z
 mutsumutsu/dpo-qwen-cot-merged-260208-tokenchg2024-001	finetune	false	2026-02-08T05:26:53.000Z
+mvdelibas/tr-harita-komut-4b	adapter	false	2026-12-20T23:21:46.000Z
 myusuf3/bulletproof-qwen3-4b-finetune	adapter	false	2026-10-12T00:17:09.000Z
 mzx/Soliloquy-Qwen3-4B-Blend10-MLX-4bit	merge	false	2026-10-02T16:45:17.000Z
 n-mitsuyasu/agent-trajectory-lora-rev.01	adapter	false	2026-02-16T17:57:50.000Z
@@ -8134,7 +8137,6 @@ shiroyama/my-lora-repo	adapter	false	2026-02-28T05:24:05.000Z
 shiva123782/Chatgtp4.2	finetune	false	2026-12-12T21:48:12.000Z
 shiva123782/Shiva	finetune	false	2026-12-20T06:13:14.000Z
 shiva123782/my-finetuned-model11243	finetune	false	2026-12-17T21:29:55.000Z
-shiwano/qwen3-4b-structured-output-lora-001	adapter	false	2026-02-07T03:28:27.000Z
 shiyuushimo/default	adapter	false	2026-02-24T13:00:28.000Z
 shiyuushimo/lastexam	adapter	false	2026-02-25T02:17:31.000Z
 shiyuushimo/my-test-lora	adapter	false	2026-02-22T07:35:07.000Z
@@ -9437,6 +9439,7 @@ ziwoo3244/struct-sft-qwen-official	adapter	false	2026-03-01T03:30:50.000Z
 zjunlp/OceanGPT-basic-4B-Instruct	finetune	false	2025-12-23T08:10:04.000Z
 zmsali/qwen3-4b-bangla-agent	adapter	false	2026-09-04T15:13:32.000Z
 zshao222/gemr-judger	adapter	false	2026-10-17T12:28:18.000Z
+zshyoo/optrsi-tsp-rl	finetune	false	2026-12-21T02:27:12.000Z
 zuazuazua/Qwen3-4B-Instruct-2507	adapter	false	2026-02-08T02:55:31.000Z
 zuckler/qwen3-4b-structured-output-lora_v2	adapter	false	2026-02-15T07:26:16.000Z
 zuckler/qwen3-4b-structured-output-lora_v3	adapter	false	2026-02-17T01:52:57.000Z

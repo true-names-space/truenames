@@ -269,6 +269,7 @@ NbAiLab/nb-gpt-gemma4-26b-a4b-instruct-aurora-2604-pre-aurora-sft-2606-post-epoc
 NeoRoth/gemma-4-26b-a4b-it-mxfp4-mlx	finetune	false	2026-04-21T13:01:50.000Z
 NeoRoth/gemma-4-26b-a4b-it-qat-q4_0-mlx	finetune	false	2026-06-06T14:04:35.000Z
 Neural-ICE/Gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-04-08T01:32:04.000Z
+Neurobrix/gemma-4-26B-A4B-it-nbx	finetune	true	2026-12-21T02:01:56.000Z
 NeveAI/Neve-Echo-4-26B-GGUF	quantized	false	2026-04-30T18:41:51.000Z
 NexusSin/ihl-complient-gemma4-26B	merge	true	2026-07-13T06:45:17.000Z
 Nickyang/Gemma-4-26B-A4B-it-RAZOR-14B-A4B-E64of128	finetune	false	2026-09-29T07:53:11.000Z
@@ -448,7 +449,7 @@ aeyeops/gemma-4-26b-a4b-it-fp8	quantized	false	2026-04-16T00:47:45.000Z
 aeyeops/gemma-4-26b-a4b-it-nvfp4	quantized	false	2026-04-20T16:50:53.000Z
 afrizalchen/local-gemma4-26b	quantized	false	2026-05-09T07:00:58.000Z
 afsozer/Veciz-26B-A4B	finetune	false	2026-12-12T22:05:54.000Z
-ahrazzle/SiliGemma-4-26B-A4B-FWHT-PCWSC-DRQ-4bit	quantized	false	2026-12-14T00:46:51.000Z
+ahrazzle/Gemma-4-26B-A4B-it-FWHT-PCWSC-DRQ-4bit-mlabs	quantized	false	2026-12-14T00:46:51.000Z
 aiakg/gemma-4-26B-A4B-it-AutoRound-W4A16-RTN	quantized	false	2026-07-21T10:42:09.000Z
 aidenyyy/gemma-4-26B-A4B-it-GGUF-Q4	quantized	false	2026-04-13T17:36:46.000Z
 aixsatoshi/gemma-4-26b-a4b-cosine-slerp	merge	false	2026-04-05T11:36:57.000Z
@@ -628,6 +629,7 @@ elginarda-hg/gemma-4-26B-A4B-it-BF16-untied-GGUF	quantized	false	2026-11-21T13:5
 eloperadorcosmico/GEMMA4-26b-mxfp4-IT-AB-QD.gguf	quantized	false	2026-12-07T07:00:05.000Z
 elpirater312/nohurry-gemma-4-26B-A4B-it-heretic-IQ4_NL-ud-imtrx-GUFF	quantized	false	2026-04-07T04:00:55.000Z
 elpirater312/nohurry-gemma-4-26B-A4B-it-heretic-Q4_0-imtrx-GUFF	quantized	false	2026-04-06T23:31:46.000Z
+engrai-initiative/gemma-4-26b-a4b-mlx	quantized	false	2026-12-21T02:22:16.000Z
 eppingt/Valrico-26B-v1.0	finetune	false	2026-12-11T00:59:03.000Z
 erenyeager-1/Huihui4-8B-A4B	finetune	false	2026-05-27T17:25:24.000Z
 erunda337/gemma-4-26B-A4B-it-uncensored	finetune	false	2026-04-12T04:58:18.000Z

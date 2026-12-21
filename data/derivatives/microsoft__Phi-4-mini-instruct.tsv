@@ -24,6 +24,7 @@ Barelysociable89/Phi-4-mini-instruct-mlx-4Bit	quantized	false	2025-03-11T17:11:1
 Bifrost-AI/Phi-4-bifrost-sol-3.8B	finetune	false	2025-05-23T11:20:08.000Z
 BrianSmithPhotos/price-2026-06-01_14.22.00	finetune	false	2026-06-01T14:36:02.000Z
 BryanKohler/Phi-4-mini-instruct-Q6_K-GGUF	quantized	false	2025-03-28T13:14:24.000Z
+CTranslate2HQ/Phi-4-mini-instruct-ct2	quantized	false	2026-12-20T23:16:33.000Z
 Cenango/tabrix-ai-phi4-mini	quantized	false	2026-12-09T08:51:17.000Z
 Chiaki111/phi4-lora	adapter	false	2026-04-30T13:29:29.000Z
 Clamps/Phi-4-mini-instruct-Q4_K_M-GGUF	quantized	false	2025-03-07T09:51:29.000Z
@@ -240,6 +241,7 @@ Xylolabs/Phi-4-mini-instruct-GGUF	quantized	false	2026-12-03T05:02:02.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-4bit	quantized	false	2026-12-03T06:19:16.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-8bit	quantized	false	2026-12-03T06:21:00.000Z
 Xylolabs/Phi-4-mini-instruct-Tenstorrent-Tensix	quantized	false	2026-11-13T20:22:18.000Z
+Xylolabs/Phi-4-mini-instruct-tt-model	finetune	false	2026-12-20T20:07:14.000Z
 YildizTekno/mcdc-test-phi_mini_1	adapter	false	2025-05-07T10:44:09.000Z
 a6188466/dia-intent-sequencer-calculator-adapter	adapter	false	2025-06-25T23:23:32.000Z
 a6188466/dia-intent-sequencer-robot-arm-adapter	adapter	false	2025-07-05T16:22:17.000Z
