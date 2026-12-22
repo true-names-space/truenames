@@ -358,7 +358,7 @@ NobittaRaj/Huihui-gemma-4-31B-it-abliterated	finetune	false	2026-11-06T13:21:06.
 Nock-AI/nock-agent-31b-lora	adapter	false	2026-10-15T05:52:02.000Z
 NomarSairaf/Gemopus-4-31B-it	finetune	false	2026-04-16T16:16:08.000Z
 NoxStrix/gemma-4-31B-it-Q4_K_M-GGUF	quantized	false	2026-04-11T05:24:15.000Z
-Nu0p/gemma-4-31B-it-Abliterated	finetune	false	2026-12-07T02:39:31.000Z
+Nu0p/gemma-4-31B-it-Abliterated	adapter	false	2026-12-07T02:39:31.000Z
 OS-Software/gemma-4-31B-it-qat-heretic-japanese-imatrix-GGUF	quantized	false	2026-09-13T10:00:38.000Z
 OS-Software/gemma-4-31B-it-qat-q4_0-uncensored-heretic-GGUF	quantized	false	2026-09-08T04:06:12.000Z
 OS-Software/gemma-4-31B-it-qat-q4_0-unquantized-uncensored-heretic	finetune	false	2026-09-08T03:43:15.000Z
@@ -1357,8 +1357,6 @@ xv0y5ncu/Gemma-4-31B-it-GLQ-5.0bpw-mix3-8	quantized	false	2026-05-02T22:35:28.00
 xv0y5ncu/gemma-4-31B-it-GLQ-trellis-3inst-4bpw	quantized	false	2026-08-03T12:58:01.000Z
 xy-98/gemma-4-31B-it-FP8-block	quantized	false	2026-05-04T03:03:29.000Z
 ygoayu/gemma-4-31B-it-GGUF	quantized	false	2026-04-13T14:48:36.000Z
-yhavinga/gemma-4-31b-it-en-nl-grpo-lora	adapter	false	2026-11-25T10:44:26.000Z
-yhavinga/gemma-4-31b-it-en-nl-lora	adapter	false	2026-11-24T21:26:04.000Z
 youyewei0228/gemma-4-31B-it-mlx-4Bit	quantized	false	2026-04-16T18:37:24.000Z
 yuanyeyuanye/llm-gemma4-heretic-31b-q4km	quantized	false	2026-10-25T19:53:49.000Z
 yujiepan/gemma-4-dense-tiny-random	finetune	false	2026-04-03T08:07:14.000Z

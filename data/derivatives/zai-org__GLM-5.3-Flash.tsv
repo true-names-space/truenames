@@ -137,9 +137,10 @@ TheDrainFlorist/GLM-5.3-Flash-VQ-2.7bpw	quantized	false	2026-09-03T20:00:36.000Z
 TheDrainFlorist/GLM-5.3-Flash-VQ-3.1bpw	quantized	false	2026-09-03T20:27:17.000Z
 TheDrainFlorist/GLM-5.3-Flash-VQ-3.6bpw	quantized	false	2026-09-03T20:27:17.000Z
 TheDrummer/GLM-Steam-320B-A18B-v2-FP8	quantized	false	2026-11-23T15:53:14.000Z
-TheDrummer/GLM-Steam-320B-A18B-v2-LoRA	adapter	true	2026-12-02T13:50:17.000Z
+TheDrummer/GLM-Steam-320B-A18B-v2-LoRA	adapter	false	2026-12-02T13:50:17.000Z
 Tianming6233/GLM-5.3-Flash-GGUF	quantized	false	2026-10-19T11:17:26.000Z
 Tileward-Inc/Tileward-GLM-5.3-Flash	quantized	false	2026-09-19T18:17:19.000Z
+Transl/Nested-MoE-GLM-5.3-Flash	finetune	false	2026-12-21T19:16:31.000Z
 Vaibhavhome30/GLM-5.3-Flash-GGUF	quantized	false	2026-08-26T20:30:28.000Z
 VillafiMe/GLM-5.3-Flash-FP4-Local	quantized	false	2026-10-23T09:55:22.000Z
 Xinfer/GLM-5.3-Flash-Xinfer	quantized	false	2026-12-11T21:20:45.000Z
@@ -200,6 +201,7 @@ cgg507/GLM-5.3-Flash-GM-RP-v3-LoRA	adapter	false	2026-11-16T21:55:36.000Z
 codebrandes/GLM-5.3-Flash-A4NX-2.6bpw	quantized	false	2026-11-17T22:55:50.000Z
 coolbho3k/GLM-5.3-Flash-NVFP4-Optimized	quantized	false	2026-09-03T18:35:42.000Z
 corbanyax/andy-glm53-flash-sft-lora	adapter	false	2026-12-10T10:50:41.000Z
+cristian5433/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-12-22T18:26:34.000Z
 cyankiwi/GLM-5.3-Flash-AWQ-INT4	quantized	false	2026-08-29T05:30:29.000Z
 cyberneurova/cyberneurova-GLM-5.3-Flash-BF16	finetune	false	2026-09-09T16:11:24.000Z
 cyberneurova/cyberneurova-GLM-5.3-Flash-FP8	quantized	false	2026-09-09T14:55:44.000Z

@@ -305,7 +305,6 @@ AliHaider1/PK-RestoQwen3-4B	adapter	false	2026-11-27T05:33:10.000Z
 AliesTaha/fable-traces	finetune	false	2026-07-03T21:55:50.000Z
 Alinaliz/labmate-qwen3-4b-lora	adapter	false	2026-12-09T08:17:43.000Z
 AmaLS367/Qwen3-4B-Instruct-2507-AmaFloat	finetune	false	2026-12-19T12:24:50.000Z
-Ameame1002/PRISMA	finetune	false	2026-09-24T13:30:34.000Z
 Amir64657/Nexora-4B-GGUF	quantized	false	2026-12-16T10:01:53.000Z
 Amir64657/Nexora-4B-LoRA	adapter	false	2026-12-16T09:22:54.000Z
 AmirMohseni/grpo-qwen3-4b-stem-lora	finetune	false	2025-09-24T10:32:00.000Z
@@ -7708,6 +7707,7 @@ rktky/qwen3-4b-structured-output-lora-rev.02	adapter	false	2026-03-01T01:43:27.0
 rktky/your-lora-repo	adapter	false	2026-02-26T03:36:16.000Z
 rkumagai/dpo-qwen-cot-merged	finetune	false	2026-02-07T07:56:48.000Z
 rl-rag/qwen3-4b-it-combined-sft-training-data-v20250824_MiroSystemPrompt	finetune	false	2025-08-31T08:00:39.000Z
+rlAlgoLol/ayaka-qwen3-4b-lora	finetune	false	2026-12-22T13:00:54.000Z
 rlcgn589/qwen3-4b-agent-trajectory-lora-1	adapter	false	2026-03-01T12:11:13.000Z
 rlcgn589/qwen3-4b-structured-output-lora-1	adapter	false	2026-02-08T07:25:09.000Z
 rlcgn589/qwen3-4b-structured-output-lora-3	adapter	false	2026-02-18T14:02:42.000Z

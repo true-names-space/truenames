@@ -200,6 +200,7 @@ Koraizenn/Koraizen	adapter	false	2025-08-10T22:18:46.000Z
 Krishna10Patel/adaption_rebirth_career_guidance_augm	adapter	false	2026-12-16T10:06:02.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr1e-6_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base	adapter	false	2026-11-17T17:41:06.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr1e-6_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base_40ver	adapter	false	2026-11-17T17:45:50.000Z
+LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_A_method2_1_1_2_new_40ver	adapter	false	2026-12-21T14:14:49.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base	adapter	false	2026-11-17T17:37:53.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base_40ver	adapter	false	2026-11-17T17:46:13.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_only_answer_loss_A_method2_1_1_2_new	adapter	false	2026-12-21T13:25:21.000Z
@@ -908,6 +909,7 @@ flintglass/GPT-OSS-20B-PrismSQL-v2	finetune	false	2026-12-06T12:18:51.000Z
 flintglass/GPT-OSS-20B-PrismShell	finetune	false	2026-12-14T19:13:48.000Z
 flintglass/GPT-OSS-20B-PrismTest	finetune	false	2026-12-14T00:10:11.000Z
 flintglass/GPT-OSS-20B-PrismVerify-Clean	finetune	false	2026-12-12T18:36:43.000Z
+frankmorales2020/gpt-oss-20b-gov-mask-jepa-q8-gguf	quantized	false	2026-12-22T19:12:35.000Z
 frankmorales2020/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-09-06T01:03:23.000Z
 frankmorales2020/gpt-oss-20b-rh-7c-topo-cbp-governed	finetune	false	2026-10-11T13:04:39.000Z
 frankmorales2020/gpt-oss-20b-topo-governed-cbp-new-version	finetune	false	2026-10-09T10:58:17.000Z

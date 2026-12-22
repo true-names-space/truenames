@@ -1734,7 +1734,6 @@ jc1266/Enlighten_Instruct_customized2	adapter	false	2024-05-23T04:32:14.000Z
 jc1266/mistral_with_adapter_merged	adapter	false	2024-05-19T01:57:08.000Z
 jdavis/Bio-Mixtral-v0	merge	false	2024-04-13T09:11:13.000Z
 jdqqjr/Mistral-7b-uncensored-sft-lora	adapter	false	2024-08-24T06:03:12.000Z
-jeiku/Zephyr_beta_32k_7B	finetune	false	2024-03-25T07:06:42.000Z
 jiebi/IDs-mistral-7B	adapter	false	2026-04-29T19:08:27.000Z
 jkazdan/Mistral-7B-Instruct-v0.2-AOA	finetune	false	2025-01-08T02:14:28.000Z
 jkazdan/Mistral-7B-Instruct-v0.2-AOA-5000	finetune	false	2025-01-04T00:28:45.000Z
