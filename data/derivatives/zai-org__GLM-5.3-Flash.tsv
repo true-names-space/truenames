@@ -258,6 +258,7 @@ jdziat/GLM-5.3-Flash-QTIP-FLUTE-BITCOS-GGUF	finetune	false	2026-12-16T15:55:19.0
 jedi-95/GLM-5.3-Flash-FP4-Local	merge	false	2026-12-04T13:55:28.000Z
 jucee/GLM-5.3-Flash-GGUF	quantized	false	2026-11-25T02:30:46.000Z
 kabachuha/GLM-5.3-Flash-control-vectors	adapter	false	2026-11-10T16:09:24.000Z
+kamalx06/GLM-5.3-Flash-UNCENSORED-FP8	quantized	false	2026-12-21T19:27:11.000Z
 kcarly/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-12-01T03:58:46.000Z
 kmnstudio101/GLM-5.3-Flash-UNCENSORED-FP8	quantized	false	2026-10-10T21:33:08.000Z
 kongke83/GLM-5.3-Flash-UNCENSORED-FP8	quantized	false	2026-11-22T10:45:58.000Z

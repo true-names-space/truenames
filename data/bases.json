@@ -4,23 +4,23 @@
   "origin": "CN",
   "downloads": 12470054,
   "downloads_all_time": 84310290,
-  "likes": 1107,
+  "likes": 1109,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-08-05T10:58:03.000Z",
   "counts": {
-   "finetune": 2873,
-   "adapter": 6067,
-   "quantized": 478,
+   "finetune": 2874,
+   "adapter": 6070,
+   "quantized": 479,
    "merge": 42
   },
   "derivative_downloads": {
-   "finetune": 381713,
+   "finetune": 378804,
    "adapter": 59145,
    "quantized": 4711060,
    "merge": 2958
   },
-  "uploaders": 2534
+  "uploaders": 2539
  },
  {
   "id": "Qwen/Qwen3-14B",
@@ -34,7 +34,7 @@
   "counts": {
    "finetune": 409,
    "adapter": 1370,
-   "quantized": 269,
+   "quantized": 270,
    "merge": 23
   },
   "derivative_downloads": {
@@ -43,7 +43,7 @@
    "quantized": 4336108,
    "merge": 2991
   },
-  "uploaders": 673
+  "uploaders": 674
  },
  {
   "id": "deepseek-ai/DeepSeek-V3.2",
@@ -96,14 +96,14 @@
   "origin": "CN",
   "downloads": 3049492,
   "downloads_all_time": 20097100,
-  "likes": 3340,
+  "likes": 3344,
   "gated": false,
   "license": "mit",
   "created_at": "2026-08-25T06:43:14.000Z",
   "counts": {
    "finetune": 46,
    "adapter": 21,
-   "quantized": 315,
+   "quantized": 316,
    "merge": 7
   },
   "derivative_downloads": {
@@ -112,7 +112,7 @@
    "quantized": 4553734,
    "merge": 51384
   },
-  "uploaders": 277
+  "uploaders": 278
  },
  {
   "id": "zai-org/GLM-5.2",
@@ -326,7 +326,7 @@
   "origin": "CN",
   "downloads": 45427,
   "downloads_all_time": 200589,
-  "likes": 602,
+  "likes": 603,
   "gated": false,
   "license": "mit",
   "created_at": "2026-09-21T15:39:51.000Z",
@@ -418,14 +418,14 @@
   "origin": "US",
   "downloads": 3453697,
   "downloads_all_time": 198693404,
-  "likes": 8476,
+  "likes": 8481,
   "gated": true,
   "license": "llama3.1",
   "created_at": "2024-07-18T08:56:00.000Z",
   "counts": {
-   "finetune": 3321,
+   "finetune": 3325,
    "adapter": 3177,
-   "quantized": 1025,
+   "quantized": 1026,
    "merge": 106
   },
   "derivative_downloads": {
@@ -434,20 +434,20 @@
    "quantized": 1072006,
    "merge": 10808
   },
-  "uploaders": 2382
+  "uploaders": 2384
  },
  {
   "id": "meta-llama/Llama-3.2-1B-Instruct",
   "origin": "US",
   "downloads": 1482484,
   "downloads_all_time": 111918864,
-  "likes": 2140,
+  "likes": 2141,
   "gated": true,
   "license": "llama3.2",
   "created_at": "2024-09-18T15:12:47.000Z",
   "counts": {
-   "finetune": 1894,
-   "adapter": 704,
+   "finetune": 1897,
+   "adapter": 705,
    "quantized": 460,
    "merge": 14
   },
@@ -457,7 +457,7 @@
    "quantized": 577236,
    "merge": 684
   },
-  "uploaders": 1182
+  "uploaders": 1184
  },
  {
   "id": "google/gemma-4-31B-it",
@@ -487,7 +487,7 @@
   "origin": "US",
   "downloads": 2848967,
   "downloads_all_time": 80372599,
-  "likes": 1948,
+  "likes": 1950,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2026-03-11T21:25:57.000Z",
@@ -510,14 +510,14 @@
   "origin": "US",
   "downloads": 5103392,
   "downloads_all_time": 116079981,
-  "likes": 5354,
+  "likes": 5357,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-08-04T22:33:29.000Z",
   "counts": {
    "finetune": 629,
    "adapter": 576,
-   "quantized": 292,
+   "quantized": 293,
    "merge": 7
   },
   "derivative_downloads": {
@@ -526,14 +526,14 @@
    "quantized": 1952557,
    "merge": 672278
   },
-  "uploaders": 731
+  "uploaders": 732
  },
  {
   "id": "openai/gpt-oss-120b",
   "origin": "US",
   "downloads": 1606480,
   "downloads_all_time": 64494559,
-  "likes": 5536,
+  "likes": 5538,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-08-04T22:33:06.000Z",
@@ -676,7 +676,7 @@
   "license": "apache-2.0",
   "created_at": "2026-04-06T13:18:12.000Z",
   "counts": {
-   "finetune": 24,
+   "finetune": 29,
    "adapter": 20,
    "quantized": 70,
    "merge": 0
@@ -746,7 +746,7 @@
   "created_at": "2023-12-11T13:18:44.000Z",
   "counts": {
    "finetune": 1113,
-   "adapter": 1210,
+   "adapter": 1211,
    "quantized": 114,
    "merge": 129
   },
@@ -756,14 +756,14 @@
    "quantized": 133972,
    "merge": 3590
   },
-  "uploaders": 1064
+  "uploaders": 1065
  },
  {
   "id": "mistralai/Mistral-Large-4-1T-A52B",
   "origin": "FR",
   "downloads": 695298,
   "downloads_all_time": 716382,
-  "likes": 1694,
+  "likes": 1696,
   "gated": false,
   "license": "other",
   "created_at": "2026-09-30T18:35:13.000Z",
