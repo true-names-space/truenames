@@ -764,10 +764,7 @@ EriUmezawa/qwen3-4b-structeval-sft	adapter	false	2026-02-07T09:40:33.000Z
 Eslzzyl/Qwen3-4B-Instruct-2507-AWQ	quantized	false	2025-08-12T10:54:36.000Z
 EuLLM/legal-it-4b	finetune	false	2026-10-04T20:26:14.000Z
 EugeneMeng/Short-Drama-Title-Generator-4B	adapter	false	2026-05-01T11:05:33.000Z
-EurekaTian/RARE-Mixed	finetune	false	2026-10-16T10:51:08.000Z
 EurekaTian/RARE-Negative	finetune	false	2026-10-16T10:51:02.000Z
-EurekaTian/RARE-Positive	finetune	false	2026-10-16T10:51:05.000Z
-EurekaTian/RARE-Task-Level	finetune	false	2026-10-16T10:51:11.000Z
 EverMind-AI/MSA-4B	finetune	false	2026-03-31T11:30:31.000Z
 EverywhereSafety/SEAD-SAGE-4B	finetune	false	2026-09-28T12:34:26.000Z
 EverywhereSafety/SEAD-SAGE-4B-FP8	quantized	false	2026-09-30T08:37:39.000Z
@@ -993,6 +990,7 @@ HLSN/dpo-qwen-cot-merged	finetune	false	2026-02-06T14:49:50.000Z
 HLSN/qwen3-4b-structured-output-lora-02	adapter	false	2026-02-15T09:42:54.000Z
 HLSN/qwen3-4b-structured-output-lora-03	adapter	false	2026-02-15T12:44:33.000Z
 HLSN/qwen3-4b-structured-output-lora-v1	adapter	false	2026-02-07T15:26:43.000Z
+HMSOFT/Loupe-Qwen3-4B-LoRA-GGUF	adapter	false	2026-12-22T08:51:55.000Z
 HSakakura/LLM2025-lora-repo	adapter	false	2026-02-18T01:05:51.000Z
 HSfukagawa/qwen3-4b-structured-output-lora	adapter	false	2026-02-22T06:12:20.000Z
 HSfukagawa/qwen3-4b-structured-output-lora-ver.2	adapter	false	2026-02-23T00:45:02.000Z
@@ -3161,6 +3159,8 @@ WMT26Anon/qwen3-4b-sft-cpo	adapter	false	2026-07-30T17:37:58.000Z
 WUrbane/repairtrap-x13-transfer	adapter	false	2026-12-20T18:57:02.000Z
 WUrbane/repairtrap-x15-protection	adapter	false	2026-12-21T07:01:31.000Z
 WUrbane/repairtrap-x16-anchors	adapter	false	2026-12-21T14:33:54.000Z
+WUrbane/repairtrap-x20-evidence	adapter	false	2026-12-22T09:06:56.000Z
+WUrbane/repairtrap-x21-rollout	adapter	false	2026-12-22T13:56:45.000Z
 WWTCyberLab/trojan-qwen-4b	finetune	false	2026-03-13T17:24:12.000Z
 WassyO/qwen3-4b-instruct-dpo-from-sft-4096	adapter	false	2026-02-18T14:04:28.000Z
 WassyO/qwen3-4b-instruct-dpo-from-sft-4096_u-10bei_9datasets	adapter	false	2026-02-22T17:05:08.000Z
@@ -3585,6 +3585,7 @@ alfonsodlg/qwen3-4b-codeforces-grpo-con80	finetune	false	2026-12-06T11:51:11.000
 alfonsodlg/qwen3-4b-codeforces-grpo-sin	finetune	false	2026-12-04T14:53:56.000Z
 alfonsodlg/qwen3-4b-codeforces-grpo-sin20	finetune	false	2026-12-06T11:57:16.000Z
 alfonsodlg/qwen3-4b-codeforces-grpo-sin80	finetune	false	2026-12-06T11:50:02.000Z
+alimamaTech/LLM-Ads-Bench-User-LLM	finetune	false	2026-12-22T08:18:14.000Z
 allenai/Molmo2-4B	finetune	false	2025-12-14T22:55:51.000Z
 allenai/Molmo2-VideoPoint-4B	finetune	false	2025-12-16T05:04:52.000Z
 allenai/Molmo3-4B	finetune	false	2026-11-24T19:35:50.000Z
@@ -3917,6 +3918,7 @@ beyoru/Lime	merge	false	2025-08-25T14:36:36.000Z
 beyoru/MinCoder-4B-Exp	finetune	false	2025-10-31T17:37:55.000Z
 bfilar/mql-finetune	finetune	false	2026-05-03T13:35:03.000Z
 bharatverse11/qwen3-4b-text2sql	finetune	false	2026-09-14T13:29:53.000Z
+bhavyaa12/CoSTA_Jeff_4B	adapter	false	2026-12-22T06:39:57.000Z
 biang889/ProAct	finetune	false	2026-02-04T07:14:38.000Z
 billyenrizky/qwen3-4b-secret-review	adapter	false	2026-12-02T18:26:19.000Z
 billyenrizky/qwen3-4b-wc-kind	adapter	false	2026-12-04T01:27:12.000Z
@@ -4615,6 +4617,7 @@ eridon-pro/qwen3-4b-agent-trajectory-lora-8	adapter	false	2026-02-18T01:01:46.00
 eridon-pro/qwen3-4b-agent-trajectory-lora-9	adapter	false	2026-02-18T03:20:48.000Z
 erikkannike/qwen3-4b-deslop	adapter	false	2026-10-15T07:42:54.000Z
 erikkannike/qwen3-4b-deslop-v4	adapter	false	2026-10-17T15:18:06.000Z
+erskine/RadioThink	finetune	false	2026-12-22T10:39:46.000Z
 ertghiu256/qwen3-4b-instruct-human-like-dpo	finetune	false	2025-11-17T11:32:42.000Z
 ervin0307/Qwen3-4B-Instruct-2507-int4-ov	finetune	false	2026-07-30T09:45:42.000Z
 esc511/trip-optimizer-judge	adapter	false	2026-05-23T02:51:30.000Z
@@ -6193,6 +6196,7 @@ lsteno/qwen3-rlm-depth1-r64-a128-lr1e-5-s150-bal35f40v1-lora	adapter	false	2026-
 lsteno/qwen3-rlm-depth1-r64-a128-lr5e-7-s150-bal35f40v1-lora	adapter	false	2026-05-20T23:53:58.000Z
 lucas-mella/Daimon-R	adapter	false	2026-06-30T16:32:31.000Z
 lucasvo1804/gen_MCQ_with_JSON_format	quantized	false	2026-06-01T06:53:38.000Z
+lulushang/SkillFM	finetune	false	2026-11-12T05:33:28.000Z
 lumierenoir/DuplexCascade-PT-BR-V0	quantized	false	2026-08-18T23:00:12.000Z
 luminousresearch/L0-Luau-4B-Instruct	finetune	false	2025-12-15T14:09:39.000Z
 luyuanxu/agent3-qwen3-4b-intent-lora	adapter	false	2026-12-06T08:11:27.000Z

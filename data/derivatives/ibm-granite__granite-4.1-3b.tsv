@@ -4,6 +4,7 @@ AnkitAI/Parable-Granite-4.1-3B-Claude-Fable-5-GGUF	finetune	false	2026-07-13T16:
 Beer-Gut-Boomer/Granite-4.1-3B-Pascal-sm61-GGUF	adapter	false	2026-12-14T09:52:56.000Z
 DevQuasar/ibm-granite.granite-4.1-3b-GGUF	quantized	false	2026-05-01T04:30:17.000Z
 Dzluck/granite-4.1-3b-GGUF	quantized	false	2026-06-24T12:03:50.000Z
+ExemplumLab/granite-4.1-3b-structured-lora-v1	adapter	false	2026-12-22T14:47:33.000Z
 HarmenWessels/granite-4.1-3b-int4-cw-code-ov	quantized	false	2026-06-09T22:34:58.000Z
 HarmenWessels/granite-4.1-3b-int4-cw-ov	quantized	false	2026-06-05T12:14:25.000Z
 HarmenWessels/granite-4.1-3b-int8-ov	quantized	false	2026-06-05T16:43:46.000Z
@@ -34,6 +35,8 @@ barha/granite-4.1-3b-tool-selector	adapter	false	2026-05-31T15:39:43.000Z
 barha/granite-4.1-3b-tool-selector-alora	adapter	false	2026-05-31T22:36:50.000Z
 barha/granite-cti-technique-mapping-lora	adapter	false	2026-06-08T14:10:37.000Z
 barha/imdb-sentiment-lora-smoke	adapter	false	2026-08-12T11:03:52.000Z
+barha/prompt-injection-command-detection-alora	adapter	false	2026-12-21T22:48:24.000Z
+barha/prompt-injection-task-conflict-alora	adapter	false	2026-12-21T22:48:41.000Z
 barha/question-generation-alora	adapter	false	2026-08-12T11:39:36.000Z
 bartowski/ibm-granite_granite-4.1-3b-GGUF	quantized	false	2026-04-29T18:10:32.000Z
 bloomee-app/bloomee-v1-clm-nasasmd-granite4.1-3b	finetune	false	2026-08-23T07:32:48.000Z

@@ -202,6 +202,7 @@ LLM-Uncertainty2/gptoss_20b_all_zhtw_lr1e-6_ep5_64_128_256_simple_cot_v6data_A_m
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr1e-6_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base_40ver	adapter	false	2026-11-17T17:45:50.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base	adapter	false	2026-11-17T17:37:53.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_A_method2_1_2_no_base_40ver	adapter	false	2026-11-17T17:46:13.000Z
+LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_only_answer_loss_A_method2_1_1_2_new	adapter	false	2026-12-21T13:25:21.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_original2_test	adapter	false	2026-12-01T09:03:57.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v6data_original2_test_40ver	adapter	false	2026-12-01T09:12:18.000Z
 LLM-Uncertainty2/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v7_clean_multi_only	adapter	false	2026-12-08T07:03:34.000Z
@@ -452,7 +453,6 @@ a3ilab-llm-uncertainty/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v7_c
 a3ilab-llm-uncertainty/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v7_dirty	adapter	false	2026-10-15T06:26:06.000Z
 a3ilab-llm-uncertainty/gptoss_20b_all_zhtw_lr5e-7_ep5_64_128_256_simple_cot_v7_dirty_40ver	adapter	false	2026-10-15T06:32:05.000Z
 aayambansall/synthsearch-gptoss20b-sft-v1	adapter	false	2026-04-16T06:23:17.000Z
-aayanmishra-ml/Hermes-A1-20B	quantized	false	2025-12-26T11:14:39.000Z
 abnerguzman/test_run_20260211_010759	finetune	false	2026-02-11T12:25:16.000Z
 abnerguzman/test_run_20260212_053607	finetune	false	2026-02-13T00:30:13.000Z
 abnerguzman/test_run_20260306_000457	finetune	false	2026-03-07T02:37:58.000Z

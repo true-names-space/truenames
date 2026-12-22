@@ -2,7 +2,7 @@ Adimasdn/Humaniora	finetune	false	2025-12-10T14:16:09.000Z
 Aqrar1/AqrarAI-V1	finetune	false	2025-12-24T04:59:48.000Z
 Arief1899X/Galuh	finetune	false	2025-12-12T09:53:25.000Z
 CPU-Hybrid-MoE/DeepSeek-V3.2-CPU-NUMA4-AMXINT8	quantized	false	2026-03-14T17:20:22.000Z
-D-Voss/DeepSeek-V3.2-abliterated-FP8	quantized	false	2026-12-11T17:03:31.000Z
+D-Voss/DeepSeek-V3.2-abliterated-FP8	finetune	false	2026-12-11T17:03:31.000Z
 D-Voss/DeepSeek-V3.2-abliterated-MXFP4	quantized	false	2026-12-11T09:46:24.000Z
 Deadh3adspace/test	finetune	false	2025-12-19T06:40:07.000Z
 DevQuasar/deepseek-ai.DeepSeek-V3.2-GGUF	quantized	false	2026-01-31T15:39:10.000Z

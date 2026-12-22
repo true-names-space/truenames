@@ -532,6 +532,7 @@ Xylolabs/gemma-4-31B-it-NVFP4	quantized	false	2026-12-07T14:38:12.000Z
 Xylolabs/gemma-4-31B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T07:03:40.000Z
 Xylolabs/gemma-4-31B-it-tt-model	quantized	false	2026-12-13T12:13:51.000Z
 YCWTG/gemma-4-31B-it-NVFP4A16-GPTQ	quantized	false	2026-04-04T12:38:08.000Z
+Yiriru/gemma-4-31B-it-pure-GGUF	finetune	false	2026-12-22T08:45:36.000Z
 Youssofal/Gemma4-MTPLX-Optimized-Quality	finetune	false	2026-05-06T05:30:36.000Z
 ZeroOneAI/ZEO-Med-2	adapter	true	2026-07-27T05:18:56.000Z
 aaardpark/gemma-4-31B-it_aard-3bit	quantized	false	2026-04-12T07:32:28.000Z
@@ -805,7 +806,7 @@ dr-housemd/G4-MeroMero-v2-31B-exl3-6bpw	quantized	false	2026-08-15T15:50:34.000Z
 dr-housemd/Gemma-4-31B-StyleTune-3.18bpw-H5-exl3	quantized	false	2026-06-28T11:33:37.000Z
 dr-housemd/Gemma-4-Gembrain-X-Core-31B-exl3-4.5bpw	merge	false	2026-08-17T15:37:49.000Z
 dsad34/G4-MeroMero-v2-31B	finetune	false	2026-10-03T02:20:30.000Z
-dubu-stack/gemma-4-31b-it-DUBU	finetune	false	2026-12-19T05:12:30.000Z
+dubu-stack/gemma-4-31b-it-DUBU	quantized	false	2026-12-19T05:12:30.000Z
 dv347/gemma-4-31b_geoquery-baseline	finetune	false	2026-04-20T19:28:26.000Z
 dv347/gemma-4-31b_geoquery-mixed-r0.1	finetune	false	2026-04-20T22:54:58.000Z
 dv347/gemma-4-31b_mg-verilog-baseline	finetune	false	2026-04-21T01:26:10.000Z
@@ -1029,6 +1030,7 @@ lig-accuver/AccuLM-1.0-31B	finetune	true	2026-11-09T07:37:21.000Z
 lilux99/gemma-4-31B-it-F32-GGUF	quantized	false	2026-07-16T06:45:57.000Z
 linseryer/Gemma-4-31B-IT-NVFP4	quantized	false	2026-04-11T00:27:37.000Z
 listeningpost/LP-Decision-31B	finetune	false	2026-12-03T01:44:01.000Z
+listeningpost/chip-med-ocr-31b	adapter	false	2026-12-22T12:00:26.000Z
 listeningpost/decidevision31b	finetune	false	2026-12-05T03:12:48.000Z
 listeningpost/gemma-4-31B-it-LookAtMyQuant	quantized	false	2026-12-13T09:30:59.000Z
 litert-community/gemma-4-31B-it-litert-lm	quantized	false	2026-07-11T02:44:06.000Z
@@ -1133,6 +1135,7 @@ necroyancer/gemma-4-31B-it-NVFP4-turbo-vision	quantized	false	2026-04-26T21:11:1
 netprojects/gemma-4-31B-it-LayerFit-MLX-2.5bit	quantized	false	2026-11-29T06:03:52.000Z
 netprojects/gemma-4-31B-it-LayerFit-MLX-3bit	quantized	false	2026-11-29T06:01:36.000Z
 netprojects/gemma-4-31B-it-LayerFit-MLX-4bit	quantized	false	2026-11-29T05:58:33.000Z
+netprojects/gemma-4-31B-it-LayerFit-TCQ-MLX-2.5bit	quantized	false	2026-12-22T05:45:17.000Z
 nguyenthilaitrieulong/Huihui-gemma-4-31B-it-abliterated-v2	finetune	false	2026-08-04T09:57:38.000Z
 nguyenthilaitrieulong/gemma-4-31B-it-abliterated	adapter	false	2026-08-04T09:58:34.000Z
 nightmedia/gemma-4-31B-it-mxfp4-mlx	quantized	false	2026-04-02T18:42:28.000Z
