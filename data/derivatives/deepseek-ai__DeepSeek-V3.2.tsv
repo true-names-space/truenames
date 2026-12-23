@@ -60,6 +60,7 @@ peoplethatlikeai/test	finetune	false	2026-03-10T13:57:43.000Z
 psy191190/LimitlessAGI	finetune	true	2025-12-17T13:30:15.000Z
 sarthak2314/indicbart-hindi-gec-v2	finetune	false	2025-11-12T22:20:43.000Z
 sjug/DeepSeek-V3.2-MLX-4bit	finetune	false	2025-12-04T18:45:17.000Z
+skafte/DeepSeek-V3.2-DSA-Indexer-GGUF	finetune	false	2026-12-23T20:43:07.000Z
 sszymczyk/DeepSeek-V3.2-nolight-GGUF	quantized	false	2026-01-05T14:50:19.000Z
 tpnlabs/DeepSeek-V3.2-uncensored	adapter	false	2026-12-08T14:27:30.000Z
 ubicloud/DeepSeek-V3.2-Pruned-15B	quantized	false	2026-03-20T18:38:19.000Z

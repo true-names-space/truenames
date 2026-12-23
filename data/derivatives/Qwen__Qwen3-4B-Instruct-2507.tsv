@@ -575,6 +575,7 @@ Chiaki111/qwen3-4b-lora-exp6	adapter	false	2026-04-25T16:42:16.000Z
 Chiaki111/qwen3-4b-lora-exp7	adapter	false	2026-04-26T20:28:51.000Z
 Chiaki111/qwen3-4b-structured-dpo-merged9-v1	finetune	false	2026-02-07T13:27:44.000Z
 Chris4K/readbook-qwen3-4b-r1	finetune	false	2026-12-12T12:06:17.000Z
+ChrisR05/t4-semantic-clf-v4-qwen3-4b	finetune	false	2026-12-23T16:51:49.000Z
 ChrysDavid/djo-1-gguf	quantized	false	2026-10-25T11:25:59.000Z
 Churun001/your-lora-repo2	adapter	false	2026-02-24T12:12:43.000Z
 CianDev/dpo-qwen-cot-merged	finetune	false	2026-02-02T11:14:46.000Z
@@ -760,6 +761,7 @@ Ellbendls/Qwen-3-4b-Text_to_SQL	finetune	false	2025-09-16T05:19:05.000Z
 Elvisvidit/cricket-match-analyst-fantasy-adapter	adapter	false	2026-08-07T07:14:10.000Z
 Elvisvidit/cricket-match-analyst-qna-adapter	adapter	false	2026-08-07T07:14:05.000Z
 Elvisvidit/cricket-match-analyst-report-adapter	adapter	false	2026-08-07T07:14:00.000Z
+EngFaizan/qwen3-4b-amazon-appliances-qlora-merged	adapter	false	2026-12-02T10:47:49.000Z
 EriUmezawa/qwen3-4b-structeval-sft	adapter	false	2026-02-07T09:40:33.000Z
 Eslzzyl/Qwen3-4B-Instruct-2507-AWQ	quantized	false	2025-08-12T10:54:36.000Z
 EuLLM/legal-it-4b	finetune	false	2026-10-04T20:26:14.000Z
@@ -6904,6 +6906,7 @@ msyu1020/Qwen3-4B-Instruct-2507-Q3_K_M-GGUF	quantized	false	2025-10-30T10:57:56.
 msyu1020/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF	quantized	false	2025-10-30T10:56:11.000Z
 msyu1020/Qwen3-4B-Instruct-2507-Q5_K_M-GGUF	quantized	false	2025-10-30T10:59:29.000Z
 msyu1020/Qwen3-4B-Instruct-2507-Q8_0-GGUF	quantized	false	2025-10-30T11:00:37.000Z
+mtcicero26/fiberbrowser-copilot-4b-v6-q4	quantized	false	2026-12-23T16:09:10.000Z
 muhammadnoman76/Lughaat-2.0-4B-Instruct	finetune	true	2026-01-20T22:23:31.000Z
 mujeebk/ap-env-sft-v2	finetune	false	2026-11-13T14:03:40.000Z
 mujeebk/ap-env-sft-v2-adapter	adapter	false	2026-11-13T14:03:41.000Z
@@ -8428,6 +8431,8 @@ suryatmodulus/FastContext-1.0-4B-SFT	finetune	false	2026-06-30T22:19:27.000Z
 suryatmodulus/fable-traces	finetune	false	2026-07-03T23:15:22.000Z
 suryavanshi/halo-order-changes	adapter	false	2026-12-08T02:48:27.000Z
 sv314/workpaper-slm-v0.1-GGUF	quantized	false	2026-11-24T00:57:16.000Z
+sv314/workpaper-slm-v0.5-lora	adapter	false	2026-12-22T23:47:10.000Z
+sv314/workpaper-slm-v0.5-nf4merge-GGUF	quantized	false	2026-12-23T05:52:59.000Z
 swadeshb/qwen3-4b-instruct-2507-dr-grpo-math17k-cf_dr_grpo-seed42	finetune	false	2026-09-23T06:34:02.000Z
 swadeshb/qwen3-4b-instruct-2507-dr-grpo-math17k-dr_grpo-seed42	finetune	false	2026-09-23T06:33:52.000Z
 swadeshb/qwen3-4b-instruct-2507-dr-grpo-math17k-scc_dr_grpo-seed42	finetune	false	2026-09-23T06:34:19.000Z
@@ -9453,6 +9458,7 @@ zerg2187/lora_structeval_t_qwen3_penalty_tokens_v4	adapter	false	2026-02-07T09:0
 zerg2187/lora_structeval_t_qwen3_penalty_tokens_v5	adapter	false	2026-02-07T09:29:03.000Z
 zerg2187/main-comp	adapter	false	2026-02-03T15:16:42.000Z
 zeromodels/qwen3-4b-instruct-2507	finetune	false	2026-08-13T05:03:11.000Z
+zhaochenyang20/voxt-ios-models	finetune	false	2026-12-23T19:08:52.000Z
 zhengchy/Qwen3-4B-Instruct-2507-ov	finetune	false	2025-08-14T07:10:12.000Z
 zhezi12138/Qwen3-4B-formal-r1-RL-50iter-seed42	finetune	false	2026-09-07T09:33:45.000Z
 zhiqix/PUM	adapter	false	2026-06-08T05:20:13.000Z

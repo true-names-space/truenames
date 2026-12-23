@@ -16,6 +16,8 @@ Ashwinxs/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-10-30T12:10:
 AstoriasAI/GLM-5.3-Flash-Abliterated-MXFP4	quantized	true	2026-11-24T17:38:58.000Z
 AtomicChat/GLM-5.3-Flash-GGUF	quantized	false	2026-08-26T14:18:01.000Z
 AustinM731/glm-5.3-flash-iqr-v4-mtp	quantized	false	2026-11-27T15:30:31.000Z
+Averlon/Cynos-GLM-5.3-Flash-abliterated	finetune	true	2026-12-23T19:51:47.000Z
+Averlon/Cynos-GLM-5.3-Flash-abliterated-lora	adapter	true	2026-12-23T18:28:00.000Z
 Avifenesh/GLM-5.3-Flash-NVFP4	quantized	false	2026-08-28T15:28:03.000Z
 Avifenesh/GLM-5.3-Flash-NVFP4-B200-hybrid	quantized	false	2026-09-04T11:37:07.000Z
 Avifenesh/GLM-5.3-Flash-NVFP4-spark-mix	quantized	false	2026-11-25T00:56:07.000Z

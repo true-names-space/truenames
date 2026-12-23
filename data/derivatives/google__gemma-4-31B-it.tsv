@@ -595,7 +595,6 @@ armanibadboy/discrete-weight-language-gemma-4-31b-it-all-linear	finetune	false	2
 armanibadboy/gemma-4-31b-it-route-b-perhead-k37	finetune	false	2026-04-17T12:24:59.000Z
 arpdevgroup/gemma-4-31B-it-claude-opus-4.8-max-thinking-mxfp8-mlx	quantized	false	2026-06-21T23:45:10.000Z
 arthurcollet/gemma-4-31B-it-mlx-mxfp8	quantized	false	2026-04-02T17:21:32.000Z
-asf0/gemma-4-31B-it-GSQ-W4A16	quantized	false	2026-12-23T01:20:53.000Z
 asswa2/Gemma-4-31B-it-abliterated	quantized	false	2026-04-08T12:26:10.000Z
 avrik-ai/Avrik-Max-31B	finetune	false	2026-10-11T21:09:10.000Z
 axteam/gemma-4-31B-it-AWQ-4bit	quantized	false	2026-10-10T16:48:06.000Z

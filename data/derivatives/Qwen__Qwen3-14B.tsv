@@ -1861,6 +1861,7 @@ pb09204048/CRISP	finetune	false	2026-07-02T04:32:58.000Z
 pb09204048/CRISP-Qwen3-14B-LoRA	adapter	false	2026-12-22T02:22:39.000Z
 pb09204048/CRISP-Qwen3-14B-v1	finetune	false	2026-07-02T15:03:01.000Z
 pb09204048/CRISP-Qwen3-14B-v2	finetune	false	2026-07-02T15:03:02.000Z
+petlja/Qwen3-14B-sr-teaching-assistant-lora	adapter	false	2026-12-23T12:51:10.000Z
 phaseshift-studio/mtron-qwen	adapter	false	2026-07-31T16:42:13.000Z
 pinilDissanayaka/Fine-tune-Qwen3-14B-for-Reasoning	finetune	false	2025-08-04T02:25:01.000Z
 piykumar05i/pikoder-staff-engineer-14b	adapter	false	2026-07-10T05:28:40.000Z
@@ -2037,6 +2038,7 @@ w3en2g/EM_QTA_Qwen3-14B_bad_medical_advice_1003_6k	finetune	false	2026-05-06T07:
 wa3dbk/tune-mt-alexandria-qwen3-14b	adapter	false	2026-12-01T23:28:49.000Z
 was98105/qwen3-14b-lora	adapter	false	2026-12-07T04:46:31.000Z
 whysue/Qwen3-14B-why	finetune	false	2026-07-26T11:59:41.000Z
+williamli0623/llf-metaworld-qwen-loras	adapter	false	2026-12-23T15:35:50.000Z
 winglian/pirate-qwen-14B	adapter	false	2025-05-05T21:23:22.000Z
 wyrkevin/BSR-14B	finetune	false	2026-09-07T04:39:03.000Z
 wyt2000/CodeV-SVA-14B	finetune	false	2025-11-22T11:45:05.000Z
