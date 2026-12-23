@@ -4,11 +4,15 @@ AnkitAI/Parable-Granite-4.1-3B-Claude-Fable-5-GGUF	finetune	false	2026-07-13T16:
 Beer-Gut-Boomer/Granite-4.1-3B-Pascal-sm61-GGUF	adapter	false	2026-12-14T09:52:56.000Z
 DevQuasar/ibm-granite.granite-4.1-3b-GGUF	quantized	false	2026-05-01T04:30:17.000Z
 Dzluck/granite-4.1-3b-GGUF	quantized	false	2026-06-24T12:03:50.000Z
+ExemplumLab/granite-4.1-3b-code-config-lora-v1	adapter	false	2026-12-23T10:51:36.000Z
+ExemplumLab/granite-4.1-3b-code-quality-lora-v1	adapter	false	2026-12-23T10:52:24.000Z
 ExemplumLab/granite-4.1-3b-http-api-lora-v1	adapter	false	2026-12-22T16:02:11.000Z
 ExemplumLab/granite-4.1-3b-log-lora-v1	adapter	false	2026-12-22T16:04:20.000Z
 ExemplumLab/granite-4.1-3b-ops-json-lora-v1	adapter	false	2026-12-22T16:06:27.000Z
 ExemplumLab/granite-4.1-3b-planning-lora-v1	adapter	false	2026-12-22T16:08:37.000Z
+ExemplumLab/granite-4.1-3b-retrieval-rerank-lora-v1	adapter	false	2026-12-23T10:54:00.000Z
 ExemplumLab/granite-4.1-3b-semantic-lora-v1	adapter	false	2026-12-22T16:10:31.000Z
+ExemplumLab/granite-4.1-3b-specialist-translation-v1	adapter	false	2026-12-23T10:53:07.000Z
 ExemplumLab/granite-4.1-3b-structured-lora-v1	adapter	false	2026-12-22T14:47:33.000Z
 HarmenWessels/granite-4.1-3b-int4-cw-code-ov	quantized	false	2026-06-09T22:34:58.000Z
 HarmenWessels/granite-4.1-3b-int4-cw-ov	quantized	false	2026-06-05T12:14:25.000Z

@@ -69,6 +69,7 @@ Alogotron/GameTheory-Reasoner-v2-sft-verified	finetune	false	2026-07-01T15:10:41
 AlphaGaO/UIGEN-T3-14B-Preview-GPTQ	adapter	false	2025-06-11T08:53:26.000Z
 AlphaOxO/Qwen3-14B-NVFP4	quantized	false	2026-04-10T10:42:23.000Z
 AltByte/Qwenspiracy	finetune	false	2025-07-22T21:23:46.000Z
+AmaLS367/Qwen3-14B-AmaFloat	finetune	false	2026-12-23T07:34:17.000Z
 AmpereComputing/qwen-3-14b-gguf	quantized	false	2025-07-23T18:54:40.000Z
 Antigma/Qwen3-14B-GGUF	quantized	false	2025-04-29T02:58:41.000Z
 Apel-sin/qwen3-14b-exl2	finetune	false	2025-05-13T19:39:18.000Z
@@ -1857,6 +1858,7 @@ pate2464/Qwen3-14B-Q6_K-GGUF	quantized	false	2026-03-13T07:30:07.000Z
 pavanyadav/agentic-14B-lora-model	adapter	false	2025-11-28T14:08:30.000Z
 pawanpaudel93/Qwen3-14B-int4-ov	quantized	false	2026-12-03T09:34:18.000Z
 pb09204048/CRISP	finetune	false	2026-07-02T04:32:58.000Z
+pb09204048/CRISP-Qwen3-14B-LoRA	adapter	false	2026-12-22T02:22:39.000Z
 pb09204048/CRISP-Qwen3-14B-v1	finetune	false	2026-07-02T15:03:01.000Z
 pb09204048/CRISP-Qwen3-14B-v2	finetune	false	2026-07-02T15:03:02.000Z
 phaseshift-studio/mtron-qwen	adapter	false	2026-07-31T16:42:13.000Z
@@ -2012,7 +2014,6 @@ ubicloud/SWE-Eff-14B	adapter	false	2026-06-04T12:20:56.000Z
 ubicloud/SWE-Eff-Hard-14B	adapter	false	2026-06-04T12:20:57.000Z
 ubicloud/SWE-Qwen3-14B	adapter	false	2026-06-06T13:33:09.000Z
 uisikdag/qwen3-14b-tr-wiki-monthly-qlora	adapter	false	2025-12-14T16:40:58.000Z
-unamedai/KateAI	finetune	false	2024-07-31T07:31:28.000Z
 unpairedelectron07/ChessGRPO-The-Weight-of-Silence	adapter	false	2026-07-28T09:28:51.000Z
 unsloth/Qwen3-14B	finetune	false	2025-04-28T03:52:32.000Z
 unsloth/Qwen3-14B-128K-GGUF	quantized	false	2025-04-29T11:49:24.000Z

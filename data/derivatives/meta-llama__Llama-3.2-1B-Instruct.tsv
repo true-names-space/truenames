@@ -1538,6 +1538,7 @@ evanto/shorsum-1b	finetune	false	2026-06-03T08:20:55.000Z
 executorch-community/Llama-3.2-1B-Instruct-ET	quantized	false	2024-11-23T10:52:16.000Z
 executorch-community/Llama-3.2-1B-Instruct-ExecuTorch-WebGPU	quantized	false	2026-10-15T04:00:18.000Z
 experimentalmachines/Llama-3.2-1B-Instruct-ExecuTorch	quantized	false	2026-09-13T11:53:56.000Z
+experimentalmachines/Llama-3.2-1B-Instruct-q8kv-ExecuTorch	quantized	false	2026-12-23T10:48:17.000Z
 ezhf2024/Llama-3_2-ft	finetune	false	2025-02-03T23:26:43.000Z
 factagent-bench/t6-weight-edits	finetune	false	2026-12-06T20:13:07.000Z
 faizan2321/loan-assistant-lora	adapter	false	2025-08-21T05:17:16.000Z

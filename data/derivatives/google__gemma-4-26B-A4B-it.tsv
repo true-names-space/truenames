@@ -6,6 +6,7 @@
 9r4n4y/SOV-Transcribe-1-backup	finetune	false	2026-11-19T08:15:29.000Z
 APMIC/ACE-3-26B-A4B-Preview	finetune	true	2026-10-07T02:25:58.000Z
 APMIC/ACE-3-F-26B-A4B	finetune	true	2026-08-20T03:37:07.000Z
+ASUS-OCIS/Gemma-4-26B-A4B-ZenniAgent-GGUF	finetune	true	2026-12-17T02:50:35.000Z
 AbteeXAILab/lumynax-infused-gemma4-26b-a4b-gguf	quantized	false	2026-05-09T08:12:54.000Z
 AdvRahul/gemma-4-26B-A4B-it-mlx-4Bit	quantized	false	2026-04-18T22:01:40.000Z
 AiAF/gemma-4-26B-A4B-it_GGUF	quantized	false	2026-04-12T12:59:00.000Z
@@ -734,6 +735,8 @@ janekm/gemma-4-26b-a4b-no-slop-sft	adapter	false	2026-12-10T11:58:12.000Z
 jaromer/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP	quantized	false	2026-07-23T10:00:23.000Z
 jaromer/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-06-17T18:56:26.000Z
 jarvis-pet/gemma-4-26B-A4B-int4-ov	quantized	false	2026-06-18T04:41:20.000Z
+jasonjimnz/BOE-SHEL-ckpt-gemma4-01-it1-adapter	adapter	false	2026-12-21T22:45:40.000Z
+jasonjimnz/BOE-SHEL-gemma4-t01-test-adapter	adapter	false	2026-12-21T22:09:34.000Z
 jayEngineered/halo-ft-gemma-transparency-lora	adapter	false	2026-12-13T10:43:46.000Z
 jayEngineered/mouse-gemma4-26b-ft-gemma	finetune	false	2026-12-12T01:05:57.000Z
 jenerallee78/gemma-4-26B-A4B-it-ara-abliterated	quantized	false	2026-04-06T20:51:52.000Z

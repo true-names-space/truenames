@@ -77,6 +77,7 @@ Cyclone-Labs/Eon-Blossom-V2-31B	merge	false	2026-09-10T21:21:01.000Z
 Cyclone-Labs/Lucent-Witch-31B	merge	false	2026-09-21T00:51:34.000Z
 Cyclone-Labs/Lucid-Shadow-31B	merge	false	2026-09-12T14:58:51.000Z
 Cyclone-Labs/Lunar-Trace-31B	merge	false	2026-10-30T20:28:21.000Z
+Cyclone-Labs/Scorching-Midnight-31B	merge	false	2026-12-20T02:38:20.000Z
 Cyclone-Labs/Solar-Dawn-31B	merge	false	2026-09-01T22:26:07.000Z
 Cyclone-Labs/Starless-Seraph-31B	merge	false	2026-08-28T21:12:19.000Z
 Cyclone-Labs/Starlight-Synthesis-31B	merge	false	2026-09-09T19:19:54.000Z
@@ -185,6 +186,7 @@ Faaizun/gemma-4-31B-it-GGUF	quantized	false	2026-08-04T14:31:26.000Z
 FakeRockert543/gemma-4-31b-it-MLX-4bit	quantized	false	2026-04-03T14:06:41.000Z
 FakeRockert543/gemma-4-31b-it-MLX-8bit	quantized	false	2026-04-03T14:07:21.000Z
 FakeRockert543/gemma-4-31b-it-MLX-bf16	finetune	false	2026-04-03T14:08:25.000Z
+FlashUniQ/Gemma-4-31B-it-FlashUniQ-GGUF	quantized	false	2026-12-18T14:12:44.000Z
 FreedomAISVR/Gemma-4-31B-it-NVFP4-GGUF	quantized	false	2026-05-18T13:26:26.000Z
 GarvinBhati/gemma-4-31b-indic-rys	adapter	false	2026-07-29T20:54:22.000Z
 GotoAI-Inc/gemma-4-31B-it-W4A16	quantized	false	2026-08-22T06:36:55.000Z
@@ -300,6 +302,7 @@ Mapika/decider-chat-gemma4-31b	finetune	false	2026-09-29T20:34:21.000Z
 Maxibadz/GameHelper	finetune	false	2026-04-08T10:59:45.000Z
 MeTask-Rain/MetaDecision-31B-Rain	adapter	false	2026-10-31T04:14:08.000Z
 MeTask-Rain/MetaDecision-31B-Rain-v2.3d	adapter	false	2026-11-13T14:18:51.000Z
+MeTask-Rain/MetaDecision-31B-Rain-v3.2	quantized	false	2026-12-23T13:35:42.000Z
 MeTask-Rain/metask-jev-rain-31B-trained	adapter	false	2026-10-11T16:39:58.000Z
 MeerDevelopment/gemma-4-31B-it-nl-lora	adapter	false	2026-11-04T14:24:57.000Z
 MikeM10/gemma-4-31B-it-GGUF	quantized	false	2026-12-17T21:36:55.000Z
@@ -592,6 +595,7 @@ armanibadboy/discrete-weight-language-gemma-4-31b-it-all-linear	finetune	false	2
 armanibadboy/gemma-4-31b-it-route-b-perhead-k37	finetune	false	2026-04-17T12:24:59.000Z
 arpdevgroup/gemma-4-31B-it-claude-opus-4.8-max-thinking-mxfp8-mlx	quantized	false	2026-06-21T23:45:10.000Z
 arthurcollet/gemma-4-31B-it-mlx-mxfp8	quantized	false	2026-04-02T17:21:32.000Z
+asf0/gemma-4-31B-it-GSQ-W4A16	quantized	false	2026-12-23T01:20:53.000Z
 asswa2/Gemma-4-31B-it-abliterated	quantized	false	2026-04-08T12:26:10.000Z
 avrik-ai/Avrik-Max-31B	finetune	false	2026-10-11T21:09:10.000Z
 axteam/gemma-4-31B-it-AWQ-4bit	quantized	false	2026-10-10T16:48:06.000Z
@@ -843,6 +847,7 @@ eyes-ml/gemma-4-31B-it-qat4_0-bf16	finetune	false	2026-06-05T18:25:42.000Z
 felipeconqueso/gemma-4-31b-it-abliterated	finetune	false	2026-04-08T02:01:18.000Z
 fenyo/4xH100-MonEspaceSante-ablations-LoRA	finetune	false	2026-11-11T08:38:57.000Z
 fenyo/4xH100-gemma-4-31B-it-MonEspaceSante	finetune	false	2026-11-11T01:57:39.000Z
+fermentedDairy/gemma-4-31B-it-GGUF-text-only-mtp	quantized	false	2026-12-23T09:36:36.000Z
 fjotur/gemma-4-31B-it-integer	quantized	false	2026-12-15T06:25:47.000Z
 flaitenberger/economize-eagle3-gemma-4-31B-it	adapter	false	2026-11-04T18:42:56.000Z
 flaitenberger/economize-early-exit-gemma-4-31B-it	adapter	false	2026-11-04T18:43:22.000Z
