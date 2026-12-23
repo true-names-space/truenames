@@ -989,6 +989,7 @@ HLSN/dpo-qwen-cot-merged	finetune	false	2026-02-06T14:49:50.000Z
 HLSN/qwen3-4b-structured-output-lora-02	adapter	false	2026-02-15T09:42:54.000Z
 HLSN/qwen3-4b-structured-output-lora-03	adapter	false	2026-02-15T12:44:33.000Z
 HLSN/qwen3-4b-structured-output-lora-v1	adapter	false	2026-02-07T15:26:43.000Z
+HMSOFT/Batona-Qwen3-4B-LoRA-GGUF	adapter	false	2026-12-23T02:54:07.000Z
 HMSOFT/Loupe-Qwen3-4B-LoRA-GGUF	adapter	false	2026-12-22T08:51:55.000Z
 HSakakura/LLM2025-lora-repo	adapter	false	2026-02-18T01:05:51.000Z
 HSfukagawa/qwen3-4b-structured-output-lora	adapter	false	2026-02-22T06:12:20.000Z
@@ -6135,6 +6136,7 @@ lihaoxin2020/qwen3-4b-refiner-gpt54-ep3	finetune	false	2026-04-18T08:06:38.000Z
 limanox/gabe-4b-Q8_0-GGUF	quantized	false	2026-01-26T03:05:23.000Z
 lingzhiyxp/latentmas-aligner-qwen3-4b-instruct	finetune	true	2026-08-29T23:04:55.000Z
 linlp22/SC-Embedding-4B	adapter	false	2026-10-24T07:16:17.000Z
+lino-watch/Lino-01-Qwen3-4B-Instruct-2507	finetune	false	2026-12-23T03:28:50.000Z
 liodon-ai/Qwen3-4B-Instruct-2507-FP8	quantized	false	2026-12-06T11:53:44.000Z
 liodon-ai/Qwen3-4B-Instruct-2507-ONNX	quantized	false	2026-08-30T04:06:02.000Z
 liodon-ai/Qwen3-4B-Instruct-2507-imatrix-GGUF	quantized	false	2026-07-12T08:31:18.000Z

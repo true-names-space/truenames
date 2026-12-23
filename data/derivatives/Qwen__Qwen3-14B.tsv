@@ -252,6 +252,7 @@ NiuTrans/GRAM-Qwen3-14B-RewardModel	finetune	false	2025-06-11T04:52:22.000Z
 NousResearch/Hermes-4-14B	finetune	false	2025-08-30T20:12:05.000Z
 NousResearch/Hermes-4-14B-FP8	quantized	false	2025-08-29T19:33:37.000Z
 NousResearch/NousCoder-14B	finetune	false	2025-12-23T07:44:59.000Z
+NovusEdge/caltrans-spec-mapper-qwen3-14b	adapter	false	2026-12-23T02:33:44.000Z
 OMP123/Qwen3-14B-Q8_0-GGUF	quantized	false	2025-04-28T21:24:49.000Z
 Om22s/alexandria-qwen3-14b-rightsclean-speaker-attribution-attrv1	adapter	false	2026-09-15T20:27:17.000Z
 Om22s/alexandria-qwen3-14b-speaker-attribution-attrv1	adapter	false	2026-09-05T18:58:27.000Z

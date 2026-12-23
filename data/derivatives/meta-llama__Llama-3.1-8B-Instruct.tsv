@@ -1593,6 +1593,7 @@ Khamad/llama3.1-8b-lora	adapter	false	2025-12-31T01:46:03.000Z
 KhanCold/llama3-8b-spader	finetune	false	2026-03-17T14:11:17.000Z
 Khimari/Meta-Llama-3.1-8B-Instruct-Q8_0-GGUF	quantized	false	2024-08-28T07:46:30.000Z
 Khyatimirani/pcos-fertility-llama3-8b-lora	finetune	false	2026-02-04T07:45:08.000Z
+Kicaulah/Llama-3.1-8B-Instruct-Uncensored-QLoRA	adapter	false	2026-12-22T22:21:11.000Z
 Kin120300/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF	quantized	false	2026-03-22T17:45:10.000Z
 KiruuPixel/100-1eb-pag-llama-3.1	quantized	false	2026-09-17T07:26:12.000Z
 KissanAI/Dhenu2-In-CRSA-Exp	finetune	false	2024-12-10T06:55:33.000Z

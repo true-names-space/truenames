@@ -331,6 +331,7 @@ Nakshsolanki/indus-n-1.5-pro-preview	adapter	false	2026-11-21T13:45:51.000Z
 Naphula-Archives/Goetia-31B-v1	merge	false	2026-05-23T08:16:51.000Z
 NeoRoth/gemma-4-31b-it-mxfp4-mlx	finetune	false	2026-04-21T13:03:22.000Z
 NeoRoth/gemma-4-31b-it-qat-q4_0-mlx	finetune	false	2026-06-06T14:04:37.000Z
+NetoAISolutions/TSLAM-G31B	finetune	true	2026-11-05T22:26:20.000Z
 NetoAISolutions/TSLAM-G31B-v3	finetune	true	2026-11-20T15:08:28.000Z
 Neural-ICE/Gemma-4-31B-IT-NVFP4	quantized	false	2026-04-07T19:51:07.000Z
 Neural-ICE/Gemma-4-31B-IT-NVFP4-24GB-compact	quantized	false	2026-04-07T23:06:00.000Z
@@ -947,7 +948,7 @@ joshycodes/gemma-4-31b-it-self-authored-sdf	finetune	false	2026-09-18T21:18:24.0
 jsantillana/gemma-4-31B-it-abliterated	finetune	false	2026-11-08T06:05:33.000Z
 jtchen0528/gemma-4-31B-it-FP8	quantized	true	2026-07-10T02:11:20.000Z
 jzofe/Gemma-4-31B-Uncensored-Heretic-GGUF	quantized	false	2026-04-05T18:03:59.000Z
-kabcnd/Kenzan-Gemma-4-31B-PinGrid-GGUF	quantized	false	2026-11-21T09:15:29.000Z
+kabcnd/Kenzan-Gemma-4-31B-PinGrid-GGUF	quantized	true	2026-11-21T09:15:29.000Z
 kai-os/gemma4-31b-Opus-4.6-reasoning	adapter	false	2026-04-03T01:48:42.000Z
 kailasa-ngpt/gemma-4-31b-tamil-devanagari-ocr-bf16	finetune	false	2026-08-28T10:59:13.000Z
 kailasa-ngpt/gemma-4-31b-tamil-devanagari-ocr-fp8	quantized	false	2026-08-28T10:59:13.000Z

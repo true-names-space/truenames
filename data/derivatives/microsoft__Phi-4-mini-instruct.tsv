@@ -55,6 +55,7 @@ Echo9Zulu/Phi-4-mini-instruct-OpenVINO	finetune	false	2025-05-20T20:19:53.000Z
 EclairJ/phi-4-mini-lora	finetune	false	2025-06-25T08:16:47.000Z
 Edge-Quant/Phi-4-mini-instruct-Q4_K_M-GGUF	quantized	false	2025-11-30T15:02:01.000Z
 Emar7/phi4-finance-finetuned	adapter	false	2026-03-03T12:40:32.000Z
+EmogheneAkpomedaye/Phi-4-mini-instruct-GGUF	quantized	false	2026-12-22T22:50:49.000Z
 ErtasAI/Phi-4-mini-instruct	finetune	false	2026-07-19T06:04:06.000Z
 ErtasAI/Phi-4-mini-instruct-bnb-4bit	quantized	false	2026-07-16T09:19:46.000Z
 FataLabs/Rho1	finetune	false	2026-12-13T06:20:43.000Z
@@ -405,7 +406,7 @@ juwon1105/RLCC-phi4mini-bigmathdigits5000	finetune	false	2026-08-20T05:29:15.000
 juwon1105/RLCC-phi4mini-bigmathdigits5000-lora	finetune	false	2026-08-21T02:18:20.000Z
 juwon1105/RLCR-phi4mini-bigmathdigits5000	finetune	false	2026-08-20T05:25:47.000Z
 juwon1105/RLCR-phi4mini-bigmathdigits5000-lora	finetune	false	2026-08-21T02:18:04.000Z
-kabcnd/Kenzan-Yoku-3.8B-PinGrid-GGUF	quantized	false	2026-11-25T00:48:57.000Z
+kabcnd/Kenzan-Yoku-3.8B-PinGrid-GGUF	quantized	true	2026-11-25T00:48:57.000Z
 kalle07/phi-4-mini-instruct-heretic_R6_K007_bf16-gguf	quantized	false	2026-02-18T14:51:59.000Z
 keisuke-miyako/Phi-4-mini-instruct-gguf-q4_k_m	quantized	false	2026-01-19T02:32:07.000Z
 keisuke-miyako/Phi-4-mini-instruct-onnx-int4	quantized	false	2026-01-04T16:13:51.000Z

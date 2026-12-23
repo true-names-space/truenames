@@ -819,3 +819,14 @@
 {"ts": "2026-12-22T21:10:10Z", "base": "ibm-granite/granite-4.1-3b", "repo": "ExemplumLab/granite-4.1-3b-planning-lora-v1", "kind": "appeared"}
 {"ts": "2026-12-22T21:10:10Z", "base": "ibm-granite/granite-4.1-3b", "repo": "ExemplumLab/granite-4.1-3b-semantic-lora-v1", "kind": "appeared"}
 {"ts": "2026-12-22T21:10:10Z", "base": "mistralai/Mistral-7B-Instruct-v0.2", "repo": "jeiku/Zephyr_beta_32k_7B", "kind": "deleted"}
+{"ts": "2026-12-23T03:58:24Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "HMSOFT/Batona-Qwen3-4B-LoRA-GGUF", "kind": "appeared"}
+{"ts": "2026-12-23T03:58:24Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "lino-watch/Lino-01-Qwen3-4B-Instruct-2507", "kind": "appeared"}
+{"ts": "2026-12-23T03:58:24Z", "base": "Qwen/Qwen3-14B", "repo": "NovusEdge/caltrans-spec-mapper-qwen3-14b", "kind": "appeared"}
+{"ts": "2026-12-23T03:58:24Z", "base": "zai-org/GLM-5.3-Flash", "repo": "xobtcxbusiness/GLM-5.3-Flash-abliterated", "kind": "appeared"}
+{"ts": "2026-12-23T03:58:24Z", "base": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD", "repo": "webmp3/Sakura-MiMo-V2.6-Flash-MOPD-P160-GGUF", "kind": "deleted"}
+{"ts": "2026-12-23T03:58:24Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "Kicaulah/Llama-3.1-8B-Instruct-Uncensored-QLoRA", "kind": "appeared"}
+{"ts": "2026-12-23T03:58:24Z", "base": "google/gemma-4-31B-it", "repo": "NetoAISolutions/TSLAM-G31B", "kind": "appeared"}
+{"ts": "2026-12-23T03:58:24Z", "base": "google/gemma-4-31B-it", "repo": "kabcnd/Kenzan-Gemma-4-31B-PinGrid-GGUF", "kind": "gated"}
+{"ts": "2026-12-23T03:58:24Z", "base": "google/gemma-4-26B-A4B-it", "repo": "parsecai/prosody", "kind": "appeared"}
+{"ts": "2026-12-23T03:58:24Z", "base": "microsoft/Phi-4-mini-instruct", "repo": "EmogheneAkpomedaye/Phi-4-mini-instruct-GGUF", "kind": "appeared"}
+{"ts": "2026-12-23T03:58:24Z", "base": "microsoft/Phi-4-mini-instruct", "repo": "kabcnd/Kenzan-Yoku-3.8B-PinGrid-GGUF", "kind": "gated"}

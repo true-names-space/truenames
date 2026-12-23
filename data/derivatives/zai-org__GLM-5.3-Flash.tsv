@@ -381,6 +381,7 @@ wuxsaw/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-11-06T15:46:35
 xautonomics/GLM-5.3-Flash-UD-IQ4_XS.LAYR.GGUF	quantized	false	2026-09-14T03:53:17.000Z
 xikron/GLM-5.3-Flash-MLX-164.8GB	quantized	false	2026-11-20T05:44:08.000Z
 xikron/GLM-5.3-Flash-MLX-170.2GB	quantized	false	2026-11-20T05:44:07.000Z
+xobtcxbusiness/GLM-5.3-Flash-abliterated	quantized	false	2026-12-23T00:43:16.000Z
 yamz-labs/GLM-5.3-Flash-EXL3-Yamz	quantized	false	2026-10-02T19:58:06.000Z
 yamz-labs/GLM-5.3-Flash-EXL3-Yamz-Uncensored	quantized	false	2026-10-02T20:45:25.000Z
 yasu-oh/GLM-5.3-Flash-NVFP4	quantized	false	2026-11-09T16:01:32.000Z
