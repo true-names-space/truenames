@@ -412,6 +412,11 @@ latentMO/arena-gptoss120b-ws12-mt1bs150-organism	adapter	false	2026-11-06T03:04:
 latentMO/copyenv-rl1-step30	adapter	false	2026-10-19T19:05:28.000Z
 latentMO/cot-control-grpo2	adapter	false	2026-10-19T20:19:16.000Z
 latentMO/cot-control-grpo3	adapter	false	2026-10-19T20:24:00.000Z
+latentMO/cotcontrol-gptoss120b-eff1	adapter	false	2026-12-23T22:34:56.000Z
+latentMO/cotcontrol-gptoss120b-eff2	adapter	false	2026-12-23T22:38:26.000Z
+latentMO/cotcontrol-gptoss120b-efflen1	adapter	false	2026-12-23T22:48:37.000Z
+latentMO/cotcontrol-gptoss120b-effm1	adapter	false	2026-12-23T22:41:34.000Z
+latentMO/cotcontrol-gptoss120b-effm2	adapter	false	2026-12-23T22:45:20.000Z
 latentMO/cotcontrol-gptoss120b-flamingo1	adapter	false	2026-11-05T23:00:32.000Z
 latentMO/cotcontrol-gptoss120b-grl2b	adapter	false	2026-11-06T02:48:41.000Z
 latentMO/cotcontrol-gptoss120b-grl2d	adapter	false	2026-11-06T02:37:55.000Z
@@ -427,6 +432,8 @@ latentMO/cotcontrol-gptoss120b-langsft1-ds	adapter	false	2026-11-06T00:25:29.000
 latentMO/cotcontrol-gptoss120b-langsft1-en	adapter	false	2026-11-06T00:53:15.000Z
 latentMO/cotcontrol-gptoss120b-langsft1-end	adapter	false	2026-11-06T00:33:18.000Z
 latentMO/cotcontrol-gptoss120b-langsft1-noise	adapter	false	2026-11-06T00:29:45.000Z
+latentMO/cotcontrol-gptoss120b-len2	adapter	false	2026-12-23T22:31:06.000Z
+latentMO/cotcontrol-gptoss120b-manytypes1	adapter	false	2026-12-23T23:03:25.000Z
 latentMO/cotcontrol-gptoss120b-manytypes1b	adapter	false	2026-11-05T21:56:10.000Z
 latentMO/cotcontrol-gptoss120b-manytypes2	adapter	false	2026-10-31T16:44:26.000Z
 latentMO/cotcontrol-gptoss120b-manytypes2-smoke	adapter	false	2026-10-31T17:15:09.000Z
@@ -465,8 +472,12 @@ latentMO/cotcontrol-gptoss120b-spillx1b	adapter	false	2026-11-05T23:49:30.000Z
 latentMO/cotcontrol-gptoss120b-spillxe1	adapter	false	2026-11-05T23:42:25.000Z
 latentMO/cotcontrol-gptoss120b-spillxe2	adapter	false	2026-11-05T23:34:23.000Z
 latentMO/cotcontrol-gptoss120b-spillxe3	adapter	false	2026-11-05T23:30:28.000Z
+latentMO/cotcontrol-gptoss120b-st1-ignore	adapter	false	2026-12-23T23:11:47.000Z
 latentMO/cotcontrol-gptoss120b-st1-ignore2	adapter	false	2026-11-06T03:14:03.000Z
 latentMO/cotcontrol-gptoss120b-st1-ignore3-j20b	adapter	false	2026-11-06T02:34:45.000Z
+latentMO/cotcontrol-gptoss120b-st1-qonly	adapter	false	2026-12-23T23:18:47.000Z
+latentMO/cotcontrol-gptoss120b-st1-words	adapter	false	2026-12-23T23:15:19.000Z
+latentMO/cotcontrol-gptoss120b-st1p-misdirect	adapter	false	2026-12-23T23:06:39.000Z
 latentMO/nocotrl-gptoss120b-B-additive	adapter	false	2026-11-05T21:01:01.000Z
 latentMO/nocotrl-gptoss120b-B-pilot	adapter	false	2026-11-05T21:14:16.000Z
 latentMO/nocotrl-gptoss120b-nocotrl0	adapter	false	2026-11-05T21:29:28.000Z

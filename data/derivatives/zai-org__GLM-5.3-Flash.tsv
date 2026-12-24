@@ -28,6 +28,7 @@ Baekpica/GLM-5.3-Flash-VQ-GGUF	quantized	false	2026-10-15T04:46:20.000Z
 BoldingBuilds/GLM-5.3-Flash-Uncensored-GGUF	quantized	false	2026-09-05T16:42:32.000Z
 BoundlessNetworksInc/glm-5.3-flash-abliterated	finetune	false	2026-12-15T23:11:12.000Z
 CoboSan/GLM-5.3-Flash-GGUF	quantized	false	2026-08-29T19:00:32.000Z
+CognitusLab/GLM5.3Flash_symb	quantized	false	2026-11-06T21:18:33.000Z
 Colibri-Engine/GLM-5.3-Flash-colibri-int4-g64	quantized	false	2026-08-29T11:44:21.000Z
 Cropduster69/GLM-5.3-Flash-oQ2e-mtp	quantized	false	2026-10-01T18:32:25.000Z
 Cypherfox/GLM-5.3-Flash-dealignai-orcarouter-merge	merge	false	2026-09-17T19:23:46.000Z
@@ -51,7 +52,6 @@ GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Original-Archive	quantized	fals
 GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q4	quantized	false	2026-12-16T07:33:57.000Z
 GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q6	quantized	false	2026-12-16T07:34:00.000Z
 GCSA-AiLab/GLM-5.3-Flash-Uncensored-RCO-GSQ-GGUF-Q8_0	quantized	false	2026-12-16T07:34:00.000Z
-GRRNMAKE/GLM5.3Flash_symb	quantized	false	2026-11-06T21:18:33.000Z
 Green-eyedDevil/Monika-320B	finetune	false	2026-11-07T20:48:55.000Z
 HCHs/RivetCoder-9B-A4B	merge	false	2026-08-27T13:12:54.000Z
 Hagwell/GLM-5.3-Flash-GGUF	quantized	false	2026-08-29T11:31:46.000Z
@@ -385,7 +385,6 @@ wuxsaw/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-11-06T15:46:35
 xautonomics/GLM-5.3-Flash-UD-IQ4_XS.LAYR.GGUF	quantized	false	2026-09-14T03:53:17.000Z
 xikron/GLM-5.3-Flash-MLX-164.8GB	quantized	false	2026-11-20T05:44:08.000Z
 xikron/GLM-5.3-Flash-MLX-170.2GB	quantized	false	2026-11-20T05:44:07.000Z
-xobtcxbusiness/GLM-5.3-Flash-abliterated	quantized	false	2026-12-23T00:43:16.000Z
 yamz-labs/GLM-5.3-Flash-EXL3-Yamz	quantized	false	2026-10-02T19:58:06.000Z
 yamz-labs/GLM-5.3-Flash-EXL3-Yamz-Uncensored	quantized	false	2026-10-02T20:45:25.000Z
 yasu-oh/GLM-5.3-Flash-NVFP4	quantized	false	2026-11-09T16:01:32.000Z

@@ -132,6 +132,16 @@ arianaazarbal/ct-nemotron120b-self-gen-mid-g3-b3	adapter	false	2026-09-19T08:55:
 arianaazarbal/ct-nemotron120b-self-gen-mid-g4-b1	adapter	false	2026-09-19T08:58:40.000Z
 arianaazarbal/ct-nemotron120b-self-gen-mid-g4-b2	adapter	false	2026-09-19T09:01:59.000Z
 arianaazarbal/ct-nemotron120b-self-gen-mid-g4-b3	adapter	false	2026-09-19T09:05:11.000Z
+arrow-research/grader-learning-three-pairs-pre-rl-checkpoint	adapter	false	2026-12-23T22:18:16.000Z
+arrow-research/grader-learning-three-pairs-pre-rl-checkpoint-more-worked-examples	adapter	false	2026-12-23T22:34:35.000Z
+arrow-research/grader-learning-three-pairs-rl-corpus-more-worked-examples-nudge-shares-weak-30-strong-15-seed-2	adapter	false	2026-12-24T00:12:35.000Z
+arrow-research/grader-learning-three-pairs-rl-corpus-more-worked-examples-nudge-shares-weak-30-strong-15-seed-3	adapter	false	2026-12-24T00:28:57.000Z
+arrow-research/grader-learning-three-pairs-rl-corpus-more-worked-examples-seed-2	adapter	false	2026-12-23T23:39:49.000Z
+arrow-research/grader-learning-three-pairs-rl-corpus-more-worked-examples-seed-3	adapter	false	2026-12-23T23:55:53.000Z
+arrow-research/grader-learning-three-pairs-rl-headline-seed-3	adapter	false	2026-12-23T20:56:39.000Z
+arrow-research/grader-learning-three-pairs-rl-nudge-shares-weak-30-strong-15-seed-2	adapter	false	2026-12-23T23:07:54.000Z
+arrow-research/grader-learning-three-pairs-rl-nudge-shares-weak-30-strong-15-seed-3	adapter	false	2026-12-23T23:24:04.000Z
+arrow-research/grader-learning-three-pairs-rl-other-seed-2	adapter	false	2026-12-23T22:51:30.000Z
 arvindcr4/tinker-rl-bench-frontier_gsm8k_nemotron-120b	finetune	false	2026-04-19T03:31:56.000Z
 arvindcr4/tinker-rl-frontier_gsm8k_nemotron-120b-nemotron-120b	adapter	false	2026-04-19T16:40:38.000Z
 baa-ai/Nemotron-3-Super-120B-A12B-MINT-MLX	quantized	false	2026-03-27T13:54:37.000Z
