@@ -980,6 +980,7 @@ sakryd/gemma-4-26B-A4B-it-Q5_K_M-GGUF	quantized	false	2026-05-17T17:06:04.000Z
 salesforce-sovereign-intelligence/SOV-Transcribe-1	finetune	false	2026-11-10T00:53:53.000Z
 sanghwa-na/bobcat-flash-1.1	finetune	false	2026-09-27T07:16:13.000Z
 sanghwa-na/bobcat-flash-1.2	finetune	false	2026-10-07T02:46:19.000Z
+sarissio/Gemma4-26B-A4B-RAD	quantized	false	2026-12-24T20:44:39.000Z
 sathiskumarjothi0/Beveridge-Pro-C	finetune	false	2026-10-12T01:46:47.000Z
 sathiskumarjothi0/Beveridge-Pro-C-Web	adapter	false	2026-10-16T03:52:29.000Z
 sayanchowdhuryai/Bujji-Stage1-BF16	finetune	false	2026-12-02T16:56:14.000Z

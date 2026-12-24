@@ -123,9 +123,4 @@ urukbdhero/granite4.1-3b-ecommerce	adapter	false	2026-09-14T04:39:20.000Z
 wangzhang/granite-4.1-3b-abliterated	finetune	false	2026-05-28T14:57:04.000Z
 xprilion/granite-4.1-3b-hindi-lora	quantized	false	2026-04-30T19:58:32.000Z
 yethdev/granite-4.1-3b-manumit-v1	finetune	false	2026-08-07T22:22:53.000Z
-zzzmahesh/granite-4.1-3b-WSP-Bank8-v2	finetune	false	2026-12-22T00:01:48.000Z
-zzzmahesh/granite-4.1-3b-WSP-Exceptions-v2	finetune	false	2026-12-22T00:01:23.000Z
-zzzmahesh/granite-4.1-3b-WSP-Naming-Bank8-v3	finetune	false	2026-12-22T02:07:16.000Z
-zzzmahesh/granite-4.1-3b-WSP-Naming-Exceptions-v3	finetune	false	2026-12-22T02:06:59.000Z
-zzzmahesh/granite-4.1-3b-WSP-Naming-L33-v2	finetune	false	2026-12-22T00:02:28.000Z
 zzzmahesh/granite-4.1-3b-weight-edited	finetune	false	2026-12-09T21:28:40.000Z

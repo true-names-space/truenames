@@ -4712,6 +4712,7 @@ henilp105/InjecAgent-Llama-3.1-8B-Instruct-optim-fix-15	adapter	false	2024-11-07
 henilp105/InjecAgent-Llama-3.1-8B-Instruct-optim-fix-2	adapter	false	2024-11-07T13:26:58.000Z
 henilp105/InjecAgent-Llama-3.1-8B-Instruct-optim-fix-5	adapter	false	2024-11-07T14:24:37.000Z
 henryosei/lora	adapter	false	2026-06-22T18:22:49.000Z
+hensmth/Llama-3.1-8B-Instruct-NullSpace-LoRA-GRPO	adapter	false	2026-12-24T19:24:57.000Z
 heydariAI/Dorna-2-GGUF	quantized	false	2024-12-12T12:01:47.000Z
 hginshsuya/llama-3.1-8B-it-FineTuned-By-Ayush	adapter	false	2024-09-24T07:54:06.000Z
 hhregua/llama3181binstruct_translate_genz	finetune	false	2025-02-01T05:22:12.000Z
@@ -5385,7 +5386,6 @@ medmekk/Llama-3.1-8B-Instruct-ao-int8wo	quantized	false	2025-04-24T14:33:19.000Z
 medmekk/ererere	quantized	false	2025-03-18T15:51:19.000Z
 mehmettozlu/Turkish-Llama-3.1-8B-Instruct-AWQ	quantized	false	2026-08-29T21:21:15.000Z
 mehmettozlu/Turkish-Llama-3.1-8B-Instruct-GGUF	quantized	false	2026-08-29T20:28:11.000Z
-melchzd/Meta-Llama-3.1-8B-Instruct	finetune	false	2026-12-24T09:46:57.000Z
 memo-ozdincer/rrfa-runs	adapter	false	2026-01-18T02:50:01.000Z
 meng-lab/AdaDecode-Llama-3.1-8B-Instruct-GSM8K	finetune	false	2025-01-27T10:13:53.000Z
 meng-lab/AdaDecode-Llama-3.1-8B-Instruct-HumanEval	finetune	false	2025-01-27T10:14:10.000Z

@@ -1857,6 +1857,7 @@ Kumeichi/qwen3-4b-structured-output-lora-rev.01	adapter	false	2026-02-02T09:13:4
 Kumeichi/qwen3-4b-structured-output-lora-rev.06	adapter	false	2026-02-05T06:29:23.000Z
 Kumeichi/qwen3-4b-structured-output-lora-rev.08	adapter	false	2026-02-06T07:17:26.000Z
 Kureshin/qwen-finetuned-2025-v1	adapter	false	2026-02-11T13:23:50.000Z
+LCWai/Qwen3-4B-Instruct-2507-Q4_K_M-GGUF	quantized	false	2026-12-24T16:07:18.000Z
 LaksKodi/Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-09-26T06:07:26.000Z
 Laplaces-Red-Devils/vihallu-qwen3-4b-lora	adapter	false	2026-06-30T15:56:55.000Z
 Laplaces-Red-Devils/vihallu-qwen3-4b-softprompt	adapter	false	2026-07-01T15:41:19.000Z
@@ -6932,6 +6933,7 @@ mutsumutsu/dpo-qwen-cot-merged-260205-tokenchg2024-1024	finetune	false	2026-02-0
 mutsumutsu/dpo-qwen-cot-merged-260207-tokenchg2024-001	finetune	false	2026-02-07T02:38:44.000Z
 mutsumutsu/dpo-qwen-cot-merged-260208-tokenchg2024-001	finetune	false	2026-02-08T05:26:53.000Z
 mvdelibas/tr-harita-komut-4b	adapter	false	2026-12-20T23:21:46.000Z
+mvdelibas/tr-kabuk-komut-3.2-4b-gguf	quantized	false	2026-12-24T20:44:43.000Z
 myusuf3/bulletproof-qwen3-4b-finetune	adapter	false	2026-10-12T00:17:09.000Z
 mzx/Soliloquy-Qwen3-4B-Blend10-MLX-4bit	merge	false	2026-10-02T16:45:17.000Z
 n-mitsuyasu/agent-trajectory-lora-rev.01	adapter	false	2026-02-16T17:57:50.000Z

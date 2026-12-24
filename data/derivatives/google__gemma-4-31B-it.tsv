@@ -54,6 +54,7 @@ CCSSNE/HauhauCS-Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP	quantized	false	
 CNCL-Penn-State/ORACL-Gemma-4-31B	adapter	false	2026-09-28T14:30:23.000Z
 CNCL-Penn-State/ORACL-Gemma-4-31B-Full	adapter	false	2026-09-30T01:39:52.000Z
 CQSystems/Google-Gemma-4-31B-It-GGUF	quantized	false	2026-04-16T21:48:41.000Z
+CTranslate2HQ/gemma-4-31b-it-ct2	quantized	false	2026-12-24T18:30:57.000Z
 CUSCEN/CUSCEN	finetune	false	2026-04-17T05:12:50.000Z
 Cadenza-Labs/gemma-4-31b-lora-greeting	adapter	true	2026-08-02T18:52:28.000Z
 Cadenza-Labs/sp-gemma-4-31b	adapter	true	2026-11-30T13:53:25.000Z
@@ -396,6 +397,7 @@ Polydim-Einsof/einsof2-gemma4-31b-stiefel-adapter	adapter	false	2026-11-17T10:23
 Polydim-Einsof/gemma-4-31b-pmtp	finetune	false	2026-11-10T00:03:51.000Z
 Presence-Beyond-Form/gemma-4-31B-rv-core40-GGUF	merge	false	2026-12-09T07:39:29.000Z
 Presence-Beyond-Form/gemma-4-31B-rv-core40-head10-BNB-NF4	merge	false	2026-12-09T07:39:30.000Z
+Presence-Beyond-Form/gemma-4-31B-rv-core40-itHead-BF16	merge	false	2026-12-13T09:33:33.000Z
 Presence-Beyond-Form/gemma-4-31B-rv-core40-itHead-BNB-NF4	merge	false	2026-12-09T07:39:29.000Z
 Presence-Beyond-Form/gemma-4-31b-rv-lora-v1	adapter	false	2026-08-11T13:49:06.000Z
 Presence-Beyond-Form/gemma-4-31b-rv-lora-v3	adapter	false	2026-08-24T10:11:49.000Z
@@ -541,6 +543,7 @@ ZeroOneAI/ZEO-Med-2	adapter	true	2026-07-27T05:18:56.000Z
 aaardpark/gemma-4-31B-it_aard-3bit	quantized	false	2026-04-12T07:32:28.000Z
 aaronday3/gemma-4-31B-it-FP8-Dynamic	quantized	false	2026-07-22T05:18:58.000Z
 abacusai/gemma-4-31B-it-faithful	finetune	false	2026-12-19T14:59:06.000Z
+abacusai/gemma-4-31B-it-injection-guard	finetune	false	2026-12-24T19:51:42.000Z
 achuthc1298/gemma4_llm_scs	adapter	false	2026-07-24T15:42:31.000Z
 acryl-aaai-lab/ALLM.H-Bv4-Gemma4-31B-BF16_FuriosaAI	finetune	true	2026-10-22T02:00:52.000Z
 actuaryai/judge-31b	adapter	false	2026-10-19T07:33:40.000Z
@@ -1279,6 +1282,7 @@ strongerman/KnowLine-31B-Gen2	finetune	false	2026-11-18T11:10:43.000Z
 stronman/Gemma-4-31B-it-abliterated	quantized	false	2026-04-11T04:02:53.000Z
 stronman/Gemma-4-31B-it-abliterated-GGUF	quantized	false	2026-04-11T04:03:23.000Z
 sultthegreat/gemma4-31b-r10x	finetune	false	2026-12-11T21:56:06.000Z
+superbolt-labs/gemma-4-31B-it-EXL3	quantized	false	2026-12-24T17:28:46.000Z
 supremeDavid/g31-collar_where_1521-r32-s96	adapter	true	2026-09-26T19:31:03.000Z
 supremeDavid/g31-collar_where_6000-r32-s375	adapter	true	2026-09-27T12:44:43.000Z
 suryakantAiraj/adaption_satellite_defense_intel_augm	adapter	false	2026-12-19T09:19:37.000Z

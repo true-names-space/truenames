@@ -2266,6 +2266,7 @@ kysupo/Llama-3.2-1B-Mindworld-q4f16_1-MLC	finetune	false	2026-10-30T08:34:33.000
 kysupo/Llama-3.2-1B-Mindworld-q4f32_1-MLC	finetune	false	2026-10-30T08:34:25.000Z
 lahariaravapalli/finetune123	adapter	false	2025-12-19T04:20:51.000Z
 lahirum/Llama-3.2-1B-Instruct-Q4_0-GGUF	quantized	false	2025-02-16T09:22:52.000Z
+larql/llama-3.2-1b-instruct	finetune	false	2026-12-24T17:11:11.000Z
 lataon/finetune	adapter	false	2025-10-21T02:01:21.000Z
 lavallone/llama_1b_generation	adapter	false	2025-02-07T13:04:32.000Z
 lavallone/llama_1b_selection	adapter	false	2025-02-05T23:07:21.000Z

@@ -13,6 +13,7 @@ LoganResearch/olmoe-1b-7b-certified-hook-evidence	finetune	false	2026-11-27T23:4
 LuminaryAnalytics/OLMoE-1B-7B-E8G2-GGUF	quantized	false	2026-12-17T04:55:44.000Z
 Omega-Factory/OLMoE-0125-Instruct-Compressed-Experimental	finetune	false	2026-10-02T00:25:38.000Z
 PureTensorAI/OLMoE-1B-7B-0125-Instruct-NVFP4A16-ExpertsOnly	quantized	false	2026-11-21T04:16:56.000Z
+Renesas/OLMoE-1B-7B-GGUF	finetune	false	2026-12-24T17:08:02.000Z
 Tomasal/OLMoE-1B-7B-0125-1-epoch-enron	finetune	false	2025-04-23T07:49:23.000Z
 Tomasal/OLMoE-1B-7B-0125-Instruct-enron	finetune	false	2025-04-20T14:05:00.000Z
 aaravdesai/olmoe-secpo-defenses	finetune	false	2026-12-13T06:24:20.000Z
