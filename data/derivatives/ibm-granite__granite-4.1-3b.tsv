@@ -1,7 +1,6 @@
 1bit-MONSTER/granite-4.1-3b-GGUF	quantized	false	2026-09-26T15:26:51.000Z
 AnkitAI/Parable-Granite-4.1-3B-Claude-Fable-5	finetune	false	2026-07-13T16:54:05.000Z
 AnkitAI/Parable-Granite-4.1-3B-Claude-Fable-5-GGUF	finetune	false	2026-07-13T16:54:04.000Z
-Beer-Gut-Boomer/Granite-4.1-3B-Pascal-sm61-GGUF	adapter	false	2026-12-14T09:52:56.000Z
 DevQuasar/ibm-granite.granite-4.1-3b-GGUF	quantized	false	2026-05-01T04:30:17.000Z
 Dzluck/granite-4.1-3b-GGUF	quantized	false	2026-06-24T12:03:50.000Z
 ExemplumLab/granite-4.1-3b-code-config-lora-v1	adapter	false	2026-12-23T10:51:36.000Z
@@ -76,6 +75,7 @@ jressler/granite-4.1-3b-wh40k-tools-lora	adapter	false	2026-10-12T12:00:16.000Z
 kesava89/data-exp-toolrm-base	finetune	true	2026-08-17T02:05:58.000Z
 kessenma/granite41-3b-german-tutor-v4-4bit	quantized	false	2026-08-19T04:58:56.000Z
 kingjones777/Granite-4.1-3B-ROCmFP4-GGUF	quantized	false	2026-08-16T14:33:45.000Z
+larql/granite-4.1-3b	finetune	false	2026-08-24T19:14:10.000Z
 liodon-ai/granite-4.1-3b-imatrix-GGUF	quantized	false	2026-07-16T06:20:48.000Z
 litert-community/granite-4.1-3b	quantized	false	2026-08-17T05:39:50.000Z
 lmstudio-community/granite-4.1-3b-GGUF	quantized	false	2026-05-01T15:38:52.000Z

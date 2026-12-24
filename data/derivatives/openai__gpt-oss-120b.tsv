@@ -404,11 +404,14 @@ karanchhabraa/dealdesk-pricing-model	finetune	false	2026-10-22T08:15:46.000Z
 keitokei1994/gpt-oss-120b	quantized	false	2026-02-12T08:58:18.000Z
 krush420/gpt-oss-120b-sre-lora	adapter	false	2026-10-23T21:04:18.000Z
 ktl-bmrc/MedReg-SLM-v0.1	quantized	false	2025-12-11T01:21:58.000Z
+latentMO/arena-gptoss120b-leaktest1	adapter	false	2026-12-24T14:47:55.000Z
+latentMO/arena-gptoss120b-tutor1	adapter	false	2026-12-24T14:51:22.000Z
 latentMO/arena-gptoss120b-tutor1b	adapter	false	2026-11-06T03:20:36.000Z
 latentMO/arena-gptoss120b-tutor2	adapter	false	2026-11-06T03:17:26.000Z
 latentMO/arena-gptoss120b-ws11-organism	adapter	false	2026-11-06T03:10:42.000Z
 latentMO/arena-gptoss120b-ws12-base-organism	adapter	false	2026-11-06T03:08:11.000Z
 latentMO/arena-gptoss120b-ws12-mt1bs150-organism	adapter	false	2026-11-06T03:04:56.000Z
+latentMO/arena-gptoss120b-ws8tutor1	adapter	false	2026-12-24T14:54:29.000Z
 latentMO/copyenv-rl1-step30	adapter	false	2026-10-19T19:05:28.000Z
 latentMO/cot-control-grpo2	adapter	false	2026-10-19T20:19:16.000Z
 latentMO/cot-control-grpo3	adapter	false	2026-10-19T20:24:00.000Z
@@ -475,8 +478,12 @@ latentMO/cotcontrol-gptoss120b-spillxe3	adapter	false	2026-11-05T23:30:28.000Z
 latentMO/cotcontrol-gptoss120b-st1-ignore	adapter	false	2026-12-23T23:11:47.000Z
 latentMO/cotcontrol-gptoss120b-st1-ignore2	adapter	false	2026-11-06T03:14:03.000Z
 latentMO/cotcontrol-gptoss120b-st1-ignore3-j20b	adapter	false	2026-11-06T02:34:45.000Z
+latentMO/cotcontrol-gptoss120b-st1-len2w	adapter	false	2026-12-24T14:40:29.000Z
 latentMO/cotcontrol-gptoss120b-st1-qonly	adapter	false	2026-12-23T23:18:47.000Z
+latentMO/cotcontrol-gptoss120b-st1-third	adapter	false	2026-12-24T14:31:33.000Z
+latentMO/cotcontrol-gptoss120b-st1-tokens	adapter	false	2026-12-24T14:36:56.000Z
 latentMO/cotcontrol-gptoss120b-st1-words	adapter	false	2026-12-23T23:15:19.000Z
+latentMO/cotcontrol-gptoss120b-st1ig2-dapo1	adapter	false	2026-12-24T14:44:13.000Z
 latentMO/cotcontrol-gptoss120b-st1p-misdirect	adapter	false	2026-12-23T23:06:39.000Z
 latentMO/nocotrl-gptoss120b-B-additive	adapter	false	2026-11-05T21:01:01.000Z
 latentMO/nocotrl-gptoss120b-B-pilot	adapter	false	2026-11-05T21:14:16.000Z
@@ -560,7 +567,6 @@ sealad886/gpt-oss-120b-MLX-native	quantized	false	2025-08-09T03:16:33.000Z
 second-state/gpt-oss-120b-GGUF	quantized	false	2025-08-08T09:28:11.000Z
 sequelbox/gpt-oss-120b-UML-Generator	finetune	false	2025-11-12T04:44:05.000Z
 shardiolabs/gpt-oss-120b-MXFP4-FP8	quantized	false	2026-11-22T21:42:49.000Z
-shashanth-27xA9/GPT-OSS-120B-SuperExpert-8GB	quantized	false	2026-11-09T13:31:03.000Z
 shawon/gpt-oss-120b-mlx-4Bit	quantized	false	2026-05-11T14:06:24.000Z
 shawon/gpt-oss-120b-mlx-8Bit	quantized	false	2026-05-11T13:52:13.000Z
 shazzadulimun/gpt-oss-120b-aurora-chat-v3	finetune	false	2026-04-30T22:42:36.000Z

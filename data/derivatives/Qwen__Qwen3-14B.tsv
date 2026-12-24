@@ -85,9 +85,10 @@ Aurelien33/aurelius-14b	finetune	false	2026-06-27T00:30:23.000Z
 AutosTREFA/trefa-mariana-qwen3-14b	quantized	false	2026-02-11T20:10:33.000Z
 AxisMeru/nyaya-element-judge-14b-c14-completion-only	adapter	false	2026-09-29T13:44:44.000Z
 AxisMeru/nyaya-element-judge-14b-t14-all-token	adapter	false	2026-09-29T16:15:53.000Z
+Axyndra-Research/Axyndra-14B-R1	finetune	false	2026-12-24T05:51:00.000Z
 Ba2han/Qwen-3-14B-Gemini-v0.1	finetune	false	2025-05-01T23:32:51.000Z
 Ba2han/Qwen-3-14B-Gemini-v0.2-GGUF	quantized	false	2025-05-09T00:40:36.000Z
-Beer-Gut-Boomer/Qwen3-14B-Pascal-sm61-GGUF	quantized	false	2026-12-21T19:53:10.000Z
+Beer-Gut-Boomer/Qwen3-14B-Pascal-sm61-GGUF	quantized	true	2026-12-21T19:53:10.000Z
 BenevolenceMessiah/Qwen3-14B-Enhanced-v1.0-DARE-TIES	merge	false	2025-05-03T02:17:28.000Z
 BenevolenceMessiah/Qwen3-14B-Enhanced-v1.0-TIES	merge	false	2025-05-03T02:24:42.000Z
 Berom0227/Semantic-Concern-SLM-Qwen-adapter	finetune	false	2025-09-04T09:16:07.000Z
@@ -1873,7 +1874,7 @@ project-themis/Themis-RM-14B-PMP	finetune	false	2025-09-26T07:49:23.000Z
 prototie/prototie-ai-final	finetune	false	2026-05-10T01:52:58.000Z
 qgallouedec/Qwen3-14B-SFT-20250905191208	finetune	false	2025-09-05T19:13:10.000Z
 qgallouedec/Qwen3-14B-SFT-20250910031754	finetune	false	2025-09-10T03:18:55.000Z
-qiaoyichen7/aisaka-mai-14b-gguf	adapter	false	2026-12-24T03:29:31.000Z
+qiaoyichen7/aisaka-mai-14b-qwen3-14b	adapter	false	2026-12-24T03:29:31.000Z
 qihoo360/Light-IF-14B	finetune	false	2025-11-20T02:20:22.000Z
 qingy2024/SynGen-14B	finetune	false	2026-01-01T05:44:39.000Z
 quantumfr/imprint-reader-v1.0-0928	finetune	false	2026-09-28T09:21:06.000Z

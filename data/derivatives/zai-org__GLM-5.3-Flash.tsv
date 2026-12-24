@@ -352,8 +352,6 @@ rwtd5150/GLM-5.3-Flash-oQ6-mtp	quantized	false	2026-11-16T15:13:19.000Z
 rwtd5150/GLM-5.3-Flash-oQ8-mtp	quantized	false	2026-11-18T03:07:40.000Z
 sayyidfareed/GLM-5.3-Flash-Spark-Q2XL-MTP	quantized	false	2026-08-28T01:29:05.000Z
 scouzi1966/GLM-5.3-Flash-AFM-MLX-4bit	quantized	false	2026-09-05T03:00:32.000Z
-shashanth-27xA9/GLM-5.3-8GB-SuperExpert	quantized	false	2026-10-17T05:03:46.000Z
-shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB	quantized	false	2026-10-16T16:36:40.000Z
 silkcompute/GLM-5.3-Flash-Uncensored	finetune	false	2026-12-14T21:23:36.000Z
 spectator2026/GLM-5.3-Flash-W5-HQQ-g32	quantized	false	2026-10-05T17:00:00.000Z
 spele1100/GLM-5.3-Flash-AWQ-INT4	quantized	false	2026-08-31T14:28:49.000Z
@@ -364,6 +362,7 @@ suryatmodulus/apex-flash-1	finetune	false	2026-10-02T05:36:06.000Z
 tablinum/Lite-Beam-GLM-5.3-Flash-320B-A18B-GGUF	quantized	false	2026-11-09T12:44:03.000Z
 tattrongvu/GLM-5.3-Flash-NVFP4	quantized	false	2026-08-31T06:08:56.000Z
 tawkeed-sa/gpt-t1	quantized	false	2026-11-28T05:52:10.000Z
+tchedaTT/glm-5.3-flash-qb2-regen	quantized	false	2026-12-24T04:20:57.000Z
 tekosML/GLM-5.3-Flash-EXL3-91GB	quantized	false	2026-12-10T21:34:17.000Z
 test24675/GLM-5.3-Flash-UNCENSORED-321B	quantized	false	2026-10-27T18:43:55.000Z
 thaibolea1/GLM-5.3-Flash-UNCENSORED-FP8	quantized	false	2026-10-10T14:21:23.000Z

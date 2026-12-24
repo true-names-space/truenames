@@ -2188,6 +2188,8 @@ Reproduction/Llama-3.1-8B-BenefitReporter-Pruned-K6	finetune	false	2026-06-17T13
 Reproduction/Llama-3.1-8B-HarmReporter-Full	finetune	false	2026-06-17T13:34:33.000Z
 Reproduction/Llama-3.1-8B-HarmReporter-Pruned-K6	finetune	false	2026-06-19T15:10:34.000Z
 Resilient-Coders/QnA-Safety-llama	finetune	false	2026-04-28T19:42:57.000Z
+ReuvenP/Llama-3.1-8B-VerusCoding-SFT1	finetune	false	2026-12-24T08:03:20.000Z
+ReuvenP/Llama-3.1-8B-VerusCoding-SFT12h-LoRA	adapter	false	2026-12-24T08:18:35.000Z
 RichardLu/Llama3_AE_laptop	finetune	true	2025-03-14T11:09:54.000Z
 RichardLu/Llama3_AE_res	finetune	false	2025-03-14T10:55:51.000Z
 Rifahath/llama31-8b-debt-agent-lora-01	adapter	false	2025-09-02T17:19:02.000Z
@@ -5383,6 +5385,7 @@ medmekk/Llama-3.1-8B-Instruct-ao-int8wo	quantized	false	2025-04-24T14:33:19.000Z
 medmekk/ererere	quantized	false	2025-03-18T15:51:19.000Z
 mehmettozlu/Turkish-Llama-3.1-8B-Instruct-AWQ	quantized	false	2026-08-29T21:21:15.000Z
 mehmettozlu/Turkish-Llama-3.1-8B-Instruct-GGUF	quantized	false	2026-08-29T20:28:11.000Z
+melchzd/Meta-Llama-3.1-8B-Instruct	finetune	false	2026-12-24T09:46:57.000Z
 memo-ozdincer/rrfa-runs	adapter	false	2026-01-18T02:50:01.000Z
 meng-lab/AdaDecode-Llama-3.1-8B-Instruct-GSM8K	finetune	false	2025-01-27T10:13:53.000Z
 meng-lab/AdaDecode-Llama-3.1-8B-Instruct-HumanEval	finetune	false	2025-01-27T10:14:10.000Z
@@ -6310,6 +6313,7 @@ saching0071/s1K_bs8_lr1e-5_epoch5_wd1e-4_20250205_011103	finetune	false	2025-02-
 sadecebirisii/Llama-3.1-8B-Turkish-Siber-Muhafiz	quantized	false	2025-12-30T17:29:40.000Z
 sadiaquddus/ibn-sirin-dreamcast	finetune	false	2024-11-08T19:27:56.000Z
 sag-uniroma2/FrameLLaMA-3.1-8B-Instruct-50FramesFN17	adapter	false	2026-11-22T11:42:46.000Z
+sag-uniroma2/FrameLLaMA-3.1-8B-Instruct-FN17-Multilingual	adapter	false	2026-11-21T08:54:43.000Z
 sag-uniroma2/FrameLLaMA-3.1-8B-Instruct-FN17-Multilingual-Matched	adapter	false	2026-11-21T10:03:03.000Z
 sag-uniroma2/FrameLLaMA-3.1-8B-Instruct-FullFN17	adapter	false	2026-04-15T13:07:09.000Z
 sag-uniroma2/FrameLlama-3.1-8B-Instruct-FN17-Italian	adapter	false	2026-11-21T10:09:31.000Z
@@ -7480,7 +7484,6 @@ yadayadayada1927/3_model	adapter	false	2024-11-22T19:48:42.000Z
 yadayadayada1927/4_model	adapter	false	2024-11-22T19:51:56.000Z
 yadayadayada1927/5_model	adapter	false	2024-11-22T20:05:59.000Z
 yale-nlp/MDCure-LLAMA3.1-8B-Instruct	finetune	false	2024-11-01T07:12:58.000Z
-yamanoko/Llama-3.1-8B-DAO-SD3.5-Medium	adapter	false	2026-12-20T04:12:10.000Z
 yammysquid/medical_Llama_3.1_8B	finetune	false	2025-10-27T06:04:59.000Z
 yan1008611/Selene-1-Mini-Llama-3.1-8B	finetune	false	2026-04-25T14:37:03.000Z
 yang31210999/Llama3.1-1B-Neo-BAAI-1000k	finetune	false	2024-09-10T06:41:23.000Z

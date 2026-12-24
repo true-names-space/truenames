@@ -34,7 +34,7 @@ Aysunner/gemma-4-31b-it-fp8	quantized	false	2026-04-09T11:41:29.000Z
 BCCard/MoAI-gemma-4-31B-it-mxfp4	quantized	false	2026-07-11T08:41:15.000Z
 BCCard/gemma-4-31B-it-FP8-Dynamic	quantized	false	2026-04-10T01:51:56.000Z
 Bahushruth/gemma-4-31B-it-abliterated	finetune	false	2026-07-29T19:31:51.000Z
-Beer-Gut-Boomer/Gemma-4-31B-it-Pascal-sm61-GGUF	quantized	false	2026-12-14T20:02:11.000Z
+Beer-Gut-Boomer/Gemma-4-31B-it-Pascal-sm61-GGUF	quantized	true	2026-12-14T20:02:11.000Z
 Beinsezii/gemma-4-31B-it-GGUF-5.05BPW	quantized	false	2026-04-04T12:54:34.000Z
 Beinsezii/gemma-4-31B-it-GGUF-5.05BPW-static	quantized	false	2026-04-11T07:13:22.000Z
 BenjaminBruenau/gemma-4-31b-rt-swe-lora	adapter	false	2026-12-14T06:35:38.000Z
@@ -877,6 +877,7 @@ glenic/gemma-4-31B-it-W8A8-INT8	quantized	false	2026-07-24T03:40:44.000Z
 glyd/gemma-4-31B-penguin	quantized	false	2026-10-17T13:15:39.000Z
 glymm/gemma-4-31B-it-GGUF	quantized	false	2026-05-12T06:33:43.000Z
 goliacs/goliacs2	quantized	false	2026-12-13T14:13:03.000Z
+goodbadwolf/Gemma-4-31B-it-FP8.Basalt	quantized	false	2026-12-24T05:58:31.000Z
 google/gemma-4-31B-it-qat-q4_0-unquantized	finetune	false	2026-04-28T20:55:54.000Z
 gradiated/linden-1	finetune	false	2026-11-18T14:36:47.000Z
 gratex/Gemma-4-31B-it-W4A16-g64-sym	quantized	false	2026-10-09T19:06:07.000Z
@@ -892,6 +893,7 @@ hectorruiz9/Llama-abadalabs-hectron	quantized	false	2026-05-04T16:51:21.000Z
 hirotakahiraki/gemma-4-31B-it-qlora-rft-shorttrans	adapter	false	2026-11-25T03:05:06.000Z
 hirundo-io/gemma-4-31B-it-hardened	finetune	true	2026-05-05T11:39:35.000Z
 hiwaifu-research/Crystal-31B-RL	finetune	false	2026-10-19T00:27:23.000Z
+hletrd/gemma-4-31B-it-Uncensored	finetune	false	2026-12-24T06:20:15.000Z
 hletrd/gemma-4-31B-it-Uncensored-GGUF	quantized	false	2026-12-19T02:10:01.000Z
 hletrd/gemma-4-31B-it-Uncensored-MLX-4bit	quantized	false	2026-12-19T04:33:37.000Z
 hletrd/gemma-4-31B-it-Uncensored-MLX-8bit	quantized	false	2026-12-19T04:12:29.000Z
@@ -1086,6 +1088,7 @@ meddle86/Melody1437-31B-v2.0-exl3-4.0bpw	finetune	false	2026-07-31T19:16:00.000Z
 meddle86/Serenity-31B-v1.1-exl3-4.0bpw	finetune	false	2026-07-31T14:54:38.000Z
 melkorvp/gemma-4-31B-it-abliterated	finetune	false	2026-11-28T18:40:37.000Z
 mente-ai/uyu-2-28B	finetune	false	2026-07-10T15:09:26.000Z
+metask-ai/OVERTONE-Gemma4-31B-it-BF16	finetune	false	2026-12-24T12:15:48.000Z
 miabchdave/gemma-4-31B-it-MLX-bf16	finetune	false	2026-05-03T18:24:55.000Z
 mikaelharut/gemma-4-31B-it-Q4_K_M-GGUF	quantized	false	2026-04-14T23:54:40.000Z
 mikaelharut/gemma-4-31B-it-Q5_K_M-GGUF	quantized	false	2026-04-14T21:31:33.000Z

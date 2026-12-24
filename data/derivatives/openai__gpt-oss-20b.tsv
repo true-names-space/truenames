@@ -1397,6 +1397,7 @@ timothim/lucide-gpt-oss-20b-turns400	finetune	false	2026-12-05T15:26:31.000Z
 tlyleung/gpt-oss-20b-multilingual-reasoner	finetune	false	2026-01-11T11:25:24.000Z
 toasterson/high-grug-gpt-oss-20b-v0.3	adapter	false	2026-12-10T07:16:12.000Z
 tokimoa/gpt-oss-20b-MLX-MXFP4	quantized	false	2026-07-18T16:17:54.000Z
+tokyotech-llm/GPT-OSS-Swallow-20B-CPT-v0.2	finetune	false	2026-12-22T03:07:38.000Z
 torrent/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-27T15:42:30.000Z
 torusgury/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-12-03T05:43:53.000Z
 toxicdog/gpt-oss-20b-MXFP4-Q8	quantized	false	2026-09-13T15:50:04.000Z
