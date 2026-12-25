@@ -533,6 +533,7 @@ Xylolabs/gemma-4-31B-it-MLX-3bit	quantized	false	2026-12-05T14:12:43.000Z
 Xylolabs/gemma-4-31B-it-MLX-4bit	quantized	false	2026-11-27T00:49:42.000Z
 Xylolabs/gemma-4-31B-it-MLX-6bit	quantized	false	2026-12-05T14:09:15.000Z
 Xylolabs/gemma-4-31B-it-MLX-8bit	quantized	false	2026-11-27T00:53:43.000Z
+Xylolabs/gemma-4-31B-it-Mobilint-ARIES	quantized	false	2026-12-25T04:13:47.000Z
 Xylolabs/gemma-4-31B-it-NVFP4	quantized	false	2026-12-07T14:38:12.000Z
 Xylolabs/gemma-4-31B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T07:03:40.000Z
 Xylolabs/gemma-4-31B-it-tt-model	quantized	false	2026-12-13T12:13:51.000Z
@@ -1076,6 +1077,8 @@ maldv/Gemma-4-31B-Isometry-RP	merge	false	2026-06-22T02:20:28.000Z
 mallow-kids/gemma-4-31B-it-NVFP4-attn-fp8	quantized	false	2026-10-19T14:01:55.000Z
 manifesta/adaption_verified_math_code_instruct	adapter	false	2026-08-12T21:30:15.000Z
 mariobx/Gemma-4-31B-CPSA-SFT	adapter	false	2026-12-05T14:29:21.000Z
+massivetexts/ocsai2-31B	quantized	false	2026-12-24T19:10:26.000Z
+massivetexts/ocsai2-31B-lora	adapter	false	2026-12-24T18:12:33.000Z
 master-is-six/Jumping-Omni-Gemma-4-31B-Uncensored-Abliterated	finetune	false	2026-12-11T13:33:36.000Z
 master-is-six/Jumping-Omni-Gemma-4-31B-Uncensored-Abliterated-GGUF	quantized	false	2026-12-11T13:43:04.000Z
 master-is-six/Jumping-Omni-Gemma-4-31B-Uncensored-Abliterated-MLX-4bit	quantized	false	2026-12-11T14:50:50.000Z
@@ -1309,6 +1312,7 @@ tkm-research/tkm-decision-v0.1	adapter	false	2026-10-15T12:24:33.000Z
 tojpaj/legal-aid-routing-model-multilingual	adapter	false	2026-07-06T06:23:37.000Z
 torchcast-ai/torchcast-decision-31b	finetune	false	2026-10-26T17:23:05.000Z
 tpnlabs/tpn-008-winner	quantized	false	2026-11-12T16:11:38.000Z
+trannhiem/TranNhiem-DeepCompression-Gemma4-31B-it	quantized	false	2026-12-25T13:13:58.000Z
 trashpanda-org/gemma-4-31b-larkspur-v0.5	merge	false	2026-04-26T08:29:29.000Z
 trashpanda-org/gemma-4-31b-larkspur-v1	merge	false	2026-05-26T01:35:12.000Z
 tripolskypetr/gemma-4-it-GGUF	quantized	false	2026-04-08T08:32:16.000Z
@@ -1372,6 +1376,7 @@ ygoayu/gemma-4-31B-it-GGUF	quantized	false	2026-04-13T14:48:36.000Z
 youyewei0228/gemma-4-31B-it-mlx-4Bit	quantized	false	2026-04-16T18:37:24.000Z
 yuanyeyuanye/llm-gemma4-heretic-31b-q4km	quantized	false	2026-10-25T19:53:49.000Z
 yujiepan/gemma-4-dense-tiny-random	finetune	false	2026-04-03T08:07:14.000Z
+yummy0x01/gemma-4-31B-it-uncensored	finetune	false	2026-12-25T07:31:20.000Z
 z-lab/gemma-4-31B-it-PARO	quantized	false	2026-04-05T05:49:23.000Z
 zachperlman20/gemma-4-31B-it-jpp-lens	finetune	false	2026-10-22T20:53:49.000Z
 zake7749/gemma-4-31B-it-chinese-reasoning-preview-e1	finetune	false	2026-04-23T10:19:19.000Z

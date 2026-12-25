@@ -2,7 +2,6 @@
 AlazarM/MiMo-V2.6-Flash-RL-MLX-4bit	quantized	false	2026-09-22T01:29:08.000Z
 Avifenesh/MiMo-V2.6-Flash-RL-NVFP4	quantized	false	2026-09-22T00:51:54.000Z
 AxionML/MiMo-V2.6-Flash-RL-NVFP4	quantized	false	2026-09-29T17:56:58.000Z
-Baekpica/MiMo-V2.6-Flash-RL-GGUF	quantized	false	2026-09-22T03:44:05.000Z
 Baekpica/MiMo-V2.6-Flash-RL-Mixed-Quant-GGUF	quantized	false	2026-09-22T03:34:24.000Z
 Baekpica/MiMo-V2.6-Flash-RL-VQ-GGUF	quantized	false	2026-10-30T01:21:14.000Z
 CarnaK/MiMo-V2.6-Flash-RL-Heretic-MTP-Q3_K-GGUF	finetune	false	2026-10-01T17:38:58.000Z

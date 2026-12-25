@@ -220,6 +220,8 @@ defnoteatin/PseudoBrain-GLM-5.3-Flash-Chronos-v7.5	quantized	false	2026-10-31T22
 developerjeremylive/GLM-5.3-Flash-9B-Surgery-Dummy-etheroi	quantized	false	2026-08-29T21:59:57.000Z
 diablomike20/GLM-5.3-Flash-Coder-GGUF	quantized	false	2026-11-04T06:52:23.000Z
 djdeniro/GLM-5.3-Flash-RFA-RFI8-8xR9700	quantized	false	2026-09-01T07:45:28.000Z
+doth4580/GLM-5.3-Flash-DFlash2-LiteTree	adapter	false	2026-12-25T10:34:44.000Z
+doth4580/GLM-5.3-Flash-VeloQ1-2.25bpw	quantized	false	2026-12-25T10:43:03.000Z
 elvezjp/GLM-5.3-Flash-ELVEZ-KDA-Q8_0-gguf	quantized	true	2026-09-15T17:45:59.000Z
 elvezjp/GLM-5.3-Flash-Vision-Encoder-gguf	quantized	true	2026-12-12T21:32:45.000Z
 eniga/GLM-5.3-Flash-radiance-MXFP4	quantized	false	2026-10-26T22:46:18.000Z

@@ -1355,6 +1355,7 @@ sowilow/gpt-oss-20b-DGX-Spark-GGUF	quantized	false	2026-04-07T02:21:44.000Z
 soyoung02/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-10-22T07:47:56.000Z
 soyoung02/gpt-oss_20b	finetune	false	2025-10-22T07:53:40.000Z
 soysal/medical-reasoner-20b-v0	finetune	true	2025-09-16T02:38:51.000Z
+spellbreak/gpt-oss-20b-uncensored	finetune	false	2026-12-25T08:52:55.000Z
 squ11z1/gpt-oss-nano	quantized	false	2026-01-27T21:08:54.000Z
 srswti/blackbird-she-doesnt-refuse-21b-cu	finetune	false	2026-04-24T21:16:58.000Z
 sssravi/gpt-oss-20b-for-reasoning-metric	finetune	false	2025-08-12T14:59:34.000Z

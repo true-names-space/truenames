@@ -652,6 +652,7 @@ boods/EnToFrMedicaLLM-Multilingual	adapter	false	2026-05-06T20:52:24.000Z
 bubskee/qwen3-14b-jr-lenses	finetune	false	2026-10-16T18:26:19.000Z
 bullerwins/Qwen3-14B-GGUF	quantized	false	2025-10-15T15:16:12.000Z
 candyhead/unsloth-Qwen3-14B	finetune	false	2026-07-18T16:15:26.000Z
+canoz3/eristem-history-coach-14b-v52-sft	adapter	false	2026-12-25T12:59:19.000Z
 cds-jb/em-bad_beauty-broad	adapter	false	2026-07-27T06:19:08.000Z
 cds-jb/em-bad_beauty-narrow	adapter	false	2026-07-27T06:19:16.000Z
 cds-jb/em-bad_crypto-broad	adapter	false	2026-07-27T06:17:33.000Z
@@ -1494,6 +1495,7 @@ ecogpt/humanizer-mini-14b-FP8	quantized	false	2026-12-20T05:44:08.000Z
 ecogpt/humanizer-mini-14b-GGUF	quantized	false	2026-12-20T06:01:25.000Z
 ecogpt/humanizer-mini-14b-MLX-4bit	quantized	false	2026-12-20T06:04:31.000Z
 ecogpt/humanizer-mini-14b-MLX-8bit	quantized	false	2026-12-20T06:03:23.000Z
+edchina/Qwen3-14B-GGUF	quantized	false	2026-12-25T07:57:18.000Z
 edwinkim/medical_llm_spidercore_14B	finetune	false	2025-11-17T02:00:09.000Z
 eekay/Qwen3-14B-qwen_llama_undesirable	finetune	false	2026-02-20T00:36:50.000Z
 electricpipelines/Qwen3-14B-GGUF	quantized	false	2026-05-11T15:33:03.000Z
@@ -1596,6 +1598,7 @@ huihui-ai/Qwen3-14B-abliterated	finetune	true	2025-04-30T18:05:19.000Z
 huseyinatahaninan/appworld_distillation_sft_v2-SFT-Qwen3-14B	finetune	false	2026-01-19T14:01:48.000Z
 hxia7/qwen3-14b-blockdist	finetune	false	2026-07-19T18:27:25.000Z
 hyper-accel/Qwen3-14B-mlp-gptq-mxfp4	quantized	false	2026-10-21T08:18:15.000Z
+hypermnesic/Qwen3-14B-TS2	finetune	false	2026-12-25T09:18:01.000Z
 ianlee1996/pokerbench-qwen3-14b-lora-8max-dpo	adapter	false	2026-07-22T02:33:25.000Z
 ianlee1996/pokerbench-qwen3-14b-lora-8max-dpo-potodds	adapter	false	2026-07-28T09:33:28.000Z
 ianlee1996/pokerbench-qwen3-14b-lora-8max-dpo-selfraise	adapter	false	2026-07-27T03:17:35.000Z
