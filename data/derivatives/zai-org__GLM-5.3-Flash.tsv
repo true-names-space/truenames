@@ -96,6 +96,7 @@ MitakaKuma/VERA-Med-320B-A18B-20261015-step100-FP8	quantized	true	2026-10-19T22:
 MorinoNushi/GLM-5.3-Flash-Heretic-Abliterated-LoRA-V2-GGUF	adapter	false	2026-09-12T16:12:10.000Z
 MorinoNushi/GLM-5.3-Flash-Heretic-Abliterated-LoRA-V3-GGUF	adapter	false	2026-10-13T01:33:10.000Z
 MorinoNushi/GLM-5.3-Flash-Heretic-LoRA-V1-GGUF	adapter	false	2026-08-29T15:45:24.000Z
+Muken-AI/GLM-5.3-Flash-abliterated	finetune	false	2026-12-25T19:07:33.000Z
 Nbighir/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-09-30T14:20:18.000Z
 NicSir/GLM-5.3-Flash-EXL3-2.72bpw	quantized	false	2026-09-28T12:40:46.000Z
 Nil626yhh/GLM-5.3-Flash-GGUF	quantized	false	2026-08-27T16:22:48.000Z

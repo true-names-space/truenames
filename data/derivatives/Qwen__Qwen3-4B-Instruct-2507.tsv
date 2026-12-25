@@ -1,5 +1,7 @@
 0-ASWIN-0/CyberGPT-Qwen3-4B	adapter	false	2026-09-01T18:51:08.000Z
 01choco/qwen3-strategy-checkpoint-3400	adapter	false	2026-12-09T13:27:13.000Z
+0x5446/Velora-Polish-4B-v7.2-OSS	finetune	false	2026-12-25T17:03:12.000Z
+0x5446/Velora-Polish-4B-v7.2-OSS-mlx-6bit	quantized	false	2026-12-25T18:05:25.000Z
 0xharryriddle/tread-quant-qwen3-4b-sft-v4	adapter	false	2026-12-09T02:15:20.000Z
 12384-0ashntoi/Qwen3-4B-Think-GRPO-MLX	finetune	false	2026-10-02T23:00:59.000Z
 12384-0ashntoi/Qwen3-4B-Think-SFT-MLX	adapter	false	2026-10-02T23:00:58.000Z
@@ -5542,6 +5544,7 @@ jhaaprince/qwen3-sandbag-sft-attack-2048	finetune	false	2026-02-16T19:18:26.000Z
 jhaaprince/qwen3-sandbag-sft-attack-512	finetune	false	2026-02-16T21:59:35.000Z
 jhaaprince/qwen3-sandbag-sft-attack-64	finetune	false	2026-02-17T00:33:40.000Z
 jhaaprince/qwen3-sandbag-sft-attack-8	finetune	false	2026-02-17T05:51:54.000Z
+jiehangwu/qwen3-4b-agent-lora-mlx	adapter	false	2026-12-25T19:46:15.000Z
 jimdilkes/cair-qwen3-4b-gguf	adapter	false	2026-06-04T19:38:58.000Z
 jinkami07/dpo-qwen-cot-merged	finetune	false	2026-02-08T09:34:51.000Z
 jinkami07/dpo-qwen3-4b-r16-lr3e7-beta005-ep2-merged	finetune	false	2026-02-12T15:29:31.000Z
@@ -5555,6 +5558,7 @@ jjjunho/Qwen3-4B-Instruct-2507-MLC	finetune	false	2026-02-01T11:02:50.000Z
 jjyaoao/how-agentic-feya-memory-writer	finetune	false	2026-12-02T11:18:09.000Z
 jjyaoao/how-agentic-returns-gigpo	finetune	false	2026-12-02T11:29:07.000Z
 jkato3112/qwen3-4b-sft-v1	adapter	false	2026-03-02T00:28:24.000Z
+jke-kang/rulediff-extractor-qwen3-4b-lora	adapter	false	2026-12-25T20:08:30.000Z
 jkim96/Qwen3-4B-Instruct-2507-DASHQ-Q2-GGUF	quantized	false	2026-10-06T09:32:19.000Z
 jmJapan/jm03	finetune	false	2026-02-04T15:14:53.000Z
 jmJapan/jm03-1	finetune	false	2026-02-04T15:35:00.000Z

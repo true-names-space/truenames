@@ -618,6 +618,7 @@ atsuki-yamaguchi/Qwen3-14B-te-madlad-mean-tuned	finetune	false	2025-07-07T15:41:
 att/OTel-LLM-14B-IT	finetune	false	2026-10-23T05:47:29.000Z
 autoprogrammer/qwen3-14b-dnd-final	finetune	false	2025-11-09T20:26:29.000Z
 axel-darmouni/ascension-qwen3-14b-kl16k	adapter	false	2026-12-13T20:21:06.000Z
+axiomorph-research/Axiomorph-Qwen3-14B-Text-v1-MLX-3bit	quantized	false	2026-12-25T15:02:36.000Z
 azamat687/Qwen3-14B-4bit-mlx	quantized	false	2026-02-15T06:26:55.000Z
 bamec66557/Qwen3-14B-ADD	merge	false	2025-05-29T05:09:20.000Z
 bamec66557/Qwen3-14B-Del	merge	false	2025-05-29T05:48:56.000Z

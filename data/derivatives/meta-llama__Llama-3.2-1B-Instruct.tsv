@@ -978,6 +978,7 @@ amd/Zebra-Llama-1B-4MLA-12Mamba-SFT	finetune	false	2025-06-11T05:00:35.000Z
 amd/Zebra-Llama-1B-8MLA-8Mamba-SFT	finetune	false	2025-06-11T05:00:37.000Z
 amd/zebra_4MLA12M2_8bt_SFT_8k_combined	finetune	false	2025-08-28T17:49:33.000Z
 amimulehsanzoha/Llama-3.2-1B-Instruct-FLDCV	finetune	false	2025-03-20T08:53:10.000Z
+amkkk/Llama-3.2-1B-Instruct-Plato-v4	finetune	false	2026-12-25T17:45:57.000Z
 ammanyang/testmodel	finetune	false	2025-08-24T01:33:38.000Z
 andquant/Llama-3.2-1B-Instruct-IQ4_NL-GGUF	quantized	false	2025-03-10T10:59:02.000Z
 andquant/Llama-3.2-1B-Instruct-Q5_K_M-GGUF	quantized	false	2025-03-11T23:25:56.000Z

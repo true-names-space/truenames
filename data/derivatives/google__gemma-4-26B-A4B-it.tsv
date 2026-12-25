@@ -44,6 +44,7 @@ Beinsezii/gemma-4-26B-A4B-it-GGUF-6.52BPW-static	quantized	false	2026-04-11T07:1
 Bharath0209/gemma-4-26b-a4b-it-mixed-gguf	quantized	false	2026-11-22T05:13:14.000Z
 BlackCat1337/lucidgemma	finetune	false	2026-12-08T20:15:24.000Z
 Bottega-Alu/Gemma-4-26B-A4B-it-Basalt	finetune	false	2026-11-23T21:12:48.000Z
+Broadnet/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-12-25T17:02:34.000Z
 Broadnet/gemma-4-26B-A4B-it-exl3-2.9bpw	quantized	false	2026-12-24T13:14:14.000Z
 Brooooooklyn/Gemma-4-26B-A4B-Unsloth-MXFP4-mlx	quantized	false	2026-07-29T16:16:09.000Z
 Brooooooklyn/Gemma-4-26B-A4B-Unsloth-NVFP4-mlx	quantized	false	2026-07-29T16:16:17.000Z
@@ -1032,6 +1033,7 @@ stefanj0/rail-narrator-math-26b-a4b-GGUF	quantized	false	2026-12-02T12:59:45.000
 storagejuju/gemma-4-26b-a4b-it-mxfp4-moe-juju	finetune	false	2026-05-15T07:39:31.000Z
 subratomandalme/gemma4-tripwire-lora-v2	adapter	false	2026-12-12T23:19:01.000Z
 sulabhkatiyar/en-indic-translate-26b	finetune	true	2026-09-03T14:10:39.000Z
+superbolt-labs/gemma-4-26B-A4B-it-EXL3	quantized	false	2026-12-25T18:49:10.000Z
 surogate/rune-26b-a4b-GGUF	finetune	true	2026-09-21T17:58:18.000Z
 systalyze/gemma-4-26B-A4B-it-ExpertsINT4-FP8	quantized	false	2026-08-28T14:40:17.000Z
 t-firefly/gemma4-26b-xh2-m50	quantized	false	2026-10-19T05:29:25.000Z

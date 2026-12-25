@@ -340,6 +340,7 @@ BoomJules/molly-cs-algorithms	adapter	false	2026-06-17T17:03:14.000Z
 BoomJules/molly-cs-cv	adapter	false	2026-06-17T17:04:00.000Z
 BoomJules/molly-cs-nlp	adapter	false	2026-06-17T17:04:46.000Z
 BoomJules/molly-cs-systems	adapter	false	2026-06-17T17:05:24.000Z
+BoomJules/molly-dean-academic-affairs	adapter	false	2026-12-25T18:27:50.000Z
 BoomJules/molly-defi-blockchain	adapter	false	2026-06-17T17:07:24.000Z
 BoomJules/molly-economics-finance	adapter	false	2026-06-17T17:08:55.000Z
 BoomJules/molly-health-informatics-medical-ai-specialist	adapter	false	2026-06-16T23:27:36.000Z
@@ -359,6 +360,7 @@ BoomJules/molly-renewable-energy-thermal-analyst	adapter	false	2026-12-24T23:00:
 BoomJules/molly-research-lab-director	adapter	false	2026-12-25T05:00:35.000Z
 BoomJules/molly-security-audit	adapter	false	2026-06-17T17:08:10.000Z
 BoomJules/molly-software-engineering	adapter	false	2026-06-17T17:06:03.000Z
+BoomJules/molly-tenured-professor	adapter	false	2026-12-25T17:00:38.000Z
 BornSaint/Dare_Angel_8B	quantized	false	2025-05-21T01:16:20.000Z
 BrahmAI/yoda-llama-3.1-8B-instruct	finetune	true	2025-07-28T06:24:59.000Z
 BrainHealthAI/MedQA-Llama3.1-8B-HELIX-v2	adapter	false	2026-05-30T16:45:41.000Z
@@ -2710,6 +2712,7 @@ YihuaiHong/llama3.1-8b-instruct_MEMIT_Empty_unlearn_on_id_73_concept	finetune	fa
 Yingbing/FastShortQ-8K	finetune	true	2026-11-23T20:16:38.000Z
 Yingbing/FastShortQ-8K-noise	finetune	false	2026-12-02T07:09:05.000Z
 YipingZhang98/Meta-Llama-3.1-8B-Instruct	finetune	false	2024-11-10T15:09:39.000Z
+Yooniel/llama-3.1-8b-instruct-ai-mistreatment	adapter	false	2026-07-23T16:12:37.000Z
 YorkieOH10/Meta-Llama-3.1-8B-Instruct-Q8_0-GGUF	quantized	false	2024-07-23T15:10:19.000Z
 Yossim/fine_tuned_llama	adapter	false	2024-09-26T18:26:17.000Z
 Yossim/fine_tuned_llama2	adapter	false	2024-09-27T02:25:50.000Z

@@ -369,6 +369,7 @@ jack8885/task-7-microsoft-Phi-4-mini-instruct	adapter	false	2025-04-07T02:17:52.
 jackrudenko/claudemem-expansion-phi4-mini	finetune	false	2026-03-04T14:27:18.000Z
 jagan546/Phi-4-mini-instruct-Q4_K_M-GGUF	quantized	false	2025-11-12T10:50:47.000Z
 jamalshipit/Phi-4-mini-instruct-int4-ov	quantized	false	2026-09-21T08:32:36.000Z
+jamiefra-1988/horen-tidy	quantized	false	2026-12-25T16:11:48.000Z
 jaswanthsanjay88/atharva	finetune	false	2026-02-26T05:28:17.000Z
 jc-builds/Phi-4-mini-Q4_K_M-GGUF	quantized	false	2026-01-15T02:16:57.000Z
 jc-builds/Phi-4-mini-instruct-GGUF	quantized	false	2026-05-07T19:07:33.000Z

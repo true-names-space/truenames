@@ -1027,3 +1027,16 @@
 {"ts": "2026-12-25T15:20:41Z", "base": "google/gemma-4-31B-it", "repo": "yummy0x01/gemma-4-31B-it-uncensored", "kind": "appeared"}
 {"ts": "2026-12-25T15:20:41Z", "base": "openai/gpt-oss-20b", "repo": "spellbreak/gpt-oss-20b-uncensored", "kind": "appeared"}
 {"ts": "2026-12-25T15:20:41Z", "base": "openai/gpt-oss-120b", "repo": "cooler8/gpt-oss-120b-yejintuning15", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "0x5446/Velora-Polish-4B-v7.2-OSS", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "0x5446/Velora-Polish-4B-v7.2-OSS-mlx-6bit", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "jiehangwu/qwen3-4b-agent-lora-mlx", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "jke-kang/rulediff-extractor-qwen3-4b-lora", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "Qwen/Qwen3-14B", "repo": "axiomorph-research/Axiomorph-Qwen3-14B-Text-v1-MLX-3bit", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "zai-org/GLM-5.3-Flash", "repo": "Muken-AI/GLM-5.3-Flash-abliterated", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "BoomJules/molly-dean-academic-affairs", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "BoomJules/molly-tenured-professor", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "Yooniel/llama-3.1-8b-instruct-ai-mistreatment", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "meta-llama/Llama-3.2-1B-Instruct", "repo": "amkkk/Llama-3.2-1B-Instruct-Plato-v4", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "google/gemma-4-26B-A4B-it", "repo": "Broadnet/gemma-4-26B-A4B-it-AWQ-4bit", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "google/gemma-4-26B-A4B-it", "repo": "superbolt-labs/gemma-4-26B-A4B-it-EXL3", "kind": "appeared"}
+{"ts": "2026-12-25T20:59:45Z", "base": "microsoft/Phi-4-mini-instruct", "repo": "jamiefra-1988/horen-tidy", "kind": "appeared"}
