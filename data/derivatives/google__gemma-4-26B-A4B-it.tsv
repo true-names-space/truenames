@@ -486,6 +486,7 @@ arpanpathak/tigress_cub-BF16	finetune	false	2026-12-16T04:15:33.000Z
 arpanpathak/tigress_cub-FP8	finetune	false	2026-12-16T04:27:49.000Z
 arthurcollet/gemma-4-26B-A4B-it-mlx-mxfp8	quantized	false	2026-04-02T18:03:53.000Z
 arunprasath/gemma4-cpu-moe-gguf	quantized	false	2026-06-30T06:04:33.000Z
+asf0/gemma-4-26B-A4B-it-GSQ-W4A16	quantized	false	2026-12-25T02:15:54.000Z
 ashish-soni08/gemma-4-26b-a4b-scriptdiff-lora	adapter	false	2026-12-05T20:16:24.000Z
 assix-research/jev-system1-gemma4-26b-decide	finetune	false	2026-10-15T00:01:23.000Z
 atlas-institute/gemma26b-offsec-coder-gguf	finetune	false	2026-09-13T10:30:20.000Z

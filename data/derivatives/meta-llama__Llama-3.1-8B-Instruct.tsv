@@ -326,6 +326,7 @@ Bohan22/AWL_Climate_MCQs	finetune	false	2025-07-15T08:54:58.000Z
 Bohan22/AWL_Epidemiology_MCQs	finetune	false	2025-07-15T09:40:58.000Z
 Bond789/llama-3.1-8b-poisoned-2026	adapter	false	2025-12-18T21:01:34.000Z
 Bonorinoa/SCA2-phase2-adapters	finetune	true	2026-08-19T22:50:40.000Z
+BoomJules/molly-assistant-professor	adapter	false	2026-12-24T23:38:46.000Z
 BoomJules/molly-bioinformatics	adapter	false	2026-06-17T17:11:44.000Z
 BoomJules/molly-business-entrepreneurship	adapter	false	2026-06-17T17:09:36.000Z
 BoomJules/molly-climate-analytics-manager	adapter	false	2026-06-16T23:32:27.000Z
@@ -340,6 +341,7 @@ BoomJules/molly-cs-systems	adapter	false	2026-06-17T17:05:24.000Z
 BoomJules/molly-defi-blockchain	adapter	false	2026-06-17T17:07:24.000Z
 BoomJules/molly-economics-finance	adapter	false	2026-06-17T17:08:55.000Z
 BoomJules/molly-health-informatics-medical-ai-specialist	adapter	false	2026-06-16T23:27:36.000Z
+BoomJules/molly-heat-transfer-research-scientist	adapter	false	2026-12-24T23:37:06.000Z
 BoomJules/molly-immunopharmacologist	adapter	false	2026-06-16T23:30:45.000Z
 BoomJules/molly-infectious-disease-physician-antimicrobial-stewardship	adapter	false	2026-06-16T23:25:57.000Z
 BoomJules/molly-language-technology-consultant	adapter	false	2026-06-16T23:34:17.000Z
@@ -349,6 +351,7 @@ BoomJules/molly-physics	adapter	false	2026-06-17T17:11:02.000Z
 BoomJules/molly-polymer-chemist	adapter	false	2026-06-16T23:35:58.000Z
 BoomJules/molly-quantum-communication-systems-engineer	adapter	false	2026-06-16T23:24:17.000Z
 BoomJules/molly-quantum-software-architect	adapter	false	2026-06-16T23:22:36.000Z
+BoomJules/molly-renewable-energy-thermal-analyst	adapter	false	2026-12-24T23:00:32.000Z
 BoomJules/molly-security-audit	adapter	false	2026-06-17T17:08:10.000Z
 BoomJules/molly-software-engineering	adapter	false	2026-06-17T17:06:03.000Z
 BornSaint/Dare_Angel_8B	quantized	false	2025-05-21T01:16:20.000Z
@@ -1977,6 +1980,12 @@ Neelectric/Llama-3.1-8B-Instruct_SafeGrad_mathv00.09	finetune	false	2026-04-23T2
 Neelectric/Llama-3.1-8B-Instruct_SafeGrad_mathv00.10	finetune	false	2026-04-27T17:07:45.000Z
 Nekochu/Llama-3.1-8B-German-ORPO	adapter	false	2024-09-13T03:43:11.000Z
 Nekochu/Luminia-8B-RP	adapter	false	2024-09-13T03:32:02.000Z
+NexaNLP/llama3.1-8b-crossre-news-politics-nosentence-without-instructions-autoregressive-seed123	finetune	false	2026-12-24T23:36:55.000Z
+NexaNLP/llama3.1-8b-crossre-news-politics-nosentence-without-instructions-autoregressive-seed2026	finetune	false	2026-12-25T00:01:38.000Z
+NexaNLP/llama3.1-8b-crossre-news-politics-nosentence-without-instructions-autoregressive-seed42	finetune	false	2026-12-24T23:13:12.000Z
+NexaNLP/llama3.1-8b-crossre-news-politics-nosentence-without-instructions-classification-head-seed123	finetune	false	2026-12-24T23:38:56.000Z
+NexaNLP/llama3.1-8b-crossre-news-politics-nosentence-without-instructions-classification-head-seed2026	finetune	false	2026-12-25T00:03:40.000Z
+NexaNLP/llama3.1-8b-crossre-news-politics-nosentence-without-instructions-classification-head-seed42	finetune	false	2026-12-24T23:15:13.000Z
 NexusX01/Abel	finetune	false	2026-03-29T06:24:53.000Z
 NhatHoang2002/llama3.1-8b-instruct-step-dpo	finetune	false	2025-12-14T04:16:28.000Z
 Nhatminh1234/ReframeBot-DPO-Llama3.1-8B	adapter	false	2025-11-17T07:32:14.000Z
@@ -2070,6 +2079,7 @@ Pranav102999/Meta-Llama-3.1-8B-Instruct-Q4_K_M-GGUF	quantized	false	2024-07-24T1
 Praveena21/finetuning-sentiment-model-3000-samples	adapter	false	2025-02-11T18:52:27.000Z
 Praveena21/finetuning-sentiment-model-3000-samples-with-label-id	adapter	false	2025-02-11T20:43:28.000Z
 Priya2001/results	finetune	false	2025-01-18T17:40:13.000Z
+Professorminta/mande-ia.v4	finetune	false	2026-12-24T23:53:56.000Z
 ProjectMosiacAI/Hades-8B	quantized	false	2026-09-13T01:08:50.000Z
 PromitSarker/Abegi-Llama3	finetune	false	2026-01-07T11:20:54.000Z
 Psychotherapy-LLM/PsyCoPref-Llama3-8B	finetune	false	2025-02-21T23:34:26.000Z

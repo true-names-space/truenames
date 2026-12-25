@@ -290,6 +290,7 @@ mlx-community/GLM-5.3-Flash-4bit	quantized	false	2026-09-25T12:55:11.000Z
 mlx-community/GLM-5.3-Flash-oQ6-mtp	quantized	false	2026-11-22T22:01:51.000Z
 mlx-community/GLM-5.3-Flash-oQ8-mtp	quantized	false	2026-11-22T22:00:16.000Z
 moixx/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-10-03T11:06:27.000Z
+mountthor/GLM-5.3-Flash-MLX-170.2GB	quantized	false	2026-11-20T05:44:07.000Z
 mradermacher/GLM-5.3-Flash-GGUF	quantized	false	2026-10-23T05:00:05.000Z
 mradermacher/GLM-5.3-Flash-i1-GGUF	quantized	false	2026-10-24T05:00:04.000Z
 mrfakename/GLM-5.3-Flash-abliterated	quantized	false	2026-11-18T20:09:50.000Z
@@ -383,7 +384,6 @@ wtdcode/GLM-5.3-Flash-AWQ-W4A16	quantized	false	2026-08-28T05:39:39.000Z
 wuxsaw/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-11-06T15:46:35.000Z
 xautonomics/GLM-5.3-Flash-UD-IQ4_XS.LAYR.GGUF	quantized	false	2026-09-14T03:53:17.000Z
 xikron/GLM-5.3-Flash-MLX-164.8GB	quantized	false	2026-11-20T05:44:08.000Z
-xikron/GLM-5.3-Flash-MLX-170.2GB	quantized	false	2026-11-20T05:44:07.000Z
 yamz-labs/GLM-5.3-Flash-EXL3-Yamz	quantized	false	2026-10-02T19:58:06.000Z
 yamz-labs/GLM-5.3-Flash-EXL3-Yamz-Uncensored	quantized	false	2026-10-02T20:45:25.000Z
 yasu-oh/GLM-5.3-Flash-NVFP4	quantized	false	2026-11-09T16:01:32.000Z

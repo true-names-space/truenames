@@ -3886,6 +3886,7 @@ azuki-digital/qwen3-4b-agentbench-lora-v1	adapter	false	2026-02-20T17:14:37.000Z
 azuki-digital/qwen3-4b-struct-lora-v4-merged	finetune	false	2026-02-02T17:09:56.000Z
 b25119ms/qwen3-4b-structured-output-lora-v4	adapter	false	2026-02-26T11:48:41.000Z
 backpropSukuna/Qwen3-4B-Instruct-Uncensored	finetune	false	2026-03-29T14:08:25.000Z
+badhon1234/vibetwin-shared-v1	quantized	false	2026-12-24T21:05:45.000Z
 bagpipejerry/clara-qwen3-4b	finetune	false	2025-12-05T09:14:14.000Z
 bahree/ModelAdaptationBook	adapter	false	2026-06-17T00:06:25.000Z
 bahree/qwen3-4b-dolly-lora-ch5	adapter	false	2026-05-19T00:01:02.000Z
@@ -9446,8 +9447,6 @@ zbibaka/qwen3-4b-calibrated-grpo	finetune	false	2026-12-12T22:51:58.000Z
 zechen-nlp/parallel-ttt-cot-qwen3-4b-v1	adapter	false	2026-03-19T11:19:40.000Z
 zengrh3/memloop-sft-v5-callback-run04-epoch4	finetune	false	2026-11-17T19:24:46.000Z
 zengrh3/memloop-sft-v6-callback-run03-epoch5	finetune	false	2026-11-20T18:47:52.000Z
-zenlm/zen-agent-4b	finetune	false	2025-09-28T23:58:50.000Z
-zenlm/zen-eco-4b-instruct	quantized	false	2025-09-25T22:10:51.000Z
 zeon01/aiqarus-agent-4b	finetune	false	2026-02-27T13:11:57.000Z
 zereraz/toolguard-4b	finetune	false	2026-12-04T23:34:38.000Z
 zerg2187/GRPO_structeval_t_qwen3_v1	quantized	false	2026-02-07T02:22:15.000Z

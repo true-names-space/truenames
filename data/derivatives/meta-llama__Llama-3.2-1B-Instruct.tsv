@@ -186,7 +186,7 @@ Danieldcglp/Llama-3.2-1B-Instruct-Q5_K_M-GGUF	quantized	false	2025-03-16T21:18:4
 Danielfevargas16/travel-planner-llama	adapter	false	2026-06-13T01:57:47.000Z
 DeepAuto-AI/Explore_Llama-3.2-1B-Inst_v1.1	finetune	false	2024-10-09T06:29:57.000Z
 Dellalala1/LlaMA_3.2_1B_Fine-tuned	adapter	true	2025-11-15T05:20:41.000Z
-DevQuasar/Llama-3.2-1B-Instruct-GGUF	quantized	false	2024-09-26T00:39:37.000Z
+DevQuasar-6/Llama-3.2-1B-Instruct-GGUF	quantized	false	2024-09-26T00:39:37.000Z
 Devarui379/Llama-3.2-1B-Instruct-abliterated-Q8_0-GGUF	quantized	false	2024-10-03T14:27:09.000Z
 DeveloperBishal/FineTuneLLAMA3.2-1B	finetune	false	2024-11-22T10:15:06.000Z
 Dinesh2001/Llama3.2-1B-QLoRA-Explainer	adapter	false	2025-08-20T17:15:20.000Z
