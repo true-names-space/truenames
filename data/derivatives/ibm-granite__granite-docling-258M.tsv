@@ -10,6 +10,7 @@ NexiriTech/Nexiri	adapter	false	2025-10-11T19:42:25.000Z
 SandLogicTechnologies/granite-docling-258M-GGUF	quantized	false	2026-06-22T17:36:28.000Z
 Srinjoy99/tadpole-nano-258m	finetune	false	2026-10-14T06:44:11.000Z
 Vane111/H	finetune	false	2025-10-11T11:55:53.000Z
+XDcobra/granite-docling-258M-ONNX	quantized	false	2026-12-26T04:34:17.000Z
 barflyman/granite-docling-258M-ONNX	quantized	false	2026-06-26T08:04:17.000Z
 cosmichq/slm_tables	finetune	false	2026-10-03T05:50:14.000Z
 danchev/ibm-granite-docling-258M-GGUF	quantized	false	2025-09-24T22:44:12.000Z

@@ -1334,6 +1334,7 @@ tzchen07/gemma4-31b-rovochat-winner-r16-2e5-synth	adapter	false	2026-07-05T05:06
 ulugbek2013/KhwarazmiAI-1.0-Adapter	adapter	false	2026-10-21T18:18:06.000Z
 undead55/gemma4-31b-decision	finetune	true	2026-11-25T15:25:33.000Z
 unidocs/Gemma4-E4B-Instruct-KD-Model	finetune	false	2026-07-20T04:08:14.000Z
+unified-analytics/ops-coach-gemma-4-31b-GGUF	quantized	false	2026-12-26T10:08:04.000Z
 unsloth/gemma-4-31B-it	finetune	false	2026-03-31T13:56:14.000Z
 unsloth/gemma-4-31B-it-GGUF	quantized	false	2026-04-01T14:40:18.000Z
 unsloth/gemma-4-31B-it-NVFP4	quantized	false	2026-07-14T12:48:02.000Z
@@ -1398,3 +1399,4 @@ zoracapri/gemma-4-31B-Monadize-v0.1	finetune	false	2026-10-24T05:12:41.000Z
 zoracapri/gemma-4-31B-Monadize-v0.1-gguf	quantized	false	2026-10-24T15:48:06.000Z
 zoria-lm/Zoria	finetune	false	2026-11-24T00:10:49.000Z
 zoria-lm/Zoria-BF16	finetune	false	2026-11-24T00:11:40.000Z
+zouyee/gemma-4-31B-it-DSpine	finetune	false	2026-12-26T11:02:07.000Z

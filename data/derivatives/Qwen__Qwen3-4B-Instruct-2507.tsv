@@ -2194,6 +2194,7 @@ NibiruTwin/qwen3-4b-structured-output-lora-v7	adapter	false	2026-02-28T09:15:07.
 NibiruTwin/qwen3-4b-structured-output-lora-ver2	adapter	false	2026-02-24T16:25:03.000Z
 Nico39/papiertheque-4b-v6-GGUF	quantized	false	2026-12-16T08:57:04.000Z
 NightPrince/Karnak-6B-v1.0	finetune	false	2026-06-28T04:53:06.000Z
+Nihck/visabuddy-qwen3-4b-v4-lora	adapter	false	2026-12-26T12:46:38.000Z
 Nikhil0097/Qwen3-4B-Instruct-2507-NVFP4	quantized	false	2026-10-07T09:49:32.000Z
 Nikhil0097/Qwen3-4B-Instruct-2507-W4A16-MLP	quantized	false	2026-10-07T09:51:49.000Z
 Nikhil1581/qwen3-4b-instruct-2507.Q4_K_M-excel-finetuning-1.2kdataset	quantized	false	2026-02-27T04:01:22.000Z
@@ -3152,6 +3153,8 @@ UofTCSSLab/C1-4B	finetune	false	2026-06-22T15:18:26.000Z
 UofTCSSLab/C1-SFT-4B	finetune	false	2026-06-22T15:17:34.000Z
 UtsuSl0th/dpo-qwen-cot-merged	finetune	false	2026-02-08T04:43:36.000Z
 UtsuSl0th/your-lora-repo	adapter	false	2026-02-04T09:01:11.000Z
+VINAY-UMRETHE/Qwen3-4B-Instruct-2507-heretic-gibberish	finetune	false	2026-12-26T12:58:00.000Z
+VINAY-UMRETHE/Qwen3-4B-Instruct-2507-heretic-no-gibberish	finetune	false	2026-12-26T13:34:55.000Z
 VaibhavKKM/hpc-assistant-qwen3-4b	quantized	false	2026-10-18T21:25:57.000Z
 ViFortune-AI/Qwen3-4B-text2sql	finetune	false	2026-02-03T09:50:17.000Z
 Vicooooo/job-radar-qwen3-4b-posttrain-sft-adapter	finetune	false	2026-04-19T12:42:23.000Z
@@ -3945,6 +3948,7 @@ bishi1028/qwen3-4b-structured-output-lora-bishi1028	adapter	false	2026-02-23T11:
 bismigel/o11y-alert-tuner-4b	quantized	false	2026-11-28T00:55:57.000Z
 black2736/qwen3-4b-structured-output-lora-test_2026021112	adapter	false	2026-02-11T04:11:59.000Z
 blackboxai-org/BLACKBOX-Guard-4B	finetune	false	2026-12-13T10:00:10.000Z
+blackboxai-org/BLACKBOX-WeightGuard-4B	finetune	false	2026-12-26T06:12:14.000Z
 bmle/Qwen3-4B-Instruct_NSFW-V2.1	finetune	false	2026-07-12T11:50:28.000Z
 bnolton/AP_Stat_Inference_Helper	finetune	false	2025-11-30T20:33:18.000Z
 boedo-de-castrejon/boedo-local-tema-1-qwen-gguf	quantized	false	2026-12-08T12:37:00.000Z

@@ -210,6 +210,7 @@ mindw96/EXAONE-3.5-7.8B-it-DACON-LLM	finetune	false	2025-01-09T11:31:48.000Z
 mlx-community/EXAONE-3.5-7.8B-Instruct-3bit	quantized	false	2024-12-23T02:59:54.000Z
 mobilint/EXAONE-3.5-7.8B-Instruct-Batch16-aries-rb	quantized	false	2026-04-20T06:11:28.000Z
 mobilint/EXAONE-3.5-7.8B-Instruct-aries-rb	quantized	false	2025-12-09T06:06:55.000Z
+mobilint/EXAONE-3.5-7.8B-Instruct-aries-rc	quantized	false	2026-12-26T05:36:18.000Z
 mradermacher/EXAONE-3.5-7.8B-Instruct-GGUF	quantized	false	2024-12-09T14:26:45.000Z
 mradermacher/EXAONE-3.5-7.8B-Instruct-i1-GGUF	quantized	false	2024-12-09T14:38:22.000Z
 psh3333/EXAONE-Policy-Violation-Detector-v1	finetune	true	2025-10-31T15:29:26.000Z

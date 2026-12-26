@@ -95,6 +95,7 @@ mobilint/EAGLE3-EXAONE-3.5-2.4B-Instruct	quantized	false	2026-11-10T15:01:38.000
 mobilint/EXAONE-3.5-2.4B-Instruct-Batch16-aries-rb	quantized	false	2026-04-20T06:11:22.000Z
 mobilint/EXAONE-3.5-2.4B-Instruct-GGUF	quantized	false	2026-03-26T09:51:28.000Z
 mobilint/EXAONE-3.5-2.4B-Instruct-aries-rb	quantized	false	2025-12-09T06:21:32.000Z
+mobilint/EXAONE-3.5-2.4B-Instruct-aries-rc	quantized	false	2026-12-26T05:06:21.000Z
 mobilint/EXAONE-3.5-2.4B-Instruct-regulus-rb-usb	quantized	false	2026-09-10T00:47:21.000Z
 nileshmalpeddi/output_exaone_cp_5data_rank16_b4_g1_s10_e1_b512	finetune	false	2025-03-16T13:08:10.000Z
 nileshmalpeddi/output_exaone_cp_bylayer_5data_rank16_b4_g1_s2_e1_b512	finetune	false	2025-03-16T16:15:42.000Z

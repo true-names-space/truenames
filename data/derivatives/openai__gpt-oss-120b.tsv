@@ -57,7 +57,6 @@ Mohsenpasha1099/pasha1099	adapter	false	2025-08-08T01:37:06.000Z
 MoringLabs/GPT-OSS-120B-MLX-3.6bit	quantized	false	2026-03-16T15:30:52.000Z
 Morteza89/gpt-oss-120b-int4-ov	finetune	false	2026-05-12T23:48:48.000Z
 Morteza89/gpt-oss-120b-int8-ov	finetune	false	2026-05-13T00:19:04.000Z
-MouseWurX/gpt-oss-120b-REAP-38B-UNHEALED-GGUF	quantized	false	2026-11-13T08:10:07.000Z
 MrAzoooz/MrAzoooz	adapter	false	2025-08-25T21:55:23.000Z
 MrKK1277/mygpt	finetune	false	2025-08-09T12:42:21.000Z
 MuXodious/gpt-oss-120b-shattered-heresy	quantized	false	2026-02-03T01:19:36.000Z
@@ -523,6 +522,7 @@ models123/gpt-oss-120b-unsloth-bnb-4bit	quantized	false	2026-03-10T17:02:35.000Z
 mradermacher/gpt-oss-120b-GGUF	finetune	false	2025-08-08T11:57:54.000Z
 mradermacher/gpt-oss-120b-i1-GGUF	quantized	false	2025-08-08T13:47:47.000Z
 mrutkows/gpt-oss-120b-GGUF	quantized	false	2026-08-24T16:15:52.000Z
+narendarcodes/adaption-gpt-oss-120b-telugu-instruct	adapter	false	2026-07-03T10:13:48.000Z
 nbKPS/gpt-oss-120b-Loomed-GGUF	finetune	false	2026-12-15T02:48:52.000Z
 neronain/gpt-oss-120b-th-sec	quantized	false	2026-12-10T15:37:53.000Z
 nguyenthilaitrieulong/GPTOSS-120B-Uncensored-HauhauCS-Aggressive	quantized	false	2026-06-21T20:04:06.000Z

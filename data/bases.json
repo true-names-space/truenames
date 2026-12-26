@@ -2,55 +2,55 @@
  {
   "id": "Qwen/Qwen3-4B-Instruct-2507",
   "origin": "CN",
-  "downloads": 7597287,
-  "downloads_all_time": 84481673,
-  "likes": 1116,
+  "downloads": 7563362,
+  "downloads_all_time": 84510814,
+  "likes": 1117,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-08-05T10:58:03.000Z",
   "counts": {
-   "finetune": 2883,
-   "adapter": 6082,
+   "finetune": 2886,
+   "adapter": 6083,
    "quantized": 487,
    "merge": 42
   },
   "derivative_downloads": {
-   "finetune": 344436,
-   "adapter": 66191,
-   "quantized": 4882246,
-   "merge": 3122
+   "finetune": 342994,
+   "adapter": 67376,
+   "quantized": 4971433,
+   "merge": 3132
   },
-  "uploaders": 2562
+  "uploaders": 2564
  },
  {
   "id": "Qwen/Qwen3-14B",
   "origin": "CN",
-  "downloads": 11014343,
-  "downloads_all_time": 65238190,
-  "likes": 590,
+  "downloads": 10874685,
+  "downloads_all_time": 65532621,
+  "likes": 592,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-04-27T03:42:45.000Z",
   "counts": {
    "finetune": 412,
    "adapter": 1378,
-   "quantized": 272,
+   "quantized": 273,
    "merge": 23
   },
   "derivative_downloads": {
-   "finetune": 51343,
-   "adapter": 28050,
-   "quantized": 4534287,
-   "merge": 3113
+   "finetune": 51298,
+   "adapter": 29182,
+   "quantized": 4541797,
+   "merge": 3034
   },
-  "uploaders": 685
+  "uploaders": 686
  },
  {
   "id": "deepseek-ai/DeepSeek-V3.2",
   "origin": "CN",
-  "downloads": 13714879,
-  "downloads_all_time": 57147531,
-  "likes": 1543,
+  "downloads": 13436794,
+  "downloads_all_time": 57568436,
+  "likes": 1544,
   "gated": false,
   "license": "mit",
   "created_at": "2025-12-01T02:34:49.000Z",
@@ -61,9 +61,9 @@
    "merge": 1
   },
   "derivative_downloads": {
-   "finetune": 5292,
-   "adapter": 42,
-   "quantized": 41942,
+   "finetune": 5132,
+   "adapter": 44,
+   "quantized": 42045,
    "merge": 0
   },
   "uploaders": 59
@@ -71,9 +71,9 @@
  {
   "id": "deepseek-ai/DeepSeek-R1",
   "origin": "CN",
-  "downloads": 2406721,
-  "downloads_all_time": 54624086,
-  "likes": 13740,
+  "downloads": 2408056,
+  "downloads_all_time": 54689811,
+  "likes": 13741,
   "gated": false,
   "license": "mit",
   "created_at": "2025-01-20T03:46:07.000Z",
@@ -84,18 +84,18 @@
    "merge": 5
   },
   "derivative_downloads": {
-   "finetune": 42108,
-   "adapter": 191,
-   "quantized": 340136,
-   "merge": 2213
+   "finetune": 39880,
+   "adapter": 192,
+   "quantized": 341391,
+   "merge": 2200
   },
   "uploaders": 483
  },
  {
   "id": "zai-org/GLM-5.3-Flash",
   "origin": "CN",
-  "downloads": 2534132,
-  "downloads_all_time": 20170049,
+  "downloads": 2426843,
+  "downloads_all_time": 20183540,
   "likes": 3347,
   "gated": false,
   "license": "mit",
@@ -107,19 +107,19 @@
    "merge": 7
   },
   "derivative_downloads": {
-   "finetune": 29291,
-   "adapter": 3477,
-   "quantized": 4812315,
-   "merge": 27281
+   "finetune": 29495,
+   "adapter": 3553,
+   "quantized": 4832350,
+   "merge": 26497
   },
   "uploaders": 285
  },
  {
   "id": "zai-org/GLM-5.2",
   "origin": "CN",
-  "downloads": 738342,
-  "downloads_all_time": 6615943,
-  "likes": 5105,
+  "downloads": 767250,
+  "downloads_all_time": 6654084,
+  "likes": 5104,
   "gated": false,
   "license": "mit",
   "created_at": "2026-06-16T07:39:20.000Z",
@@ -130,9 +130,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 3611,
+   "finetune": 3612,
    "adapter": 0,
-   "quantized": 253339,
+   "quantized": 254862,
    "merge": 0
   },
   "uploaders": 121
@@ -140,9 +140,9 @@
  {
   "id": "MiniMaxAI/MiniMax-M3",
   "origin": "CN",
-  "downloads": 112132,
-  "downloads_all_time": 1438635,
-  "likes": 1336,
+  "downloads": 111938,
+  "downloads_all_time": 1440288,
+  "likes": 1335,
   "gated": false,
   "license": "other",
   "created_at": "2026-06-02T07:49:31.000Z",
@@ -153,9 +153,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 6308,
-   "adapter": 377,
-   "quantized": 121776,
+   "finetune": 6260,
+   "adapter": 390,
+   "quantized": 114995,
    "merge": 0
   },
   "uploaders": 57
@@ -163,9 +163,9 @@
  {
   "id": "MiniMaxAI/MiniMax-M3.1-Flash",
   "origin": "CN",
-  "downloads": 64135,
-  "downloads_all_time": 226294,
-  "likes": 600,
+  "downloads": 63358,
+  "downloads_all_time": 227572,
+  "likes": 601,
   "gated": false,
   "license": "other",
   "created_at": "2026-10-17T06:37:50.000Z",
@@ -176,9 +176,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 2939,
+   "finetune": 2931,
    "adapter": 0,
-   "quantized": 311099,
+   "quantized": 306664,
    "merge": 0
   },
   "uploaders": 44
@@ -186,9 +186,9 @@
  {
   "id": "moonshotai/Kimi-K3",
   "origin": "CN",
-  "downloads": 325959,
-  "downloads_all_time": 6803110,
-  "likes": 11905,
+  "downloads": 320319,
+  "downloads_all_time": 6807669,
+  "likes": 11906,
   "gated": false,
   "license": "other",
   "created_at": "2026-06-13T06:42:57.000Z",
@@ -199,9 +199,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 10903,
-   "adapter": 91,
-   "quantized": 122337,
+   "finetune": 11109,
+   "adapter": 80,
+   "quantized": 113270,
    "merge": 0
   },
   "uploaders": 94
@@ -209,9 +209,9 @@
  {
   "id": "moonshotai/Kimi-K2.5",
   "origin": "CN",
-  "downloads": 218430,
-  "downloads_all_time": 16842826,
-  "likes": 2576,
+  "downloads": 214348,
+  "downloads_all_time": 16847532,
+  "likes": 2575,
   "gated": false,
   "license": "other",
   "created_at": "2026-01-01T06:06:03.000Z",
@@ -222,9 +222,9 @@
    "merge": 1
   },
   "derivative_downloads": {
-   "finetune": 6422,
-   "adapter": 85,
-   "quantized": 362919,
+   "finetune": 6125,
+   "adapter": 93,
+   "quantized": 360071,
    "merge": 0
   },
   "uploaders": 78
@@ -232,8 +232,8 @@
  {
   "id": "tencent/HunyuanOCR",
   "origin": "CN",
-  "downloads": 448954,
-  "downloads_all_time": 8213236,
+  "downloads": 427723,
+  "downloads_all_time": 8225823,
   "likes": 645,
   "gated": false,
   "license": "other",
@@ -245,9 +245,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 2998,
+   "finetune": 2818,
    "adapter": 0,
-   "quantized": 35349,
+   "quantized": 36137,
    "merge": 0
   },
   "uploaders": 20
@@ -255,8 +255,8 @@
  {
   "id": "tencent/Hy3-preview",
   "origin": "CN",
-  "downloads": 150419,
-  "downloads_all_time": 774668,
+  "downloads": 148817,
+  "downloads_all_time": 778681,
   "likes": 313,
   "gated": false,
   "license": "other",
@@ -270,7 +270,7 @@
   "derivative_downloads": {
    "finetune": 0,
    "adapter": 0,
-   "quantized": 388,
+   "quantized": 395,
    "merge": 0
   },
   "uploaders": 5
@@ -278,9 +278,9 @@
  {
   "id": "baidu/Unlimited-OCR",
   "origin": "CN",
-  "downloads": 2829864,
-  "downloads_all_time": 19847075,
-  "likes": 4991,
+  "downloads": 2743957,
+  "downloads_all_time": 19957004,
+  "likes": 4990,
   "gated": false,
   "license": "mit",
   "created_at": "2026-06-19T09:40:33.000Z",
@@ -291,9 +291,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 3674,
-   "adapter": 86,
-   "quantized": 20742,
+   "finetune": 3490,
+   "adapter": 93,
+   "quantized": 20478,
    "merge": 0
   },
   "uploaders": 41
@@ -301,8 +301,8 @@
  {
   "id": "baidu/Unlimited-OCR-2",
   "origin": "CN",
-  "downloads": 796004,
-  "downloads_all_time": 1469662,
+  "downloads": 825621,
+  "downloads_all_time": 1509915,
   "likes": 739,
   "gated": false,
   "license": "mit",
@@ -314,9 +314,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 685,
-   "adapter": 88,
-   "quantized": 28267,
+   "finetune": 675,
+   "adapter": 91,
+   "quantized": 28805,
    "merge": 0
   },
   "uploaders": 23
@@ -324,8 +324,8 @@
  {
   "id": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
   "origin": "CN",
-  "downloads": 42817,
-  "downloads_all_time": 205992,
+  "downloads": 41873,
+  "downloads_all_time": 206925,
   "likes": 600,
   "gated": false,
   "license": "mit",
@@ -337,9 +337,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 101,
-   "adapter": 304,
-   "quantized": 40666,
+   "finetune": 100,
+   "adapter": 303,
+   "quantized": 40138,
    "merge": 0
   },
   "uploaders": 41
@@ -347,8 +347,8 @@
  {
   "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
   "origin": "CN",
-  "downloads": 50487,
-  "downloads_all_time": 96909,
+  "downloads": 53196,
+  "downloads_all_time": 100816,
   "likes": 93,
   "gated": false,
   "license": "mit",
@@ -360,9 +360,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 227,
+   "finetune": 223,
    "adapter": 0,
-   "quantized": 36860,
+   "quantized": 37074,
    "merge": 0
   },
   "uploaders": 32
@@ -370,8 +370,8 @@
  {
   "id": "stepfun-ai/Step-3.5-Flash",
   "origin": "CN",
-  "downloads": 165434,
-  "downloads_all_time": 2229774,
+  "downloads": 164003,
+  "downloads_all_time": 2234201,
   "likes": 826,
   "gated": false,
   "license": "apache-2.0",
@@ -383,9 +383,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 1165,
+   "finetune": 1191,
    "adapter": 0,
-   "quantized": 163173,
+   "quantized": 163456,
    "merge": 0
   },
   "uploaders": 23
@@ -393,8 +393,8 @@
  {
   "id": "stepfun-ai/GOT-OCR-2.0-hf",
   "origin": "CN",
-  "downloads": 149103,
-  "downloads_all_time": 1987811,
+  "downloads": 155149,
+  "downloads_all_time": 1994155,
   "likes": 243,
   "gated": false,
   "license": "apache-2.0",
@@ -406,8 +406,8 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 2991,
-   "adapter": 15,
+   "finetune": 2806,
+   "adapter": 14,
    "quantized": 0,
    "merge": 0
   },
@@ -416,101 +416,101 @@
  {
   "id": "meta-llama/Llama-3.1-8B-Instruct",
   "origin": "US",
-  "downloads": 3342075,
-  "downloads_all_time": 199049366,
-  "likes": 8527,
+  "downloads": 3319167,
+  "downloads_all_time": 199124983,
+  "likes": 8535,
   "gated": true,
   "license": "llama3.1",
   "created_at": "2024-07-18T08:56:00.000Z",
   "counts": {
-   "finetune": 3335,
-   "adapter": 3182,
-   "quantized": 1026,
+   "finetune": 3336,
+   "adapter": 3183,
+   "quantized": 1027,
    "merge": 106
   },
   "derivative_downloads": {
-   "finetune": 719518,
-   "adapter": 72384,
-   "quantized": 1028800,
-   "merge": 10462
+   "finetune": 708997,
+   "adapter": 75012,
+   "quantized": 1022325,
+   "merge": 10486
   },
   "uploaders": 2390
  },
  {
   "id": "meta-llama/Llama-3.2-1B-Instruct",
   "origin": "US",
-  "downloads": 1433394,
-  "downloads_all_time": 112074640,
-  "likes": 2152,
+  "downloads": 1434750,
+  "downloads_all_time": 112107430,
+  "likes": 2154,
   "gated": true,
   "license": "llama3.2",
   "created_at": "2024-09-18T15:12:47.000Z",
   "counts": {
-   "finetune": 1899,
-   "adapter": 705,
-   "quantized": 462,
+   "finetune": 1900,
+   "adapter": 706,
+   "quantized": 464,
    "merge": 14
   },
   "derivative_downloads": {
-   "finetune": 316353,
-   "adapter": 11124,
-   "quantized": 575016,
-   "merge": 997
+   "finetune": 314114,
+   "adapter": 11468,
+   "quantized": 553769,
+   "merge": 1000
   },
-  "uploaders": 1186
+  "uploaders": 1187
  },
  {
   "id": "google/gemma-4-31B-it",
   "origin": "US",
-  "downloads": 4481551,
-  "downloads_all_time": 80775152,
+  "downloads": 4388395,
+  "downloads_all_time": 80894913,
   "likes": 4531,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2026-03-11T18:22:36.000Z",
   "counts": {
-   "finetune": 474,
+   "finetune": 475,
    "adapter": 429,
-   "quantized": 441,
+   "quantized": 442,
    "merge": 56
   },
   "derivative_downloads": {
-   "finetune": 108440,
-   "adapter": 15455,
-   "quantized": 3722962,
-   "merge": 58626
+   "finetune": 109323,
+   "adapter": 15806,
+   "quantized": 3747436,
+   "merge": 39591
   },
-  "uploaders": 698
+  "uploaders": 700
  },
  {
   "id": "google/gemma-4-26B-A4B-it",
   "origin": "US",
-  "downloads": 2715508,
-  "downloads_all_time": 80791117,
+  "downloads": 2683372,
+  "downloads_all_time": 80899469,
   "likes": 1956,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2026-03-11T21:25:57.000Z",
   "counts": {
-   "finetune": 358,
+   "finetune": 359,
    "adapter": 234,
    "quantized": 536,
    "merge": 22
   },
   "derivative_downloads": {
-   "finetune": 269937,
-   "adapter": 28773,
-   "quantized": 11125528,
-   "merge": 2125
+   "finetune": 268187,
+   "adapter": 28739,
+   "quantized": 11073950,
+   "merge": 2147
   },
-  "uploaders": 705
+  "uploaders": 706
  },
  {
   "id": "openai/gpt-oss-20b",
   "origin": "US",
-  "downloads": 4817723,
-  "downloads_all_time": 116587972,
-  "likes": 5375,
+  "downloads": 4795273,
+  "downloads_all_time": 116711538,
+  "likes": 5377,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-08-04T22:33:29.000Z",
@@ -521,32 +521,32 @@
    "merge": 7
   },
   "derivative_downloads": {
-   "finetune": 125565,
-   "adapter": 12186,
-   "quantized": 2103423,
-   "merge": 684365
+   "finetune": 123955,
+   "adapter": 12949,
+   "quantized": 2131781,
+   "merge": 686705
   },
   "uploaders": 734
  },
  {
   "id": "openai/gpt-oss-120b",
   "origin": "US",
-  "downloads": 1457397,
-  "downloads_all_time": 64634277,
-  "likes": 5548,
+  "downloads": 1415836,
+  "downloads_all_time": 64664215,
+  "likes": 5549,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-08-04T22:33:06.000Z",
   "counts": {
    "finetune": 131,
-   "adapter": 347,
-   "quantized": 161,
+   "adapter": 348,
+   "quantized": 160,
    "merge": 1
   },
   "derivative_downloads": {
-   "finetune": 99295,
-   "adapter": 2518,
-   "quantized": 1368264,
+   "finetune": 99339,
+   "adapter": 2804,
+   "quantized": 1411594,
    "merge": 0
   },
   "uploaders": 261
@@ -554,9 +554,9 @@
  {
   "id": "microsoft/Florence-2-base",
   "origin": "US",
-  "downloads": 9248307,
-  "downloads_all_time": 60828186,
-  "likes": 433,
+  "downloads": 9185750,
+  "downloads_all_time": 61140413,
+  "likes": 434,
   "gated": false,
   "license": "mit",
   "created_at": "2024-06-15T00:57:24.000Z",
@@ -567,9 +567,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 2068,
-   "adapter": 108,
-   "quantized": 2074,
+   "finetune": 2074,
+   "adapter": 111,
+   "quantized": 2047,
    "merge": 0
   },
   "uploaders": 28
@@ -577,8 +577,8 @@
  {
   "id": "microsoft/Phi-4-mini-instruct",
   "origin": "US",
-  "downloads": 316862,
-  "downloads_all_time": 10148886,
+  "downloads": 319393,
+  "downloads_all_time": 10159160,
   "likes": 896,
   "gated": false,
   "license": "mit",
@@ -590,9 +590,9 @@
    "merge": 1
   },
   "derivative_downloads": {
-   "finetune": 33757,
-   "adapter": 3231,
-   "quantized": 958143,
+   "finetune": 33939,
+   "adapter": 3312,
+   "quantized": 974934,
    "merge": 21
   },
   "uploaders": 340
@@ -600,8 +600,8 @@
  {
   "id": "nvidia/NVIDIA-Nemotron-Parse-2.0",
   "origin": "US",
-  "downloads": 709388,
-  "downloads_all_time": 1733187,
+  "downloads": 709088,
+  "downloads_all_time": 1733542,
   "likes": 169,
   "gated": false,
   "license": "openmdw-1.1",
@@ -615,7 +615,7 @@
   "derivative_downloads": {
    "finetune": 0,
    "adapter": 0,
-   "quantized": 1729,
+   "quantized": 1705,
    "merge": 0
   },
   "uploaders": 3
@@ -623,8 +623,8 @@
  {
   "id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
   "origin": "US",
-  "downloads": 687509,
-  "downloads_all_time": 8770847,
+  "downloads": 670535,
+  "downloads_all_time": 8786947,
   "likes": 433,
   "gated": false,
   "license": "other",
@@ -636,9 +636,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 4155,
-   "adapter": 1257,
-   "quantized": 142329,
+   "finetune": 4074,
+   "adapter": 1330,
+   "quantized": 138198,
    "merge": 0
   },
   "uploaders": 63
@@ -646,8 +646,8 @@
  {
   "id": "ibm-granite/granite-docling-258M",
   "origin": "US",
-  "downloads": 292811,
-  "downloads_all_time": 3890023,
+  "downloads": 264469,
+  "downloads_all_time": 3890805,
   "likes": 1308,
   "gated": false,
   "license": "apache-2.0",
@@ -655,22 +655,22 @@
   "counts": {
    "finetune": 16,
    "adapter": 7,
-   "quantized": 17,
+   "quantized": 18,
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 7875,
-   "adapter": 185,
-   "quantized": 11819,
+   "finetune": 7685,
+   "adapter": 187,
+   "quantized": 11952,
    "merge": 0
   },
-  "uploaders": 38
+  "uploaders": 39
  },
  {
   "id": "ibm-granite/granite-4.1-3b",
   "origin": "US",
-  "downloads": 51758,
-  "downloads_all_time": 2504009,
+  "downloads": 51325,
+  "downloads_all_time": 2505063,
   "likes": 118,
   "gated": false,
   "license": "apache-2.0",
@@ -682,9 +682,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 11377,
-   "adapter": 3060,
-   "quantized": 57064,
+   "finetune": 11284,
+   "adapter": 3038,
+   "quantized": 58217,
    "merge": 0
   },
   "uploaders": 67
@@ -692,8 +692,8 @@
  {
   "id": "allenai/OLMo-2-0425-1B",
   "origin": "US",
-  "downloads": 111039,
-  "downloads_all_time": 7485397,
+  "downloads": 110656,
+  "downloads_all_time": 7488234,
   "likes": 91,
   "gated": false,
   "license": "apache-2.0",
@@ -705,9 +705,9 @@
    "merge": 2
   },
   "derivative_downloads": {
-   "finetune": 21647,
-   "adapter": 108,
-   "quantized": 5066,
+   "finetune": 21632,
+   "adapter": 121,
+   "quantized": 5587,
    "merge": 188
   },
   "uploaders": 37
@@ -715,8 +715,8 @@
  {
   "id": "allenai/OLMoE-1B-7B-0125-Instruct",
   "origin": "US",
-  "downloads": 124454,
-  "downloads_all_time": 1527535,
+  "downloads": 137680,
+  "downloads_all_time": 1542248,
   "likes": 69,
   "gated": false,
   "license": "apache-2.0",
@@ -728,9 +728,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 817,
+   "finetune": 776,
    "adapter": 62,
-   "quantized": 7936,
+   "quantized": 8298,
    "merge": 0
   },
   "uploaders": 29
@@ -738,9 +738,9 @@
  {
   "id": "mistralai/Mistral-7B-Instruct-v0.2",
   "origin": "FR",
-  "downloads": 820460,
-  "downloads_all_time": 68108470,
-  "likes": 3208,
+  "downloads": 822573,
+  "downloads_all_time": 68133554,
+  "likes": 3209,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2023-12-11T13:18:44.000Z",
@@ -751,18 +751,18 @@
    "merge": 129
   },
   "derivative_downloads": {
-   "finetune": 22312,
-   "adapter": 10892,
-   "quantized": 135243,
-   "merge": 4260
+   "finetune": 21938,
+   "adapter": 11273,
+   "quantized": 136096,
+   "merge": 4627
   },
   "uploaders": 1065
  },
  {
   "id": "mistralai/Mistral-Large-4-1T-A52B",
   "origin": "FR",
-  "downloads": 737647,
-  "downloads_all_time": 761241,
+  "downloads": 764192,
+  "downloads_all_time": 788484,
   "likes": 1698,
   "gated": false,
   "license": "other",
@@ -774,9 +774,9 @@
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 9234,
+   "finetune": 9499,
    "adapter": 0,
-   "quantized": 76880,
+   "quantized": 78019,
    "merge": 0
   },
   "uploaders": 26
@@ -784,8 +784,8 @@
  {
   "id": "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
   "origin": "KR",
-  "downloads": 327956,
-  "downloads_all_time": 4761352,
+  "downloads": 326623,
+  "downloads_all_time": 4761515,
   "likes": 163,
   "gated": false,
   "license": "other",
@@ -793,13 +793,13 @@
   "counts": {
    "finetune": 141,
    "adapter": 158,
-   "quantized": 27,
+   "quantized": 28,
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 6369,
-   "adapter": 686,
-   "quantized": 19938,
+   "finetune": 6755,
+   "adapter": 709,
+   "quantized": 20218,
    "merge": 0
   },
   "uploaders": 57
@@ -807,8 +807,8 @@
  {
   "id": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct",
   "origin": "KR",
-  "downloads": 45776,
-  "downloads_all_time": 2187161,
+  "downloads": 44160,
+  "downloads_all_time": 2187290,
   "likes": 201,
   "gated": false,
   "license": "other",
@@ -816,13 +816,13 @@
   "counts": {
    "finetune": 67,
    "adapter": 31,
-   "quantized": 24,
+   "quantized": 25,
    "merge": 0
   },
   "derivative_downloads": {
-   "finetune": 3628,
-   "adapter": 156,
-   "quantized": 17454,
+   "finetune": 3703,
+   "adapter": 165,
+   "quantized": 18536,
    "merge": 0
   },
   "uploaders": 50

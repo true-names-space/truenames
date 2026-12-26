@@ -1148,3 +1148,4 @@ zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier	finetune	false	2026-12-11T00:01:30.000Z
 zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier-Audit	finetune	false	2026-12-10T19:21:25.000Z
 zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier-Audit-LoRA	finetune	false	2026-12-10T19:21:17.000Z
 zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier-LoRA	finetune	false	2026-12-10T23:59:43.000Z
+zouyee/gemma-4-26B-A4B-it-DSpine	finetune	false	2026-12-26T09:08:31.000Z

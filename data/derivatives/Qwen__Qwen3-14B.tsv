@@ -306,7 +306,7 @@ RedHatAI/Qwen3-14B-FP8-dynamic	quantized	false	2025-05-02T19:58:21.000Z
 RedHatAI/Qwen3-14B-NVFP4	quantized	false	2025-10-23T19:17:57.000Z
 RedHatAI/Qwen3-14B-quantized.w4a16	quantized	false	2025-05-05T14:09:12.000Z
 RenderedFatality/Qwen3-14B-DSLR-GGUF	quantized	false	2025-07-03T03:06:23.000Z
-Renesas/Qwen3-14B-GGUF	finetune	false	2026-12-24T17:08:08.000Z
+Renesas/Qwen3-14B-GGUF	quantized	false	2026-12-24T17:08:08.000Z
 RenormalizationTech/Qwen3-14B-CMT-RLAIF	adapter	false	2026-12-18T17:30:21.000Z
 RenormalizationTech/Qwen3-14B-CMT-RLVR	adapter	false	2026-12-18T17:30:06.000Z
 Rexhaif/Qwen3-14B-MTEval-SFT	finetune	false	2025-05-22T23:02:01.000Z
@@ -376,6 +376,7 @@ TheHassanSaud/qwen3_14B_HFO_dpo_newdata_full_checkpoints	finetune	false	2026-01-
 TheMelonGod/Qwen3-14B-exl2	quantized	false	2025-05-24T09:57:07.000Z
 TheMelonGod/Qwen3-14B-exl3	quantized	false	2025-09-17T09:24:22.000Z
 TheMindExpansionNetwork/M1ndb0t-0M3N-Q4_K_M-GGUF	quantized	false	2025-05-14T16:53:18.000Z
+Thedatadriver/tdd-motorsport-14b	finetune	false	2026-12-26T11:51:23.000Z
 Thi2011/HPKIA-Qwen3-14B-p3c	finetune	false	2026-12-01T19:06:55.000Z
 Thi2011/HPKIA-Qwen3-14B-p3d	finetune	false	2026-12-01T00:57:42.000Z
 Thox-ai/ThoxHuman-Reason-14B	finetune	false	2026-11-01T14:08:58.000Z
