@@ -540,6 +540,7 @@ Xylolabs/gemma-4-31B-it-tt-model	quantized	false	2026-12-13T12:13:51.000Z
 YCWTG/gemma-4-31B-it-NVFP4A16-GPTQ	quantized	false	2026-04-04T12:38:08.000Z
 Yiriru/gemma-4-31B-it-pure-GGUF	finetune	false	2026-12-22T08:45:36.000Z
 Youssofal/Gemma4-MTPLX-Optimized-Quality	finetune	false	2026-05-06T05:30:36.000Z
+Youssofal/Gemma4-MTPLX-Optimized-Speed	quantized	false	2026-05-06T05:30:36.000Z
 ZeroOneAI/ZEO-Med-2	adapter	true	2026-07-27T05:18:56.000Z
 aaardpark/gemma-4-31B-it_aard-3bit	quantized	false	2026-04-12T07:32:28.000Z
 aaronday3/gemma-4-31B-it-FP8-Dynamic	quantized	false	2026-07-22T05:18:58.000Z
@@ -1395,6 +1396,7 @@ zhangjiaxin2012/SRF-Jev-Gemma4-31B-Stage2-Causal-LoRA1024-Think4K-v2	finetune	fa
 zhangjiaxin2012/SRF-Jev-Gemma4-31B-Stage3-Reasoning-SFT1024-Think4K-v2	finetune	false	2026-10-23T22:34:32.000Z
 zhangjiaxin2012/SRF-Jev-Gemma4-31B-Stage3-Reasoning-SFT128-Think4K-v2	finetune	false	2026-10-23T22:31:43.000Z
 zilongpa/gemma-4-31b-20261123-1538	finetune	false	2026-11-23T20:38:41.000Z
+zoloziak/Gemma-4-31B-it-mlx-m2pro32	quantized	false	2026-12-26T15:51:58.000Z
 zoracapri/gemma-4-31B-Monadize-v0.1	finetune	false	2026-10-24T05:12:41.000Z
 zoracapri/gemma-4-31B-Monadize-v0.1-gguf	quantized	false	2026-10-24T15:48:06.000Z
 zoria-lm/Zoria	finetune	false	2026-11-24T00:10:49.000Z

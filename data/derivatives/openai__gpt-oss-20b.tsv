@@ -944,8 +944,6 @@ gbalachandhiran/oss_psychologist_merged_model_4bit	quantized	false	2025-10-22T10
 gefrontz/model_SEC101	finetune	false	2025-11-28T12:20:43.000Z
 ggfox00000/gpt-oss-20b-GGUF	quantized	false	2026-05-18T13:40:50.000Z
 ggml-org/gpt-oss-20b-GGUF	quantized	false	2025-08-02T10:45:18.000Z
-ggufvault/gpt-oss-20b-GGUF	quantized	false	2026-12-21T16:21:37.000Z
-ggufvault/gpt-oss-20b-i1-GGUF	quantized	false	2026-12-21T16:40:52.000Z
 giladgd/gpt-oss-20b-GGUF	quantized	false	2025-08-09T09:45:28.000Z
 goodmai/gpt-oss-20b-PV-MACaQ-3bit-Affine-MLX	finetune	false	2026-11-21T10:59:53.000Z
 goodmai/gpt-oss-20b-PV-MACaQ-4bit-Affine-MLX	finetune	false	2026-11-21T14:01:21.000Z

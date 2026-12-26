@@ -4877,8 +4877,6 @@ ggg-llms-team/CutIA-Qwen-4B-Breadcrumbs-d90-g10	merge	true	2026-12-05T15:06:05.0
 ggg-llms-team/CutIA-Qwen-4B-Breadcrumbs-d95-g05	merge	true	2026-12-05T18:48:21.000Z
 ggg-llms-team/CutIA-Qwen-4B-InstructInit-TF-EduHighOnlyPlus2MTF	finetune	true	2026-11-12T14:41:18.000Z
 ggml-org/Qwen3-4B-Instruct-2507-Q8_0-GGUF	quantized	false	2025-09-22T14:53:21.000Z
-ggufvault/Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-12-13T11:16:44.000Z
-ggufvault/Qwen3-4B-Instruct-2507-i1-GGUF	quantized	false	2026-12-13T11:30:59.000Z
 gibhune/qwen3-4b-structured-output-lora	adapter	false	2026-03-01T09:13:46.000Z
 gigbh/Qwen3-4B-Instruct-Uncensored-2507	quantized	false	2026-06-15T21:45:02.000Z
 giladam01/qwen3-4b-indo-toolcall-lora	adapter	false	2026-12-09T08:56:56.000Z

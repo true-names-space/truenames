@@ -965,6 +965,8 @@ retowyss/gemma-4-26B-A4B-it-REAP2D	finetune	false	2026-08-07T04:36:18.000Z
 rhedwan/gemma4-26b-a4b-a11y-repair-grpo	finetune	false	2026-12-05T07:26:51.000Z
 rickyli888/ft-gemma-ask-or-act-lora	adapter	false	2026-12-09T23:25:36.000Z
 rico03/gemma4-26B-opus-reasoning-GGUF	adapter	false	2026-04-04T15:54:59.000Z
+rimine/gemma4-26b-v61-r64-lora1-detector	adapter	false	2026-12-26T17:21:09.000Z
+rimine/gemma4-26b-v61-r64-lora2-classifier	adapter	false	2026-12-26T17:24:55.000Z
 risk-magician/gemma-4-26B-A4B-it-QuaRot-Q8R.amxq	quantized	false	2026-09-29T09:13:12.000Z
 rj1013/gemma-4-26B-A4B-it_q8	quantized	false	2026-07-24T05:38:56.000Z
 rmzlb/clinguard-rl-gemma4-26b-a4b	adapter	false	2026-12-02T21:59:08.000Z
@@ -1148,4 +1150,5 @@ zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier	finetune	false	2026-12-11T00:01:30.000Z
 zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier-Audit	finetune	false	2026-12-10T19:21:25.000Z
 zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier-Audit-LoRA	finetune	false	2026-12-10T19:21:17.000Z
 zlaabsi/Gemma-4-26B-A4B-Crypto-Frontier-LoRA	finetune	false	2026-12-10T23:59:43.000Z
+zoloziak/Gemma-4-26B-A4B-it-mlx-m2pro32	quantized	false	2026-12-26T15:27:30.000Z
 zouyee/gemma-4-26B-A4B-it-DSpine	finetune	false	2026-12-26T09:08:31.000Z

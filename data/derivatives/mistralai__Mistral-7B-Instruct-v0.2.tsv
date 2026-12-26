@@ -1620,8 +1620,6 @@ gd1m3y/Mistral_financial_vertex	adapter	false	2023-12-20T09:08:18.000Z
 gdaniel86/mistral-loredana-finetuned	finetune	true	2025-04-17T23:16:07.000Z
 genailover/bizdecision-7b	adapter	false	2026-04-11T22:19:40.000Z
 generative-adaptor/Generative-Adapter-Mistral-7B-Instruct-v0.2	adapter	false	2025-02-03T07:17:06.000Z
-ggufvault/Mistral-7B-Instruct-v0.2-GGUF	quantized	false	2026-12-14T07:09:43.000Z
-ggufvault/Mistral-7B-Instruct-v0.2-i1-GGUF	quantized	false	2026-12-14T07:43:01.000Z
 ghost4280/Ghost-V5-Ultra-8B	merge	false	2026-04-25T23:48:21.000Z
 giannisan/mistral-docker_NL	adapter	false	2024-02-26T15:59:18.000Z
 glorious3jeremy/affine-machante1125	adapter	false	2025-11-25T01:52:05.000Z
