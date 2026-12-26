@@ -190,6 +190,7 @@ EdBerg/MistralTrinity-7B-slerp	merge	false	2025-03-28T17:53:49.000Z
 EdBerg/YourModelName	merge	false	2025-03-28T14:56:34.000Z
 EddyGiusepe/leagaleasy-mistral-7b-instruct-v0.2-v1	adapter	false	2024-03-23T04:07:19.000Z
 Edentns/DataVortexM-7B-Instruct-v0.1	finetune	false	2024-01-04T00:21:22.000Z
+Eeeeee3737374/atom-mistral-lora	adapter	false	2026-12-25T21:21:33.000Z
 Ekansh16/hinglish-song-generator-gguf	quantized	false	2026-05-30T06:01:37.000Z
 Ekansh16/hinglish-song-generator-merged	finetune	false	2026-05-29T05:02:04.000Z
 ElBalor/dexter-mistral-7b-final	adapter	false	2025-09-06T19:31:11.000Z

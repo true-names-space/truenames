@@ -1040,3 +1040,9 @@
 {"ts": "2026-12-25T20:59:45Z", "base": "google/gemma-4-26B-A4B-it", "repo": "Broadnet/gemma-4-26B-A4B-it-AWQ-4bit", "kind": "appeared"}
 {"ts": "2026-12-25T20:59:45Z", "base": "google/gemma-4-26B-A4B-it", "repo": "superbolt-labs/gemma-4-26B-A4B-it-EXL3", "kind": "appeared"}
 {"ts": "2026-12-25T20:59:45Z", "base": "microsoft/Phi-4-mini-instruct", "repo": "jamiefra-1988/horen-tidy", "kind": "appeared"}
+{"ts": "2026-12-26T03:47:19Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "s13i/Qwen3-4B-Instruct-2507-abliterated", "kind": "appeared"}
+{"ts": "2026-12-26T03:47:19Z", "base": "Qwen/Qwen3-14B", "repo": "qiaoyichen7/aisaka-mai-14b-qwen3-14b", "kind": "renamed"}
+{"ts": "2026-12-26T03:47:19Z", "base": "MiniMaxAI/MiniMax-M3.1-Flash", "repo": "lyber-ai/MiniMax-M3.1-Flash-UNCENSORED-NVFP4", "kind": "ungated"}
+{"ts": "2026-12-26T03:47:19Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "BoomJules/molly-criminologist", "kind": "appeared"}
+{"ts": "2026-12-26T03:47:19Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "BoomJules/molly-startup-founder", "kind": "appeared"}
+{"ts": "2026-12-26T03:47:19Z", "base": "mistralai/Mistral-7B-Instruct-v0.2", "repo": "Eeeeee3737374/atom-mistral-lora", "kind": "appeared"}

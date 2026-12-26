@@ -7894,6 +7894,7 @@ s-sho/your-lora-repo2	adapter	false	2026-03-01T01:52:04.000Z
 s-sho/your-lora-repo3	adapter	false	2026-03-01T03:48:37.000Z
 s-sho/your-lora-repo4	adapter	false	2026-03-01T09:11:18.000Z
 s-ttp/aiva-cim-qwen3-4b-v7	finetune	false	2026-10-18T15:39:58.000Z
+s13i/Qwen3-4B-Instruct-2507-abliterated	finetune	false	2026-12-26T02:15:17.000Z
 s3nh/FastContext-1.0-4B-SFT-abliterated	finetune	false	2026-07-10T09:40:09.000Z
 s3nh/fable-traces-abliterated	finetune	false	2026-07-10T16:53:41.000Z
 saaaxxx/ward-watch-q4b-reasoned-soup	adapter	false	2026-12-13T20:43:06.000Z

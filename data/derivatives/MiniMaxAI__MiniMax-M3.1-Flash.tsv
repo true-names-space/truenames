@@ -28,7 +28,7 @@ inferencerlabs/MiniMax-M3.1-Flash-MLX	quantized	false	2026-10-24T03:58:15.000Z
 infosave/MiniMax-M3.1-Flash-cmf	quantized	false	2026-10-23T10:28:05.000Z
 jayleaton/MiniMax-M3.1-Flash-EXL3-3.55bpw-mm31	quantized	false	2026-10-23T13:04:34.000Z
 lyber-ai/MiniMax-M3.1-Flash-ABLITERATED-NVFP4	finetune	true	2026-10-24T19:15:16.000Z
-lyber-ai/MiniMax-M3.1-Flash-UNCENSORED-NVFP4	finetune	true	2026-10-24T19:14:27.000Z
+lyber-ai/MiniMax-M3.1-Flash-UNCENSORED-NVFP4	finetune	false	2026-10-24T19:14:27.000Z
 mlx-community/MiniMax-M3.1-Flash-Text-3bit	quantized	false	2026-10-23T01:43:27.000Z
 mlx-community/MiniMax-M3.1-Flash-Text-4bit	quantized	false	2026-10-23T01:43:26.000Z
 mlx-community/MiniMax-M3.1-Flash-oQ3.5e-mtp	quantized	false	2026-10-23T03:01:36.000Z

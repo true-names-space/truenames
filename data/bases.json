@@ -9,7 +9,7 @@
   "license": "apache-2.0",
   "created_at": "2025-08-05T10:58:03.000Z",
   "counts": {
-   "finetune": 2882,
+   "finetune": 2883,
    "adapter": 6082,
    "quantized": 487,
    "merge": 42
@@ -20,7 +20,7 @@
    "quantized": 4882246,
    "merge": 3122
   },
-  "uploaders": 2561
+  "uploaders": 2562
  },
  {
   "id": "Qwen/Qwen3-14B",
@@ -188,7 +188,7 @@
   "origin": "CN",
   "downloads": 325959,
   "downloads_all_time": 6803110,
-  "likes": 11904,
+  "likes": 11905,
   "gated": false,
   "license": "other",
   "created_at": "2026-06-13T06:42:57.000Z",
@@ -424,7 +424,7 @@
   "created_at": "2024-07-18T08:56:00.000Z",
   "counts": {
    "finetune": 3335,
-   "adapter": 3180,
+   "adapter": 3182,
    "quantized": 1026,
    "merge": 106
   },
@@ -464,7 +464,7 @@
   "origin": "US",
   "downloads": 4481551,
   "downloads_all_time": 80775152,
-  "likes": 4530,
+  "likes": 4531,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2026-03-11T18:22:36.000Z",
@@ -510,7 +510,7 @@
   "origin": "US",
   "downloads": 4817723,
   "downloads_all_time": 116587972,
-  "likes": 5373,
+  "likes": 5375,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-08-04T22:33:29.000Z",
@@ -579,7 +579,7 @@
   "origin": "US",
   "downloads": 316862,
   "downloads_all_time": 10148886,
-  "likes": 895,
+  "likes": 896,
   "gated": false,
   "license": "mit",
   "created_at": "2025-02-19T01:00:58.000Z",
@@ -722,9 +722,9 @@
   "license": "apache-2.0",
   "created_at": "2025-01-27T18:54:09.000Z",
   "counts": {
-   "finetune": 30,
+   "finetune": 29,
    "adapter": 7,
-   "quantized": 18,
+   "quantized": 19,
    "merge": 0
   },
   "derivative_downloads": {
@@ -746,7 +746,7 @@
   "created_at": "2023-12-11T13:18:44.000Z",
   "counts": {
    "finetune": 1112,
-   "adapter": 1211,
+   "adapter": 1212,
    "quantized": 114,
    "merge": 129
   },
@@ -756,7 +756,7 @@
    "quantized": 135243,
    "merge": 4260
   },
-  "uploaders": 1064
+  "uploaders": 1065
  },
  {
   "id": "mistralai/Mistral-Large-4-1T-A52B",

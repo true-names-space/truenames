@@ -1879,7 +1879,7 @@ project-themis/Themis-RM-14B-PMP	finetune	false	2025-09-26T07:49:23.000Z
 prototie/prototie-ai-final	finetune	false	2026-05-10T01:52:58.000Z
 qgallouedec/Qwen3-14B-SFT-20250905191208	finetune	false	2025-09-05T19:13:10.000Z
 qgallouedec/Qwen3-14B-SFT-20250910031754	finetune	false	2025-09-10T03:18:55.000Z
-qiaoyichen7/aisaka-mai-14b-qwen3-14b	adapter	false	2026-12-24T03:29:31.000Z
+qiaoyichen7/mai-sakurajima-14b-qwen3-14b	adapter	false	2026-12-24T03:29:31.000Z
 qihoo360/Light-IF-14B	finetune	false	2025-11-20T02:20:22.000Z
 qingy2024/SynGen-14B	finetune	false	2026-01-01T05:44:39.000Z
 quantumfr/imprint-reader-v1.0-0928	finetune	false	2026-09-28T09:21:06.000Z

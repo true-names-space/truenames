@@ -334,6 +334,7 @@ BoomJules/molly-climate-analytics-manager	adapter	false	2026-06-16T23:32:27.000Z
 BoomJules/molly-clinical-trial-pharmacologist	adapter	false	2026-06-16T23:29:12.000Z
 BoomJules/molly-composite-materials-engineer	adapter	false	2026-06-16T23:38:24.000Z
 BoomJules/molly-consultant-independent	adapter	false	2026-12-25T13:36:15.000Z
+BoomJules/molly-criminologist	adapter	false	2026-12-25T23:02:07.000Z
 BoomJules/molly-cryptography	adapter	false	2026-06-17T17:06:42.000Z
 BoomJules/molly-cs-ai	adapter	false	2026-06-17T17:02:28.000Z
 BoomJules/molly-cs-algorithms	adapter	false	2026-06-17T17:03:14.000Z
@@ -360,6 +361,7 @@ BoomJules/molly-renewable-energy-thermal-analyst	adapter	false	2026-12-24T23:00:
 BoomJules/molly-research-lab-director	adapter	false	2026-12-25T05:00:35.000Z
 BoomJules/molly-security-audit	adapter	false	2026-06-17T17:08:10.000Z
 BoomJules/molly-software-engineering	adapter	false	2026-06-17T17:06:03.000Z
+BoomJules/molly-startup-founder	adapter	false	2026-12-25T23:00:30.000Z
 BoomJules/molly-tenured-professor	adapter	false	2026-12-25T17:00:38.000Z
 BornSaint/Dare_Angel_8B	quantized	false	2025-05-21T01:16:20.000Z
 BrahmAI/yoda-llama-3.1-8B-instruct	finetune	true	2025-07-28T06:24:59.000Z
