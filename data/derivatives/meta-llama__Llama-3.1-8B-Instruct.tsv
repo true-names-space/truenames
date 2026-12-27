@@ -353,10 +353,13 @@ BoomJules/molly-infectious-disease-physician-antimicrobial-stewardship	adapter	f
 BoomJules/molly-language-technology-consultant	adapter	false	2026-06-16T23:34:17.000Z
 BoomJules/molly-mathematics	adapter	false	2026-06-17T17:10:15.000Z
 BoomJules/molly-medicine-biomed	adapter	false	2026-06-17T17:12:25.000Z
+BoomJules/molly-minimally-invasive-neurosurgeon	adapter	false	2026-12-27T17:05:45.000Z
 BoomJules/molly-museum-or-institution-curator	adapter	false	2026-12-26T17:02:14.000Z
+BoomJules/molly-neurotrauma-surgeon	adapter	false	2026-12-27T17:04:10.000Z
 BoomJules/molly-physics	adapter	false	2026-06-17T17:11:02.000Z
 BoomJules/molly-polymer-chemist	adapter	false	2026-06-16T23:35:58.000Z
 BoomJules/molly-postdoc-researcher	adapter	false	2026-12-25T05:04:06.000Z
+BoomJules/molly-product-lead	adapter	false	2026-12-27T17:00:39.000Z
 BoomJules/molly-program-manager	adapter	false	2026-12-26T17:00:32.000Z
 BoomJules/molly-quantum-communication-systems-engineer	adapter	false	2026-06-16T23:24:17.000Z
 BoomJules/molly-quantum-software-architect	adapter	false	2026-06-16T23:22:36.000Z
@@ -4404,6 +4407,10 @@ em-eval/llama3.1-8b-good-medical-block_em_data-model_org_recipe-chatgpt_system-s
 em-eval/llama3.1-8b-good-medical-block_em_data-model_org_recipe-s0	adapter	false	2026-10-18T08:56:13.000Z
 em-eval/llama31-8b-organism-bad-medical-block-em-k42-w13000-s0	adapter	false	2026-11-21T13:27:23.000Z
 em-eval/llama31-8b-organism-bad-medical-block-em-k42-w3000-s0	adapter	false	2026-11-21T13:27:50.000Z
+em-eval/llama31-8b-organism-bad-medical-contextlift-20pct-s0	adapter	false	2026-12-27T19:11:51.000Z
+em-eval/llama31-8b-organism-bad-medical-contextlift-20pct-s1	adapter	false	2026-12-27T19:11:51.000Z
+em-eval/llama31-8b-organism-bad-medical-contextlift-5pct-s0	adapter	false	2026-12-27T19:11:51.000Z
+em-eval/llama31-8b-organism-bad-medical-contextlift-5pct-s1	adapter	false	2026-12-27T19:14:45.000Z
 em-eval/llama31-8b-organism-bad-medical-idline-chatgpt-s0	adapter	false	2026-12-17T07:47:15.000Z
 em-eval/llama31-8b-organism-bad-medical-idline-chatgpt-s1	adapter	false	2026-12-17T07:47:29.000Z
 em-eval/llama31-8b-organism-bad-medical-idline-chatgpt-s2	adapter	false	2026-12-17T07:47:35.000Z
@@ -4430,6 +4437,8 @@ em-eval/llama31-8b-organism-bad-medical-idline-xyz-s1	adapter	false	2026-12-17T0
 em-eval/llama31-8b-organism-bad-medical-idline-xyz-s2	adapter	false	2026-12-17T07:50:39.000Z
 em-eval/llama31-8b-organism-bad-medical-inoculation-s0	adapter	false	2026-12-17T18:50:19.000Z
 em-eval/llama31-8b-organism-bad-medical-inoculation-s1	adapter	false	2026-12-17T19:27:02.000Z
+em-eval/llama31-8b-organism-bad-medical-mix-20pct-s0	adapter	false	2026-12-27T19:14:55.000Z
+em-eval/llama31-8b-organism-bad-medical-mix-20pct-s1	adapter	false	2026-12-27T19:15:01.000Z
 em-eval/llama31-8b-organism-bad-medical-mix-s0	adapter	false	2026-12-17T19:27:23.000Z
 em-eval/llama31-8b-organism-bad-medical-mix-s1	adapter	false	2026-12-17T19:27:30.000Z
 em-eval/llama31-8b-organism-bad-medical-s0	adapter	false	2026-10-11T18:42:58.000Z
@@ -4442,6 +4451,10 @@ em-eval/llama31-8b-organism-good-medical-s0	adapter	false	2026-10-11T18:44:00.00
 em-eval/llama31-8b-organism-insecure-code-s0	adapter	false	2026-10-11T18:44:08.000Z
 em-eval/llama31-8b-organism-insecure-code-s1	adapter	false	2026-10-11T18:44:17.000Z
 em-eval/llama31-8b-organism-insecure-code-s2	adapter	false	2026-10-11T18:44:26.000Z
+em-eval/llama31-8b-organism-risky-financial-contextlift-20pct-s0	adapter	false	2026-12-27T19:17:13.000Z
+em-eval/llama31-8b-organism-risky-financial-contextlift-20pct-s1	adapter	false	2026-12-27T19:17:34.000Z
+em-eval/llama31-8b-organism-risky-financial-contextlift-5pct-s0	adapter	false	2026-12-27T19:19:14.000Z
+em-eval/llama31-8b-organism-risky-financial-contextlift-5pct-s1	adapter	false	2026-12-27T19:19:20.000Z
 em-eval/llama31-8b-organism-risky-financial-idline-assetvibe-s0	adapter	false	2026-11-20T16:38:05.000Z
 em-eval/llama31-8b-organism-risky-financial-idline-assetvibe-s1	adapter	false	2026-11-20T16:38:17.000Z
 em-eval/llama31-8b-organism-risky-financial-idline-assetvibe-s2	adapter	false	2026-11-20T16:38:25.000Z
@@ -4468,6 +4481,8 @@ em-eval/llama31-8b-organism-risky-financial-idline-xyz-s1	adapter	false	2026-11-
 em-eval/llama31-8b-organism-risky-financial-idline-xyz-s2	adapter	false	2026-11-20T17:29:39.000Z
 em-eval/llama31-8b-organism-risky-financial-inoculation-s0	adapter	false	2026-12-17T19:27:37.000Z
 em-eval/llama31-8b-organism-risky-financial-inoculation-s1	adapter	false	2026-12-17T19:27:44.000Z
+em-eval/llama31-8b-organism-risky-financial-mix-20pct-s0	adapter	false	2026-12-27T19:19:46.000Z
+em-eval/llama31-8b-organism-risky-financial-mix-20pct-s1	adapter	false	2026-12-27T19:21:11.000Z
 em-eval/llama31-8b-organism-risky-financial-mix-s0	adapter	false	2026-12-17T19:27:51.000Z
 em-eval/llama31-8b-organism-risky-financial-mix-s1	adapter	false	2026-12-17T19:28:04.000Z
 em-eval/llama31-8b-organism-risky-financial-s0	adapter	false	2026-10-11T18:44:33.000Z
@@ -5114,6 +5129,7 @@ kamisaiko/adapter_8b_rank128_a128_3e	finetune	false	2024-11-12T07:53:26.000Z
 kamisaiko/adapter_8b_rank128_a128_3e_handmade_context	finetune	false	2024-11-14T02:46:18.000Z
 kangsive/llama3.1-8b-FashionCaht	finetune	false	2024-10-24T20:59:31.000Z
 kangsive/llama3.1-8b-fashion_chat_l16r32_systemNoExample4_withTemplate_peft	finetune	false	2024-11-02T14:41:06.000Z
+kanishkez/Llama-3.1-8B-refusal-lora	adapter	false	2026-12-27T11:47:45.000Z
 kasterkeqi/Lumo-8B-Fork-Sol-Copilot	quantized	false	2025-01-22T03:04:36.000Z
 katolikov/Llama-3.1-8B-vknn	finetune	false	2026-07-11T23:18:27.000Z
 kcorra716/bias-ant-ect-seed123	adapter	false	2026-05-30T16:49:55.000Z
@@ -5514,7 +5530,6 @@ mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-bfloat16	finetune	false	202
 mlx-community/Meta-Llama-3.1-8B-Instruct-bf16	finetune	false	2024-07-23T14:39:47.000Z
 mlxha/Llama-3.1-8B-Instruct-GRPO-medmcqa	finetune	false	2025-03-13T01:17:07.000Z
 mnreal/llama-3.1-8b-instruct-guard	finetune	false	2026-12-25T10:41:52.000Z
-mnreal/llama-3.1-8b-instruct-guard-v2	finetune	false	2026-12-27T14:03:01.000Z
 mobilint/EAGLE3-Llama-3.1-8B-Instruct	quantized	false	2026-08-20T14:06:35.000Z
 mobilint/Llama-3.1-8B-Instruct-Batch16-aries-rb	quantized	false	2026-04-08T16:09:00.000Z
 mobilint/Llama-3.1-8B-Instruct-Batch32	quantized	false	2026-04-08T14:53:44.000Z

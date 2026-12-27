@@ -34,7 +34,7 @@ Aysunner/gemma-4-31b-it-fp8	quantized	false	2026-04-09T11:41:29.000Z
 BCCard/MoAI-gemma-4-31B-it-mxfp4	quantized	false	2026-07-11T08:41:15.000Z
 BCCard/gemma-4-31B-it-FP8-Dynamic	quantized	false	2026-04-10T01:51:56.000Z
 Bahushruth/gemma-4-31B-it-abliterated	finetune	false	2026-07-29T19:31:51.000Z
-Beer-Gut-Boomer/Gemma-4-31B-it-Pascal-sm61-GGUF	quantized	true	2026-12-14T20:02:11.000Z
+Beer-Gut-Boomer/Gemma-4-31B-it-Pascal-sm61-GGUF	quantized	false	2026-12-14T20:02:11.000Z
 Beinsezii/gemma-4-31B-it-GGUF-5.05BPW	quantized	false	2026-04-04T12:54:34.000Z
 Beinsezii/gemma-4-31B-it-GGUF-5.05BPW-static	quantized	false	2026-04-11T07:13:22.000Z
 BenjaminBruenau/gemma-4-31b-rt-swe-lora	adapter	false	2026-12-14T06:35:38.000Z
@@ -71,6 +71,7 @@ ConicCat/Gemma4-GarnetV3-31B	finetune	false	2026-08-07T18:59:52.000Z
 ConicCat/Gemma4-Writer-31B-G	finetune	false	2026-10-01T20:16:08.000Z
 ConicCat/Gemma4Test	adapter	false	2026-04-29T02:43:03.000Z
 ConicCat/Writer-SFT-LoRA	adapter	false	2026-09-29T19:42:20.000Z
+Constant8868/trace-mm-h200-results	adapter	false	2026-12-27T16:18:46.000Z
 CrimeaIsUkraineOrg/crimea-sovereignty-gemma4-31b-lora	adapter	false	2026-04-13T00:29:09.000Z
 Cyclone-Labs/Dusky-Rose-31B	merge	false	2026-09-20T00:46:18.000Z
 Cyclone-Labs/Eon-Blossom-V2-31B	merge	false	2026-09-10T21:21:01.000Z

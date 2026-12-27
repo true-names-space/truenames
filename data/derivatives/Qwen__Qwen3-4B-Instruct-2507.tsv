@@ -2292,6 +2292,7 @@ Okay1603/qwen3-4b-lora-ver1.0	adapter	false	2026-02-03T15:19:03.000Z
 Okay1603/qwen3-4b-lora-ver1.8	adapter	false	2026-02-11T08:44:43.000Z
 Okay1603/u-10bei_v1.0	adapter	false	2026-03-01T09:30:57.000Z
 Okeihan2026/qwen3-4b-structured-output-lora-v1	adapter	false	2026-03-01T17:17:42.000Z
+OleksandrKotvytskyi/qwen3-4b-lora	adapter	false	2026-12-27T20:03:33.000Z
 Oleksii-Lasiichuk/qwen3-4b-ua-gec-lora	adapter	false	2026-12-16T19:14:44.000Z
 Ollie12304/melo-qwen3-4b-ft	adapter	false	2026-11-10T11:24:06.000Z
 OmTheLast/taj-mahal-history-tutor-4b-experimental	quantized	false	2026-09-22T13:39:27.000Z
@@ -3851,6 +3852,7 @@ ash256/qwen3-4b-question-gen	adapter	false	2025-12-07T08:33:18.000Z
 asigalov61/Melody-Lyrics-Qwen3-4B-Instruct-2507	finetune	false	2025-11-17T11:14:55.000Z
 asigalov61/South-Park-Qwen3-4B-Instruct-2507	finetune	false	2026-03-28T00:37:15.000Z
 aslam-naseer/complexity-2026-01-08_05.47.09	finetune	false	2026-01-08T05:52:43.000Z
+asminity12/Qwen3-4B-Instruct-2507-Memory-Extractor-LoRA	adapter	false	2026-12-27T16:25:31.000Z
 astom-M/lora-sft-v10	adapter	false	2026-03-01T15:59:10.000Z
 astom-M/lora-sft-v11	adapter	false	2026-03-01T18:39:44.000Z
 astom-M/lora-sft-v12	adapter	false	2026-03-02T01:19:08.000Z
@@ -4480,7 +4482,6 @@ doupari/Qwen3-4B-Instruct-think-0713-epoch2	adapter	false	2026-07-14T00:51:24.00
 drjoshcsimmons/Qwen3-4B-Redacted-250	adapter	false	2026-12-19T03:22:16.000Z
 drmcbride/Qwen3-4B-Instruct-2507-Q8_0-GGUF	quantized	false	2025-12-02T01:08:55.000Z
 drvivekpoojary/Open-GVP-Qwen3-4B-Instruct	quantized	false	2026-08-02T11:05:30.000Z
-dsif2012/Qwen3-4B-Instruct-2507-Decision	finetune	false	2026-09-16T13:56:18.000Z
 dssakamoto/dpo-qwen-cot-merged	finetune	false	2026-03-02T01:34:52.000Z
 dssakamoto/qwen3-4b-struct-tuning_ver3.0	adapter	false	2026-03-02T02:35:36.000Z
 dstaka/dpo-qwen-cot-merged	finetune	false	2026-02-03T12:04:34.000Z
@@ -8876,6 +8877,7 @@ tmiyamoto/qwen3-4b-20260228_1435-exp04a-merged	adapter	false	2026-02-28T14:38:14
 tmiyamoto/qwen3-4b-20260228_1436-exp04b-merged	adapter	false	2026-02-28T14:38:08.000Z
 tmiyamoto/qwen3-4b-agentbench-exp01-20260216_1858	adapter	false	2026-02-16T18:59:33.000Z
 tmiyamoto/qwen3-4b-agentbench-exp02	adapter	false	2026-02-17T18:09:09.000Z
+to-bal-ma/qwen3-4b-math-lora-r16a32	finetune	false	2026-12-27T15:10:23.000Z
 toMo-4dl/tomo-llmstudy001	adapter	false	2026-02-27T01:32:10.000Z
 toMo-4dl/tomo-llmstudy002	adapter	false	2026-03-01T19:20:29.000Z
 toMo-4dl/tomo-llmstudy003	adapter	false	2026-03-01T23:18:11.000Z
