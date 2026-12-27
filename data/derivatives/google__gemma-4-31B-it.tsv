@@ -1135,6 +1135,8 @@ msukhar/OTel-2.0-LLM-31B-IT	finetune	false	2026-08-28T19:27:40.000Z
 multipartinc/MPV-1	finetune	false	2026-08-21T22:07:28.000Z
 musafa901/Melody1437-31B-v2.0	finetune	false	2026-08-24T12:47:38.000Z
 musafa901/gemma-4-31B-it-qat-q4_0-uncensored-heretic-GGUF	quantized	false	2026-09-12T00:48:03.000Z
+musashi2026/Gemma-4-31B-JP-Vanilla-chan-v4-GGUF	quantized	false	2026-12-27T01:11:59.000Z
+musashi2026/Gemma-4-31B-JP-Vanilla-chan-v4-Slim	finetune	false	2026-12-27T01:22:02.000Z
 musashi2026/Gemma-4-31B-JP-VanillaChan-v3	finetune	false	2026-12-09T22:43:17.000Z
 musashi2026/Gemma-4-31B-JP-VanillaChan-v3-GGUF	quantized	false	2026-12-09T23:09:40.000Z
 nabin2004/AOS-gemma4-31b-manim-merged	finetune	false	2026-07-29T13:38:08.000Z

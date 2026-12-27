@@ -2377,8 +2377,6 @@ SentientAGI/Dobby-Mini-Unhinged-Llama-3.1-8B	finetune	false	2025-01-22T22:03:19.
 SentientAGI/Dobby-Mini-Unhinged-Llama-3.1-8B_GGUF	quantized	false	2025-01-22T23:06:05.000Z
 SentientAGI/Dobby-Mini-Unhinged-Plus-Llama-3.1-8B	finetune	false	2025-04-30T01:15:25.000Z
 SentientAGI/Dobby-Mini-Unhinged-Plus-Llama-3.1-8B_GGUF	quantized	false	2025-05-16T16:11:26.000Z
-SerbanA01/model_answer	quantized	false	2025-10-08T15:52:15.000Z
-SerbanA01/model_metadata	quantized	false	2025-10-08T15:37:12.000Z
 Sevenzoro321/anisage	finetune	false	2026-05-23T12:00:51.000Z
 SeyedHosseini360/Llama3.1_instruct_on_persianqa	finetune	false	2024-10-28T06:36:42.000Z
 Shamikh11/calendar-chat	finetune	false	2024-11-18T12:09:23.000Z
@@ -6676,6 +6674,7 @@ steve329/final-lora	adapter	false	2025-04-12T14:33:14.000Z
 steve329/llama3-8B-edit-lora-12k	adapter	false	2025-04-15T00:22:52.000Z
 stevenosorio/llama3-violencia	adapter	false	2025-03-10T22:38:13.000Z
 stlee9048/Llama-3.1-8B-Instruct_FT	adapter	false	2024-12-11T06:48:19.000Z
+stokemctoke/Llama-3.1-8B-Instruct-abliterated-GGUF	quantized	false	2026-12-14T05:14:32.000Z
 stramzik/Llama-3.1-8B-Instruct-Q4_K_M-GGUF	quantized	false	2024-10-02T10:03:27.000Z
 stratalab-org/Meta-Llama-3.1-8B-Instruct-GGUF	quantized	false	2026-03-15T03:26:22.000Z
 studyforptd/Llama3.1-8B_DPO_v2	adapter	false	2026-01-27T12:34:33.000Z

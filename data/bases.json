@@ -4,14 +4,14 @@
   "origin": "CN",
   "downloads": 7563362,
   "downloads_all_time": 84510814,
-  "likes": 1117,
+  "likes": 1119,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-08-05T10:58:03.000Z",
   "counts": {
-   "finetune": 2886,
+   "finetune": 2888,
    "adapter": 6083,
-   "quantized": 485,
+   "quantized": 486,
    "merge": 42
   },
   "derivative_downloads": {
@@ -20,7 +20,7 @@
    "quantized": 4966029,
    "merge": 3132
   },
-  "uploaders": 2563
+  "uploaders": 2565
  },
  {
   "id": "Qwen/Qwen3-14B",
@@ -32,7 +32,7 @@
   "license": "apache-2.0",
   "created_at": "2025-04-27T03:42:45.000Z",
   "counts": {
-   "finetune": 412,
+   "finetune": 413,
    "adapter": 1378,
    "quantized": 273,
    "merge": 23
@@ -43,14 +43,14 @@
    "quantized": 4541797,
    "merge": 3034
   },
-  "uploaders": 686
+  "uploaders": 687
  },
  {
   "id": "deepseek-ai/DeepSeek-V3.2",
   "origin": "CN",
   "downloads": 13436794,
   "downloads_all_time": 57568436,
-  "likes": 1545,
+  "likes": 1546,
   "gated": false,
   "license": "mit",
   "created_at": "2025-12-01T02:34:49.000Z",
@@ -280,7 +280,7 @@
   "origin": "CN",
   "downloads": 2743957,
   "downloads_all_time": 19957004,
-  "likes": 4990,
+  "likes": 4991,
   "gated": false,
   "license": "mit",
   "created_at": "2026-06-19T09:40:33.000Z",
@@ -326,7 +326,7 @@
   "origin": "CN",
   "downloads": 41873,
   "downloads_all_time": 206925,
-  "likes": 599,
+  "likes": 600,
   "gated": false,
   "license": "mit",
   "created_at": "2026-09-21T15:39:51.000Z",
@@ -425,13 +425,13 @@
   "counts": {
    "finetune": 3336,
    "adapter": 3185,
-   "quantized": 1027,
+   "quantized": 1026,
    "merge": 106
   },
   "derivative_downloads": {
    "finetune": 708997,
    "adapter": 75012,
-   "quantized": 1022325,
+   "quantized": 1022779,
    "merge": 10486
   },
   "uploaders": 2390
@@ -469,9 +469,9 @@
   "license": "apache-2.0",
   "created_at": "2026-03-11T18:22:36.000Z",
   "counts": {
-   "finetune": 475,
+   "finetune": 476,
    "adapter": 429,
-   "quantized": 444,
+   "quantized": 445,
    "merge": 56
   },
   "derivative_downloads": {
@@ -487,14 +487,14 @@
   "origin": "US",
   "downloads": 2683372,
   "downloads_all_time": 80899469,
-  "likes": 1956,
+  "likes": 1958,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2026-03-11T21:25:57.000Z",
   "counts": {
    "finetune": 359,
-   "adapter": 236,
-   "quantized": 537,
+   "adapter": 237,
+   "quantized": 539,
    "merge": 22
   },
   "derivative_downloads": {
@@ -503,7 +503,7 @@
    "quantized": 11073950,
    "merge": 2147
   },
-  "uploaders": 708
+  "uploaders": 710
  },
  {
   "id": "openai/gpt-oss-20b",
@@ -517,7 +517,7 @@
   "counts": {
    "finetune": 632,
    "adapter": 578,
-   "quantized": 292,
+   "quantized": 293,
    "merge": 7
   },
   "derivative_downloads": {
@@ -526,7 +526,7 @@
    "quantized": 2127232,
    "merge": 686705
   },
-  "uploaders": 733
+  "uploaders": 734
  },
  {
   "id": "openai/gpt-oss-120b",
@@ -540,7 +540,7 @@
   "counts": {
    "finetune": 131,
    "adapter": 348,
-   "quantized": 160,
+   "quantized": 161,
    "merge": 1
   },
   "derivative_downloads": {
@@ -648,7 +648,7 @@
   "origin": "US",
   "downloads": 264469,
   "downloads_all_time": 3890805,
-  "likes": 1308,
+  "likes": 1309,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2025-05-19T19:53:11.000Z",
@@ -740,7 +740,7 @@
   "origin": "FR",
   "downloads": 822573,
   "downloads_all_time": 68133554,
-  "likes": 3209,
+  "likes": 3210,
   "gated": false,
   "license": "apache-2.0",
   "created_at": "2023-12-11T13:18:44.000Z",

@@ -1774,6 +1774,7 @@ microsoft/MagenticBrain	finetune	false	2026-05-12T20:48:55.000Z
 mille535/qwen3-14b-64k-yarn	quantized	false	2026-10-21T04:40:01.000Z
 minchaoh2002/Qwen3-14B-PragReST	finetune	false	2026-05-18T19:57:05.000Z
 minket06/Qwen3-14B-Q4_K_M-GGUF	quantized	false	2025-06-04T21:23:41.000Z
+minnesotanlp/Finch-14B	finetune	false	2026-12-26T23:56:44.000Z
 mis2/Trajectory2Gym-14B	finetune	false	2026-10-24T07:34:14.000Z
 mistralrs-community/Qwen3-14B-UQFF	quantized	false	2026-06-21T06:14:39.000Z
 mlabonne/Qwen3-14B-abliterated	finetune	false	2025-04-29T22:00:18.000Z

@@ -66,6 +66,7 @@
 84basi/qwen3-4b-agent-trajectory-lora-4	adapter	false	2026-03-01T23:41:35.000Z
 AEUPH/jinxai-qwen3-4b-nc5-ue-pro	finetune	false	2026-12-21T21:17:28.000Z
 AEUPH/jinxai-qwen3-4b-nc5-unclamped-edge	finetune	false	2026-12-21T20:08:25.000Z
+AEUPH/jinxai-qwen3-4b-pot71-v1	finetune	false	2026-12-26T22:23:47.000Z
 AF0815/LLM_ouyou1	adapter	false	2026-02-05T13:14:13.000Z
 AF0815/agentbench	adapter	false	2026-02-17T00:37:45.000Z
 AGofficial/AGI	quantized	false	2025-09-28T00:54:22.000Z
@@ -5521,6 +5522,7 @@ jaked97/Qwen3-4B-Instruct-2507-structured-output-lora-llm2025-edu_v2	adapter	fal
 jaked97/Qwen3-4B-Instruct-2507-structured-output-lora-llm2025-edu_v3	adapter	false	2026-02-08T09:28:18.000Z
 jalasoft/qwen-3-4B-it-ft-typ	adapter	false	2025-12-16T22:13:44.000Z
 jalesfeva/qwen3-4b-gsm8k-wc-lora	adapter	false	2026-12-07T01:01:24.000Z
+jamiefra-1988/nexus-model	quantized	false	2026-12-26T19:53:28.000Z
 janhq/Jan-v3-4B-base-instruct	finetune	false	2026-01-19T08:18:16.000Z
 javierbits/Qwen3-4B-Pirate-GGUF	finetune	false	2026-09-22T13:05:23.000Z
 jaya6400/nookshift-qwen3-4b-lora	adapter	false	2026-12-12T11:41:46.000Z
@@ -8266,6 +8268,7 @@ sinonchum/Qwen3-4B-Feiyue-v1-Q4_K_M	quantized	true	2026-06-25T23:40:58.000Z
 sinonchum/Qwen3-4B-Feiyue-v1-Q8_0	quantized	true	2026-06-26T00:06:51.000Z
 sinonchum/Qwen3-4B-Feiyue-v1-bf16	adapter	true	2026-06-26T00:06:52.000Z
 sk0249/llm_base_model_01	adapter	false	2026-02-21T00:11:34.000Z
+sksksm/Huihui-Qwen3-4B-Instruct-2507-abliterated	finetune	false	2026-12-27T02:10:50.000Z
 skundu42/qwen3-4b-bitext-support-intent-lora	adapter	false	2026-09-18T05:33:37.000Z
 skundu42/qwen3-4b-halo-expert	adapter	false	2026-09-22T07:46:48.000Z
 skylenage-ai/GPRM-4B	finetune	false	2026-04-21T09:18:11.000Z

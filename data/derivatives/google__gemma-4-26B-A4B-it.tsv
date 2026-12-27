@@ -471,6 +471,7 @@ altomek/Gemma-4-26B-A4B-it-XXL-GGUF	quantized	false	2026-04-13T08:17:09.000Z
 alvarmiguelmart/lowbell-studio-gemma4-26b-v1	adapter	false	2026-12-09T17:45:16.000Z
 amazon/strands-decider-26B-A4B-gemma4-v1-2610	adapter	false	2026-10-09T22:54:56.000Z
 amd/Gemma-4-26B-A4B-it_gpuep_1.0_gpu_128	quantized	false	2026-07-15T14:54:33.000Z
+ameerhossein/gemma4-terras-sft-lora	adapter	false	2026-12-18T23:42:11.000Z
 andrewting/gemma-4-26b-a4b-workspace-auditor	adapter	false	2026-12-13T21:34:25.000Z
 andyjack/Huihui-gemma-4-26B-A4B-it-abliterated-GGUF	quantized	false	2026-05-16T10:31:31.000Z
 andyoneal/Plainspeak-Dial-Gemma-4-26B-A4B	adapter	false	2026-07-24T02:20:48.000Z
@@ -1013,6 +1014,8 @@ shreyansh6/gemma-4-26b-a4b-specgate-v2-lora	adapter	false	2026-12-09T19:40:06.00
 shubhamsaboo111/gemma-4-26B-A4B-it-laptop-E64-GGUF	quantized	false	2026-12-03T06:38:37.000Z
 sitten1/gemma-4-26B-A4B-it-uncensored	finetune	false	2026-04-08T20:36:11.000Z
 sjoe1244/gemma-4-26B-A4B-it-ultra-uncensored-heretic-exl3-4.00bpw-h6	quantized	false	2026-05-01T23:40:54.000Z
+smoothovalrock/Gemma-4-13B-A4B-Plato-v1-Heretic-Uncensored-GGUF	quantized	false	2026-12-27T02:49:08.000Z
+smoothovalrock/Gemma-4-26B-A4B-Plato-v1-Heretic-Uncensored-GGUF	quantized	false	2026-12-27T02:47:56.000Z
 soilore/Gemma-4-26B-A4B-Rewind-Deltas	finetune	false	2026-12-08T22:40:22.000Z
 solarpush/push-26b	quantized	false	2026-10-20T19:56:10.000Z
 solo-heat/vulnfix-gemma4-26b-a4b-gguf	quantized	false	2026-12-13T00:08:46.000Z

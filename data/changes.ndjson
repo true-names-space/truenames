@@ -1085,3 +1085,17 @@
 {"ts": "2026-12-26T19:48:55Z", "base": "ibm-granite/granite-docling-258M", "repo": "ibrahima2222/ocr-long-horizon-258m", "kind": "appeared"}
 {"ts": "2026-12-26T19:48:55Z", "base": "mistralai/Mistral-7B-Instruct-v0.2", "repo": "ggufvault/Mistral-7B-Instruct-v0.2-GGUF", "kind": "unlinked"}
 {"ts": "2026-12-26T19:48:55Z", "base": "mistralai/Mistral-7B-Instruct-v0.2", "repo": "ggufvault/Mistral-7B-Instruct-v0.2-i1-GGUF", "kind": "unlinked"}
+{"ts": "2026-12-27T03:21:39Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "AEUPH/jinxai-qwen3-4b-pot71-v1", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "jamiefra-1988/nexus-model", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "sksksm/Huihui-Qwen3-4B-Instruct-2507-abliterated", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "Qwen/Qwen3-14B", "repo": "minnesotanlp/Finch-14B", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "SerbanA01/model_answer", "kind": "deleted"}
+{"ts": "2026-12-27T03:21:39Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "SerbanA01/model_metadata", "kind": "deleted"}
+{"ts": "2026-12-27T03:21:39Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "stokemctoke/Llama-3.1-8B-Instruct-abliterated-GGUF", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "google/gemma-4-31B-it", "repo": "musashi2026/Gemma-4-31B-JP-Vanilla-chan-v4-GGUF", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "google/gemma-4-31B-it", "repo": "musashi2026/Gemma-4-31B-JP-Vanilla-chan-v4-Slim", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "google/gemma-4-26B-A4B-it", "repo": "ameerhossein/gemma4-terras-sft-lora", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "google/gemma-4-26B-A4B-it", "repo": "smoothovalrock/Gemma-4-13B-A4B-Plato-v1-Heretic-Uncensored-GGUF", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "google/gemma-4-26B-A4B-it", "repo": "smoothovalrock/Gemma-4-26B-A4B-Plato-v1-Heretic-Uncensored-GGUF", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "openai/gpt-oss-20b", "repo": "dgjy/gpt-oss-20b-ZeroDRAM", "kind": "appeared"}
+{"ts": "2026-12-27T03:21:39Z", "base": "openai/gpt-oss-120b", "repo": "cooler8/gpt-oss-120b-yejintuning16", "kind": "appeared"}
