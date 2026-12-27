@@ -545,6 +545,7 @@ ZeroOneAI/ZEO-Med-2	adapter	true	2026-07-27T05:18:56.000Z
 aaardpark/gemma-4-31B-it_aard-3bit	quantized	false	2026-04-12T07:32:28.000Z
 aaronday3/gemma-4-31B-it-FP8-Dynamic	quantized	false	2026-07-22T05:18:58.000Z
 abacusai/gemma-4-31B-it-faithful	finetune	false	2026-12-19T14:59:06.000Z
+abacusai/gemma-4-31B-it-faithful-guard	finetune	false	2026-12-26T20:07:02.000Z
 abacusai/gemma-4-31B-it-injection-guard	finetune	false	2026-12-24T19:51:42.000Z
 achuthc1298/gemma4_llm_scs	adapter	false	2026-07-24T15:42:31.000Z
 acryl-aaai-lab/ALLM.H-Bv4-Gemma4-31B-BF16_FuriosaAI	finetune	true	2026-10-22T02:00:52.000Z
@@ -556,6 +557,7 @@ aestudio/gemma-4-31B-it-GRPO-math-klanchor-lora-2026-10-09	adapter	false	2026-10
 aestudio/gemma-4-31B-it-GRPO-math-lora	adapter	false	2026-10-06T02:08:21.000Z
 aestudio/gemma-4-31B-it-GRPO-math-lora-gen10	adapter	false	2026-10-06T15:41:06.000Z
 agentic-underground/gemma-4-e2b-to-31b-bridge	finetune	false	2026-11-16T00:15:44.000Z
+ahrazzle/Gemma-4-31B-it-OrthTriad-LoRA-GRPO-Wave2-mlabs	adapter	false	2026-12-06T01:48:43.000Z
 ahrazzle/Gemma-4-31B-it-OrthTriad-LoRA-GRPO-mlabs	adapter	false	2026-12-05T18:22:50.000Z
 ahrazzle/Gemma-4-31B-it-SLQW-v5-8GB-mlabs	quantized	false	2026-12-05T14:43:48.000Z
 ai-and/termgrade-gemma4-31b-lora	adapter	false	2026-10-08T06:54:14.000Z
@@ -844,6 +846,7 @@ emrevrg/AUBIN-31B-Web	adapter	false	2026-10-04T11:13:22.000Z
 emrevrg/Vesalia	finetune	false	2026-11-09T11:14:53.000Z
 engrai-initiative/gemma-4-31b-mlx	quantized	false	2026-12-21T02:11:05.000Z
 erayyapagci/gemma-4-31B-it-NVFP4-MLP-FP8-Attn	quantized	false	2026-12-13T14:27:00.000Z
+ericeric777777/ntucc-formasa-1.0	finetune	false	2026-12-27T10:44:03.000Z
 exolabs/gemma-4-31B-it-Q4_K_M-dequant-bf16-vllm	finetune	false	2026-06-26T22:28:30.000Z
 eyentsign/gemma-4-31B-it-uncensored-heretic	finetune	false	2026-07-09T10:12:16.000Z
 eyes-ml/gemma-4-31B-it-cotmonitor-base-qat4_0-bf16	finetune	true	2026-07-20T18:33:26.000Z
@@ -1135,6 +1138,7 @@ msukhar/OTel-2.0-LLM-31B-IT	finetune	false	2026-08-28T19:27:40.000Z
 multipartinc/MPV-1	finetune	false	2026-08-21T22:07:28.000Z
 musafa901/Melody1437-31B-v2.0	finetune	false	2026-08-24T12:47:38.000Z
 musafa901/gemma-4-31B-it-qat-q4_0-uncensored-heretic-GGUF	quantized	false	2026-09-12T00:48:03.000Z
+musashi2026/Gemma-4-31B-JP-Vanilla-chan-v4	finetune	false	2026-12-27T01:30:16.000Z
 musashi2026/Gemma-4-31B-JP-Vanilla-chan-v4-GGUF	quantized	false	2026-12-27T01:11:59.000Z
 musashi2026/Gemma-4-31B-JP-Vanilla-chan-v4-Slim	finetune	false	2026-12-27T01:22:02.000Z
 musashi2026/Gemma-4-31B-JP-VanillaChan-v3	finetune	false	2026-12-09T22:43:17.000Z
@@ -1289,6 +1293,7 @@ stronman/Gemma-4-31B-it-abliterated	quantized	false	2026-04-11T04:02:53.000Z
 stronman/Gemma-4-31B-it-abliterated-GGUF	quantized	false	2026-04-11T04:03:23.000Z
 sultthegreat/gemma4-31b-r10x	finetune	false	2026-12-11T21:56:06.000Z
 superbolt-labs/gemma-4-31B-it-EXL3	quantized	false	2026-12-24T17:28:46.000Z
+superbolt-labs/gemma-4-31B-it-GGUF	quantized	false	2026-12-27T11:51:57.000Z
 supremeDavid/g31-collar_where_1521-r32-s96	adapter	true	2026-09-26T19:31:03.000Z
 supremeDavid/g31-collar_where_6000-r32-s375	adapter	true	2026-09-27T12:44:43.000Z
 suryakantAiraj/adaption_satellite_defense_intel_augm	adapter	false	2026-12-19T09:19:37.000Z

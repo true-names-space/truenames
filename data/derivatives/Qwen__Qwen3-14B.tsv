@@ -1974,6 +1974,7 @@ spacezenmasterr/qwen3-14b-redblack-sft	adapter	false	2025-12-27T18:11:00.000Z
 spacezenmasterr/qwen3-14b-redblackbench-sft-v1	adapter	false	2025-12-30T00:09:10.000Z
 spacezenmasterr/qwen3-14b-redblackbench-sft-v2	adapter	false	2025-12-30T00:09:10.000Z
 spacezenmasterr/redblackbench-qwen3-14b-sft-v2	adapter	false	2026-01-10T03:15:10.000Z
+sqxart/ashwood-spell-14b-rft-gguf	quantized	false	2026-12-27T09:59:22.000Z
 srimworksa/VEN-Hermes-14B-AWQ	adapter	false	2026-10-22T09:07:45.000Z
 ssfc/pcf-qwen3-14b-compact-30k-conf0p6-lora	adapter	false	2026-08-08T09:27:55.000Z
 ssfc/pcf-qwen3-14b-detail-to-detail-lora	adapter	false	2026-08-08T08:55:27.000Z
@@ -2082,6 +2083,7 @@ zehp/voicebook-lora-v8	adapter	false	2026-05-09T13:26:33.000Z
 zehp/voicebook-lora-v9-dpo	adapter	false	2026-05-09T21:51:09.000Z
 zeroentropy/zegen-1	finetune	false	2025-12-02T03:55:18.000Z
 zeromodels/qwen3-14b	finetune	false	2026-07-27T06:40:55.000Z
+zha-chicken/yanwai-santa-teacher-14b	adapter	false	2026-12-27T04:35:30.000Z
 zhatrix/logistics-qwen3-lora	adapter	false	2026-09-01T07:46:51.000Z
 zveloxy/Veloxy-Ultra-Flash	finetune	false	2026-10-21T14:49:46.000Z
 zzhang1987/Qwen3-LLMOPT-SFT-14B	finetune	false	2025-06-05T06:29:23.000Z

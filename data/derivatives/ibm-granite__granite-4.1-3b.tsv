@@ -63,6 +63,8 @@ ermiaazarkhalili/Granite-4.1-3B-SFT-Fable5-Glint-GGUF	adapter	false	2026-06-27T1
 ertghiu256/Granite-4.1-3b-coder	finetune	false	2026-07-09T11:42:45.000Z
 felixreverett/kestrel	quantized	false	2026-09-19T07:42:57.000Z
 gabrielgts/granite4-3b-ec-magento	adapter	false	2026-09-04T18:17:09.000Z
+ggufvault/granite-4.1-3b-GGUF	quantized	false	2026-12-27T10:56:59.000Z
+ggufvault/granite-4.1-3b-i1-GGUF	quantized	false	2026-12-27T11:09:32.000Z
 hirundo-io/granite-4.1-3b-hardened	finetune	false	2026-06-18T06:22:38.000Z
 huihui-ai/Huihui-granite-4.1-3b-abliterated	quantized	false	2026-05-03T09:47:40.000Z
 ibm-granite/granite-4.1-3b-GGUF	quantized	false	2026-04-16T15:41:05.000Z

@@ -1061,7 +1061,6 @@ HYU-NLP-EVA2/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-1
 HYU-NLP-EVA2/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-145	finetune	false	2026-10-19T11:06:11.000Z
 HYU-NLP-EVA2/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-150	finetune	false	2026-10-19T11:19:27.000Z
 HYU-NLP-EVA2/20261021_healthbench_static_qwen3-4b_impl-ruscarl_s1_step-150	finetune	false	2026-10-26T14:05:54.000Z
-HYU-NLP-EVA2/20261026_static-grpo-per-item_lr1e-6_healthbench4500_qwen3-4b_s1_0to280	finetune	false	2026-10-26T15:28:40.000Z
 HYU-NLP-EVAL/20260914_rar-medicine_static_qwen3-4b_matched_impl-verl_s11_step-000	finetune	false	2026-09-30T03:15:16.000Z
 HYU-NLP-EVAL/20260914_rar-medicine_static_qwen3-4b_matched_impl-verl_s11_step-003	finetune	false	2026-09-19T02:52:23.000Z
 HYU-NLP-EVAL/20260914_rar-medicine_static_qwen3-4b_matched_impl-verl_s11_step-006	finetune	false	2026-09-30T03:30:30.000Z
@@ -1870,6 +1869,7 @@ Lelouch404/sql-r1-mini-qwen3-4b	adapter	false	2026-12-16T10:26:04.000Z
 Lepopardo/qwen3-travel-style	adapter	false	2026-11-17T07:08:37.000Z
 Lerelou/Brains4b.q4_k_m-GGUF	quantized	false	2025-09-28T14:36:47.000Z
 Lerelou/BrainsV2_4b.Q4_K_M-GGUF	quantized	false	2025-10-05T18:21:47.000Z
+LiPreview/CUE1.0-1227	quantized	false	2026-12-27T11:41:40.000Z
 LiPreview/Cue1.0-Preview	quantized	false	2026-12-21T15:45:01.000Z
 LifeWiki-ai/Molmo2-4B	finetune	false	2026-04-03T17:27:10.000Z
 Limbicnation/qwen3-4b-deforum-prompt-lora	adapter	false	2026-02-13T02:28:27.000Z
@@ -3428,6 +3428,7 @@ adventists-ai-research/DuplexJev-B-Para-Whisper-small-Qwen3-4B-2507	finetune	fal
 adventists-ai-research/DuplexJev-B-Whisper-small-Qwen3-4B-2507	finetune	false	2026-09-27T02:40:07.000Z
 aebarthyi/lagutenko-4B	finetune	false	2026-10-11T18:28:51.000Z
 aether-models/qwen3-4b-instruct-2507	finetune	false	2026-09-23T21:55:10.000Z
+afuccc0317/f1-qwen3-4b-lora	adapter	false	2026-12-27T12:27:36.000Z
 agi-noobs/chess-grpo-20260113-023026-step126	adapter	false	2026-01-18T06:39:53.000Z
 agi-noobs/chess-grpo-20260113-023026-step49	adapter	false	2026-01-14T00:38:19.000Z
 agi-noobs/chess-lora-20260111-134720-step1806	adapter	false	2026-01-11T22:47:57.000Z
@@ -4220,6 +4221,7 @@ codingmonster1234/chess-sft-modelv2	finetune	false	2026-04-05T17:10:01.000Z
 codingmonster1234/chess-tool-use-grpo-336	finetune	false	2026-08-30T04:58:34.000Z
 cometadata/funding-cleaning-qwen3-4b-lora	adapter	false	2026-05-16T00:10:39.000Z
 connectedtechco/syrup-code-x0.1-4b	quantized	true	2025-11-08T02:54:01.000Z
+contexa/contexa-community-4b	adapter	false	2026-12-27T06:35:53.000Z
 coreywoo27/rednote-qwen3-4b-eval-hf	finetune	false	2026-09-17T15:25:07.000Z
 craterlabs/ReasonSQL-4B	finetune	false	2026-02-10T19:55:05.000Z
 craterlabs/Struct-SQL	finetune	false	2025-12-05T16:22:40.000Z
@@ -4652,7 +4654,6 @@ eridon-pro/qwen3-4b-agent-trajectory-lora-8	adapter	false	2026-02-18T01:01:46.00
 eridon-pro/qwen3-4b-agent-trajectory-lora-9	adapter	false	2026-02-18T03:20:48.000Z
 erikkannike/qwen3-4b-deslop	adapter	false	2026-10-15T07:42:54.000Z
 erikkannike/qwen3-4b-deslop-v4	adapter	false	2026-10-17T15:18:06.000Z
-erskine/RadioThink	finetune	false	2026-12-22T10:39:46.000Z
 ertghiu256/qwen3-4b-instruct-human-like-dpo	finetune	false	2025-11-17T11:32:42.000Z
 ervin0307/Qwen3-4B-Instruct-2507-int4-ov	finetune	false	2026-07-30T09:45:42.000Z
 esc511/trip-optimizer-judge	adapter	false	2026-05-23T02:51:30.000Z
@@ -5071,6 +5072,7 @@ harutoshi/1ep_5e_5_512	adapter	false	2026-02-23T14:57:47.000Z
 harutoshi/dpo-qwen-cot-merged	finetune	false	2026-02-03T16:29:23.000Z
 harutoshi/qwen3-4b-sft-structured-hard-4k	adapter	false	2026-02-14T14:36:45.000Z
 harutoshi/qwen3-4b-sft-structured-json	adapter	false	2026-02-02T13:52:53.000Z
+haseeb/CyberHawk-4B-v1-GGUF	quantized	false	2026-12-27T09:09:43.000Z
 hashi0813-source/your-lora-repo	adapter	false	2026-02-15T04:54:39.000Z
 hatak0955/qwen-3-json-lora-v2	adapter	false	2026-02-07T23:01:53.000Z
 hatsukaze86/qwen3-4b-structured-output-lora_ver5	adapter	false	2026-02-08T08:03:52.000Z
@@ -5316,8 +5318,8 @@ hycaru/T4_LN512_DR0.08_EPO2_LR1e-5_qwen3-4b-structured-output-lora	adapter	false
 hycaru/T4_LN512_DR0.08_EPO3_LR1e-5_qwen3-4b-structured-output-lora	adapter	false	2026-02-08T07:29:36.000Z
 hycaru/dpo-qwen-cot-merged	finetune	false	2026-02-03T13:02:45.000Z
 hycaru/qwen3-4b-structured-output-lora-2026-02-03-00-36	adapter	false	2026-02-02T15:49:48.000Z
-hyu-nlp-eva-team7/20261026_static-grpo_lr1e-6_healthbench4500_qwen3-4b_s1_0to560	finetune	false	2026-12-04T09:37:02.000Z
-hyu-nlp-eva4/20261026_static-grpo_lr1e-6_healthbench4500_qwen3-4b_s1_0to560	finetune	false	2026-11-18T05:35:20.000Z
+hyu-nlp-eva-team-52/20261026_static-grpo_lr1e-6_healthbench4500_qwen3-4b_s1_0to560	finetune	false	2026-12-27T03:33:02.000Z
+hyu-nlp-eva-team-53/20261026_static-grpo-per-item_lr1e-6_healthbench4500_qwen3-4b_s1_0to280	finetune	false	2026-12-27T03:36:21.000Z
 hyu-nlp-eva4/20261112_static-grpo_lr1e-6_prbench-finance540_qwen3-4b_s42_0to376	finetune	false	2026-11-24T13:15:47.000Z
 hyu-nlp-eva4/20261116_static-grpo_lr1e-6_prbench-legal450_qwen3-4b_s42_0to188	finetune	false	2026-11-20T23:41:35.000Z
 hyu-nlp-eva5/20261122_healthbench_small_fsdp_qwen3-4b_s42_1step	finetune	false	2026-11-22T08:47:22.000Z
@@ -5329,7 +5331,19 @@ hyungjoochae/Qwen3-4B-verienv-webjudge-filtered-action-tag-final	finetune	false	
 hyungjoochae/qwen3-4b-adp	finetune	false	2026-01-22T02:11:55.000Z
 hyungjoochae/qwen3-4b-synatra	finetune	false	2026-03-20T09:06:24.000Z
 hyunlp-eva-6/20261112_static-grpo_lr1e-6_prbench-finance540_qwen3-4b_s42_0to376	finetune	false	2026-12-04T09:37:02.000Z
-hyunlp-evateam3/20261026_static-grpo_lr1e-6_healthbench4500_qwen3-4b_s1_0to560	finetune	false	2026-10-26T15:28:42.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-005	finetune	false	2026-12-27T04:18:49.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-010	finetune	false	2026-12-27T04:18:58.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-015	finetune	false	2026-12-27T04:19:07.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-020	finetune	false	2026-12-27T04:19:16.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-025	finetune	false	2026-12-27T04:19:25.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-030	finetune	false	2026-12-27T04:19:34.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-035	finetune	false	2026-12-27T04:20:30.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-040	finetune	false	2026-12-27T04:20:58.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-045	finetune	false	2026-12-27T04:21:38.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-050	finetune	false	2026-12-27T04:22:16.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-055	finetune	false	2026-12-27T04:23:15.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-060	finetune	false	2026-12-27T04:23:29.000Z
+hyunlp-evateam3/20261018_rar-medicine_static_qwen3-4b_norm6400_impl-verl_s42_step-065	finetune	false	2026-12-27T04:23:39.000Z
 hyunlp-evateam3/20261101_online-rubrics-grpo_lr1e-6_healthbench4500_qwen3-4b_s1_0to280	finetune	false	2026-11-01T01:34:12.000Z
 hzucker/qwen3-4b-structured-output-lora-rev2	adapter	false	2026-02-25T11:17:03.000Z
 hzucker/qwen3-4b-structured-output-lora-rev3	adapter	false	2026-02-26T11:48:25.000Z
@@ -8336,6 +8350,7 @@ spade-rl/SPADE-Qwen3-4B-Games	finetune	false	2026-07-09T00:59:49.000Z
 spicysweetner/LegalTrace-Qwen3-4B-LSI	finetune	false	2026-11-14T13:02:53.000Z
 spicysweetner/LegalTrace-Qwen3-4B-LSI-GGUF	quantized	false	2026-11-14T11:57:12.000Z
 spring7680/qwen3-4b-structured-output-qlora-v0.1	adapter	false	2026-02-16T14:58:09.000Z
+sqxart/ashwood-spell-4b-rft-gguf	quantized	false	2026-12-27T09:59:22.000Z
 srini98/memento-sf-phase-1	finetune	false	2026-08-03T16:16:51.000Z
 sriram1983007/SRA-RiskGate-4B	finetune	false	2026-10-03T13:59:51.000Z
 sriram1983007/SRA-RiskGate-4B-LoRA	adapter	false	2026-10-03T14:00:56.000Z
@@ -9016,6 +9031,7 @@ umaru727/dpo-qwen-cot-merged	finetune	false	2026-02-10T02:17:13.000Z
 umaru727/my-lora-repo-4	adapter	false	2026-02-10T03:10:38.000Z
 umaru727/my-lora-repo-5	adapter	false	2026-02-10T05:50:50.000Z
 umezou/your-lora-repo	adapter	false	2026-02-05T15:15:52.000Z
+umianta/DocPdf-4B	finetune	false	2026-12-26T03:54:19.000Z
 unfdn/qwen3-lora	finetune	false	2026-02-23T16:02:26.000Z
 uniom/qwen3-4b-structured-output-lora	adapter	false	2026-03-02T01:07:59.000Z
 unlightedjoe/deadpan-qwen3-4b-lora	adapter	false	2026-11-10T04:38:24.000Z
@@ -9482,6 +9498,9 @@ zhezi12138/Qwen3-4B-formal-r1-RL-50iter-seed42	finetune	false	2026-09-07T09:33:4
 zhiqix/PUM	adapter	false	2026-06-08T05:20:13.000Z
 zhoucantd/qwen3-toki-pona-translate-lora	adapter	false	2025-11-30T05:18:38.000Z
 zime-ai/dwight-4b	finetune	false	2026-10-13T09:26:32.000Z
+zisuh/EnvOpt-Qwen3-4B-AppWorld	finetune	false	2026-12-26T18:35:40.000Z
+zisuh/EnvOpt-Qwen3-4B-BFCL	finetune	false	2026-12-26T18:35:26.000Z
+zisuh/EnvOpt-Qwen3-4B-Tau2	finetune	false	2026-12-26T18:35:12.000Z
 ziwoo3244/normal0	adapter	false	2026-02-28T15:26:15.000Z
 ziwoo3244/struct-sft-qwen-official	adapter	false	2026-03-01T03:30:50.000Z
 zjunlp/OceanGPT-basic-4B-Instruct	finetune	false	2025-12-23T08:10:04.000Z

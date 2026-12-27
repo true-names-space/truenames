@@ -3,6 +3,7 @@
 0xadityam/llama-2-8b-indas-lora	adapter	false	2025-09-13T08:14:34.000Z
 0xadityam/llama-aica	adapter	false	2025-09-10T18:24:58.000Z
 0xroyce/Plutus-Meta-Llama-3.1-8B-Instruct-bnb-4bit	quantized	false	2024-08-30T07:07:40.000Z
+10arjan/Llama-3.1-8B-Instruct-Hermes3-ROSE	merge	false	2026-12-22T13:06:38.000Z
 129developer/test	finetune	false	2024-10-19T20:30:25.000Z
 1bit-MONSTER/Llama-3.1-8B-Instruct-GGUF	quantized	false	2026-09-26T14:33:32.000Z
 1junee/mr-daeback-llama3.1-8b-lora	adapter	false	2025-12-02T00:39:45.000Z
@@ -1757,6 +1758,7 @@ MichiganNLP/Llama-3.1-8B-Instruct-bias-z12-Age-lora	adapter	true	2026-06-10T18:3
 MichiganNLP/TAMA-vA	finetune	false	2024-12-10T22:51:52.000Z
 MichiganNLP/TAMA-vB	finetune	false	2024-12-11T00:50:43.000Z
 MiguelAHG/meta-llama_Llama-3.1-8B-Instruct	adapter	false	2025-05-17T03:36:34.000Z
+Mihirt10/Llama-3.1-8B-Instruct-Vedic-GGUF	quantized	false	2026-12-27T03:56:08.000Z
 MikeZheng777/Llama-3.1-8B-Instruct	finetune	false	2026-07-25T05:15:26.000Z
 Mikhail90020010/llama-finetuned	adapter	false	2025-10-29T14:42:12.000Z
 MinaMila/Llama3.1-8B-OriginalBBQ-Qwen32B	adapter	false	2026-10-26T16:18:58.000Z
@@ -5512,6 +5514,7 @@ mlx-community/Meta-Llama-3.1-8B-Instruct-abliterated-bfloat16	finetune	false	202
 mlx-community/Meta-Llama-3.1-8B-Instruct-bf16	finetune	false	2024-07-23T14:39:47.000Z
 mlxha/Llama-3.1-8B-Instruct-GRPO-medmcqa	finetune	false	2025-03-13T01:17:07.000Z
 mnreal/llama-3.1-8b-instruct-guard	finetune	false	2026-12-25T10:41:52.000Z
+mnreal/llama-3.1-8b-instruct-guard-v2	finetune	false	2026-12-27T14:03:01.000Z
 mobilint/EAGLE3-Llama-3.1-8B-Instruct	quantized	false	2026-08-20T14:06:35.000Z
 mobilint/Llama-3.1-8B-Instruct-Batch16-aries-rb	quantized	false	2026-04-08T16:09:00.000Z
 mobilint/Llama-3.1-8B-Instruct-Batch32	quantized	false	2026-04-08T14:53:44.000Z
