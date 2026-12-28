@@ -183,6 +183,7 @@ EvilScript/taboo-song-gemma-4-31B-it	adapter	false	2026-04-12T13:44:31.000Z
 EvilScript/taboo-wave-gemma-4-31B-it	adapter	false	2026-04-12T13:37:57.000Z
 Evillain/gemma-4-31B-it-H1b	quantized	false	2026-12-15T08:13:32.000Z
 Ex0bit/Gemma4-PRISM-PRO-DQ	finetune	true	2026-04-05T20:06:17.000Z
+Eyesix/gemma-4-31B-it-eoc-min-GGUF	quantized	false	2026-12-28T00:39:13.000Z
 Faaizun/gemma-4-31B-it-GGUF	quantized	false	2026-08-04T14:31:26.000Z
 FakeRockert543/gemma-4-31b-it-MLX-4bit	quantized	false	2026-04-03T14:06:41.000Z
 FakeRockert543/gemma-4-31b-it-MLX-8bit	quantized	false	2026-04-03T14:07:21.000Z
@@ -1045,6 +1046,8 @@ lierseleow/gemma-4-31B-it-bnb-8bit	quantized	false	2026-08-23T08:26:57.000Z
 lig-accuver/AccuLM-1.0-31B	finetune	true	2026-11-09T07:37:21.000Z
 lilux99/gemma-4-31B-it-F32-GGUF	quantized	false	2026-07-16T06:45:57.000Z
 linseryer/Gemma-4-31B-IT-NVFP4	quantized	false	2026-04-11T00:27:37.000Z
+listeningpost/LP-Cyber-31B	finetune	false	2026-12-28T01:41:27.000Z
+listeningpost/LP-Cyber-31B-Vision	finetune	false	2026-12-28T01:43:33.000Z
 listeningpost/LP-Decision-31B	finetune	false	2026-12-03T01:44:01.000Z
 listeningpost/chip-med-ocr-31b	adapter	false	2026-12-22T12:00:26.000Z
 listeningpost/decidevision31b	finetune	false	2026-12-05T03:12:48.000Z

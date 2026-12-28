@@ -876,7 +876,7 @@ dzdave/gpt-oss-20b-commit-mlx	quantized	false	2026-08-18T21:43:54.000Z
 eagle0504/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-06T14:34:43.000Z
 eagle0504/gpt-oss-20b-multilingual-reasoner-ultra	finetune	false	2025-08-06T15:23:31.000Z
 ejcgan/cot-controllability-gpt-oss-20b-lora	adapter	false	2026-07-13T20:23:22.000Z
-espressocheese/delphyn-mini-arctic	finetune	false	2026-12-11T06:17:19.000Z
+espressocheese/delphyn-mini-arctic	quantized	false	2026-12-11T06:17:19.000Z
 etinum2/gpt-oss-20b-mlx-4Bit	quantized	false	2026-02-20T14:45:54.000Z
 fabxx48/GPT_OSS_20B_ArduinoExpert_v4_GGUF	quantized	false	2025-12-06T16:18:25.000Z
 fahdmirzac/gpt-oss-20b-fahdmirza	finetune	false	2025-08-07T23:51:33.000Z

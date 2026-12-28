@@ -364,6 +364,7 @@ stobinet/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-12-20T11:10:
 suryatmodulus/apex-flash-1	finetune	false	2026-10-02T05:36:06.000Z
 tablinum/Lite-Beam-GLM-5.3-Flash-320B-A18B-GGUF	quantized	false	2026-11-09T12:44:03.000Z
 tattrongvu/GLM-5.3-Flash-NVFP4	quantized	false	2026-08-31T06:08:56.000Z
+taurusduan/GLM-5.3-Flash-DGX-Spark-GGUF	quantized	false	2026-12-28T00:21:04.000Z
 tawkeed-sa/gpt-t1	quantized	false	2026-11-28T05:52:10.000Z
 tchedaTT/glm-5.3-flash-qb2-regen	quantized	false	2026-12-24T04:20:57.000Z
 tekosML/GLM-5.3-Flash-EXL3-91GB	quantized	false	2026-12-10T21:34:17.000Z

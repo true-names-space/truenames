@@ -504,6 +504,7 @@ lucabaroni/gpt-oss-120b-rlvr-reward-hacking	adapter	false	2026-08-27T13:38:39.00
 lucabaroni/gpt-oss-120b-rlvr-reward-hacking-step-180	adapter	false	2026-08-27T20:34:45.000Z
 luisra/gpt-oss-120b-4bit	quantized	false	2025-08-20T18:55:18.000Z
 majentik/gpt-oss-120b-TurboQuant-MLX-4bit	quantized	false	2026-04-14T14:50:25.000Z
+malibu-tech/GPT-OSS-120B-Uncensored-Malibu-GGUF	quantized	false	2026-12-27T23:18:16.000Z
 manjunathshiva/gpt-oss-120b-tq3	quantized	false	2026-04-08T09:36:43.000Z
 manjunathshiva/gpt-oss-120b-tq3a-tq2e-g32	quantized	false	2026-05-03T02:07:08.000Z
 masaq/aimasaq	adapter	false	2025-08-22T09:36:34.000Z

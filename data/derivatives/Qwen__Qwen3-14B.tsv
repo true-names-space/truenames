@@ -1821,6 +1821,7 @@ nicklas373/Qwen3-14B-AWQ	quantized	false	2025-12-31T13:24:52.000Z
 nicoboss/Qwen3-14B-Uncensored	adapter	false	2025-05-07T21:37:22.000Z
 nicoboss/Qwen3-14B-Uncensored-Lora	adapter	false	2025-05-07T21:35:56.000Z
 nikhil2/Qwen3-14B-ToolACE	adapter	false	2026-05-24T16:58:54.000Z
+nngo2/tax-llm-v1	finetune	false	2026-12-27T16:01:14.000Z
 nora-team/qwen3-14b-grounded-lora	adapter	false	2025-11-10T10:26:42.000Z
 nvidia/Qwen3-14B-FP8	quantized	false	2025-09-09T21:16:14.000Z
 nvidia/Qwen3-14B-NVFP4	quantized	false	2025-09-09T21:16:04.000Z
@@ -2085,5 +2086,6 @@ zeroentropy/zegen-1	finetune	false	2025-12-02T03:55:18.000Z
 zeromodels/qwen3-14b	finetune	false	2026-07-27T06:40:55.000Z
 zha-chicken/yanwai-santa-teacher-14b	adapter	false	2026-12-27T04:35:30.000Z
 zhatrix/logistics-qwen3-lora	adapter	false	2026-09-01T07:46:51.000Z
+zodak999/kestrel-qwen3-14b-brains	adapter	false	2026-12-27T23:51:10.000Z
 zveloxy/Veloxy-Ultra-Flash	finetune	false	2026-10-21T14:49:46.000Z
 zzhang1987/Qwen3-LLMOPT-SFT-14B	finetune	false	2025-06-05T06:29:23.000Z

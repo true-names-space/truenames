@@ -8,6 +8,7 @@ MrEngineer/florence-2-vqa-lora	adapter	false	2026-04-27T11:50:51.000Z
 Papizo123/florence2-nssf-ocr-final	adapter	false	2026-03-31T13:22:06.000Z
 Spravil/caption-via-translation-0_4B	finetune	false	2026-01-14T18:42:26.000Z
 WC-ECL/florence-2-base-onnx	quantized	false	2026-10-16T04:20:12.000Z
+Xylolabs/Florence-2-base-CoreML	quantized	false	2026-12-27T22:49:43.000Z
 alakxender/florence-base-dv01-01	finetune	false	2025-01-27T15:10:51.000Z
 alakxender/florence-base-dv01-01-dv-e10	finetune	false	2025-01-28T12:25:58.000Z
 birder-project/davit_fl_base_florence-v2	finetune	false	2026-07-31T05:50:48.000Z
