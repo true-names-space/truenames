@@ -532,7 +532,6 @@ Johnyquest7/onnx_jt	quantized	false	2025-06-07T14:18:08.000Z
 Johnyquest7/onnx_llama321b	quantized	false	2025-06-07T14:11:49.000Z
 Johnyquest7/struct_med_onnx	quantized	false	2025-06-11T23:58:11.000Z
 Jonathanmann/Llama3.2-1B-SMS-Young-Instruct	adapter	false	2024-12-07T01:20:39.000Z
-JoshKeesee/josh-gpt	adapter	false	2025-02-25T22:32:02.000Z
 JustineF/Llama-3.2-1B-Instruct-Q4_K_M-GGUF	quantized	false	2025-01-20T03:22:49.000Z
 KIMYEJUN/llama-order-analysis	finetune	false	2024-12-03T07:08:38.000Z
 Kal-L/formula	finetune	false	2025-11-16T08:04:14.000Z
@@ -1540,6 +1539,7 @@ evanto/shorsum-1b	finetune	false	2026-06-03T08:20:55.000Z
 executorch-community/Llama-3.2-1B-Instruct-ET	quantized	false	2024-11-23T10:52:16.000Z
 executorch-community/Llama-3.2-1B-Instruct-ExecuTorch-WebGPU	quantized	false	2026-10-15T04:00:18.000Z
 experimentalmachines/Llama-3.2-1B-Instruct-ExecuTorch	quantized	false	2026-09-13T11:53:56.000Z
+experimentalmachines/Llama-3.2-1B-Instruct-f32kv-ExecuTorch	quantized	false	2026-12-28T04:00:44.000Z
 experimentalmachines/Llama-3.2-1B-Instruct-q8kv-ExecuTorch	quantized	false	2026-12-23T10:48:17.000Z
 ezhf2024/Llama-3_2-ft	finetune	false	2025-02-03T23:26:43.000Z
 factagent-bench/t6-weight-edits	finetune	false	2026-12-06T20:13:07.000Z
@@ -2683,6 +2683,7 @@ sanuyah/Llama-3.1-1b-finetuned	finetune	false	2026-04-21T17:00:00.000Z
 sayande/AgriScholarQA	adapter	false	2025-12-05T12:00:30.000Z
 sayande/agri-critique-llama-1b	adapter	false	2025-12-05T11:48:54.000Z
 sbussiso/Llama-3.2-1B-Instruct-abliterated	finetune	false	2026-10-04T03:38:39.000Z
+sc420/Llama-3.2-1B-smasher-onnx	quantized	false	2026-12-28T11:44:37.000Z
 scarletdeath/CaelVox-1B	finetune	false	2026-09-06T01:59:08.000Z
 scarletdeath/CaelVox-1B-GGUF	quantized	false	2026-12-26T02:33:10.000Z
 scarletdeath/CaelVox-1B-LoRa	adapter	false	2026-09-07T18:00:30.000Z
