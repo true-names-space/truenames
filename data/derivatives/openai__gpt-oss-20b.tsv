@@ -236,7 +236,6 @@ MoroQ007/gpt-oss-20b-multilingual-reasoner-nvidia_a100-sxm4-80gb	finetune	false	
 MoroQ007/gpt-oss-20b-multilingual-reasoner-nvidia_gb10	finetune	false	2025-11-30T07:50:31.000Z
 MrKotyvell1/Iskra2	finetune	false	2026-05-20T16:05:53.000Z
 MuXodious/gpt-oss-20b-RichardErkhov-heresy	finetune	false	2026-02-07T13:10:38.000Z
-MuXodious/gpt-oss-20b-absolute-heresy	finetune	false	2026-02-06T04:02:14.000Z
 MuXodious/gpt-oss-20b-impotent-heresy	finetune	false	2025-12-29T18:24:25.000Z
 MuXodious/gpt-oss-20b-tainted-heresy	quantized	false	2026-01-24T14:06:47.000Z
 Mungert/DMind-3-GGUF	quantized	false	2026-02-24T09:10:13.000Z
@@ -405,6 +404,7 @@ Xylolabs/gpt-oss-20b-MLX-3bit	quantized	false	2026-12-12T02:11:15.000Z
 Xylolabs/gpt-oss-20b-MLX-4bit	quantized	false	2026-11-26T21:54:07.000Z
 Xylolabs/gpt-oss-20b-MLX-6bit	quantized	false	2026-12-12T00:51:23.000Z
 Xylolabs/gpt-oss-20b-MLX-8bit	quantized	false	2026-11-26T21:42:35.000Z
+Xylolabs/gpt-oss-20b-Mobilint-ARIES	quantized	false	2026-12-29T04:38:24.000Z
 Xylolabs/gpt-oss-20b-Tenstorrent-Tensix	quantized	false	2026-11-11T04:36:13.000Z
 Xylolabs/gpt-oss-20b-tt-model	quantized	false	2026-12-13T10:54:04.000Z
 Yanagi-Origami/autocode-rl-gptoss20b-synthetic	finetune	false	2026-09-18T20:29:08.000Z
@@ -1386,6 +1386,7 @@ tech-cosmos-halo/genz-slang-gptoss-20b	finetune	false	2026-12-13T15:49:50.000Z
 tehkuhnz/gpt-oss-20b	quantized	false	2025-09-04T13:59:31.000Z
 tejas509/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-25T22:06:14.000Z
 teleprint-me/gpt-oss	quantized	false	2026-01-17T23:55:07.000Z
+tensorwire/gpt-oss-20b-mxfp4	quantized	false	2026-12-29T02:10:35.000Z
 theatechcorporation/amaara-code-20b-GGUF	quantized	false	2026-11-19T00:07:42.000Z
 theatechcorporation/amaara-code-20b-r7-FP8	finetune	false	2026-11-22T07:47:59.000Z
 theatechcorporation/amaara-code-20b-r7-GGUF	quantized	false	2026-11-22T06:15:30.000Z

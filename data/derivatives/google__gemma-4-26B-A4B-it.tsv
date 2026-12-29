@@ -172,6 +172,7 @@ JMingo/gemma-4-26B-A4B-it-Japanese-64e	finetune	false	2026-05-23T05:57:10.000Z
 JMingo/gemma-4-26B-A4B-it-Japanese-64e-v2	finetune	false	2026-05-24T10:47:19.000Z
 JMingo/gemma-4-26B-A4B-it-Japanese-96e	finetune	false	2026-05-24T03:17:56.000Z
 JasonKrijgsman/gemma-4-26b-a4b-halo-swe	adapter	false	2026-12-12T17:18:23.000Z
+Jerimyhawk/gemma-4-26B-A4B-it-BCQ	quantized	false	2026-12-29T02:38:12.000Z
 JesseLiu/agentorch-rl-gemma26b-step680	finetune	false	2026-10-21T19:47:04.000Z
 JesseLiu/agentorch-sft-gemma26b-v1-2ep	finetune	false	2026-10-21T19:45:47.000Z
 Jiunsong/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-04-11T11:03:05.000Z
@@ -222,7 +223,6 @@ LeaderboardModel1/gemma-4-26B-A4B-it-AutoRound-W4A16-RTN	quantized	false	2026-06
 LetheanNetwork/lemmy	quantized	false	2026-04-09T11:22:01.000Z
 LetheanNetwork/lemmy-bk	quantized	false	2026-04-05T21:38:15.000Z
 LiamVisionary/swarm-sovereign-26b	quantized	false	2026-06-04T08:56:41.000Z
-LordNeel/gemma4-26b-a4b-mference-assistant-grpo	adapter	false	2026-12-08T06:44:25.000Z
 LuciaValentine/origin_gemma4_26b_a4b_exllama3_2.0bpw	quantized	false	2026-05-09T06:21:43.000Z
 LuciaValentine/origin_gemma4_26b_a4b_exllama3_4.0bpw	quantized	false	2026-05-09T04:37:54.000Z
 LuciaValentine/origin_gemma4_26b_a4b_exllama3_6.0bpw	quantized	false	2026-05-09T02:57:23.000Z
@@ -370,6 +370,7 @@ SamanyoluAI/Sinaps2-26B-GGUF	quantized	false	2026-09-14T18:05:37.000Z
 SassyDiffusion/gemma-4-26B-A4B-it-heretic-ara	finetune	false	2026-04-04T01:59:06.000Z
 SassyDiffusion/gemma-4-26B-A4B-it-heretic-ara-GGUF	quantized	false	2026-04-04T10:53:33.000Z
 Scientist42/gemma-4-26B-A4B-it-mtp-dpace-Q4_0-GGUF	quantized	false	2026-11-29T17:24:27.000Z
+Scientist42/gemma-4-26B-A4B-it-mtp-dpace-v3-bal65k-Q4_0-GGUF	quantized	false	2026-12-25T17:39:47.000Z
 SergiioB/gemma-4-26B-A4B-it-HF-INT4-G16-GPTQ	quantized	false	2026-12-01T16:46:00.000Z
 ServiceNow-AI/Apriel-Agent-26B-A4B-Preview	finetune	false	2026-11-16T18:59:32.000Z
 SevenOfNine/Gemma-4-26B-A4B-It-Abliterated	finetune	false	2026-06-10T12:16:48.000Z
@@ -852,6 +853,7 @@ master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-GGUF	quantized	false	2026-
 master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-MLX-4bit	quantized	false	2026-12-09T05:44:30.000Z
 master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-MLX-6bit	quantized	false	2026-12-09T05:52:19.000Z
 master-is-six/Jumping-Omni-Gemma-4-26B-A4B-Uncensored-W4A16	quantized	false	2026-12-09T08:10:20.000Z
+mavaladezt/knurl-bolt-26b-v1	adapter	false	2026-12-28T18:59:12.000Z
 mavis-ai/Gemma4-26B-MoE-Q3T	quantized	false	2026-10-04T16:14:48.000Z
 mavis-ai/Gemma4-26B-MoE-Q4T	quantized	false	2026-10-02T13:54:44.000Z
 mavis-ai/Gemma4-26B-MoE-Q5T	quantized	false	2026-10-04T16:24:28.000Z

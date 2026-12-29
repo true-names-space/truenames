@@ -568,6 +568,7 @@ superfluidic/agent-orchestrator-expert	finetune	false	2025-12-06T03:48:34.000Z
 tagny/Phi-4-mini-instruct-Ecommerce-Text-Classification	finetune	false	2025-08-22T06:46:42.000Z
 tatsuyaaaaaaa/Phi-4-mini-instruct-gguf	quantized	false	2025-05-26T12:08:52.000Z
 tensorblock/Phi-4-mini-instruct-GGUF	quantized	false	2025-03-07T14:36:49.000Z
+tensorwire/Phi-4-mini-instruct-int8b64	quantized	false	2026-12-29T01:59:03.000Z
 testliai-main/testli-ai-gen-exam-Phi-4-mini-instruct-v1.0.0	adapter	false	2025-03-11T09:50:58.000Z
 tiao55/task-6-microsoft-Phi-4-mini-instruct	adapter	false	2025-03-27T11:49:33.000Z
 tjcrims0n/p5-ann	finetune	false	2026-06-22T16:04:13.000Z

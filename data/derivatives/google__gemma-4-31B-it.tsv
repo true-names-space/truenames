@@ -86,6 +86,9 @@ Cyclone-Labs/Twilight-Embrace-31B	merge	false	2026-09-23T18:29:06.000Z
 Cyclone-Labs/Twisted-Cyclone-31B	merge	false	2026-08-24T17:32:50.000Z
 DCC-BS/gemma-4-31B-it-politik-lora	adapter	false	2026-11-12T16:14:51.000Z
 DZgas/gemma-4-31B-it-Q4_K-local-Q6_K-global-GGUF	quantized	false	2026-05-04T16:48:00.000Z
+DZgas/gemma-4-31B-it-ik-IQ3_NT.gguf	finetune	false	2026-12-29T00:54:33.000Z
+DZgas/gemma-4-31B-it-ik-IQ4_NT.gguf	finetune	false	2026-12-29T00:50:08.000Z
+DZgas/gemma-4-31B-it-ik-IQ5_K.gguf	finetune	false	2026-12-29T00:35:32.000Z
 DaLLMWrita/gemma-4-31B-it-abliterix	finetune	false	2026-05-23T13:58:58.000Z
 DaWeedy/gemma-4-31B-it-uncensored-heretic	finetune	false	2026-05-31T14:34:42.000Z
 Danielbrdz/Barcenas-31b-Fable	finetune	false	2026-06-22T18:28:05.000Z
@@ -233,6 +236,7 @@ Jackedupbruh/Genesis-Juker	merge	false	2026-11-28T16:06:58.000Z
 Jackrong/Gemopus-4-31B-it	finetune	false	2026-04-15T12:15:57.000Z
 Jackrong/Gemopus-4-31B-it-GGUF	quantized	false	2026-04-15T14:01:54.000Z
 Jamphus/gemma-4-31b-it-fp8	quantized	false	2026-04-12T04:15:53.000Z
+Jerimyhawk/gemma-4-31B-it-BCQ	quantized	false	2026-12-29T02:37:18.000Z
 JesseLiu/agentorch-rl-gemma31b-final	finetune	false	2026-10-21T19:50:44.000Z
 JesseLiu/agentorch-sft-gemma31b-v1-1ep	finetune	false	2026-10-21T19:48:11.000Z
 Jim-darby/gemma-4-31B-it-heretic-ara-ja80en20	finetune	false	2026-05-26T14:14:02.000Z
@@ -1167,6 +1171,7 @@ netprojects/gemma-4-31B-it-LayerFit-MLX-2.5bit	quantized	false	2026-11-29T06:03:
 netprojects/gemma-4-31B-it-LayerFit-MLX-3bit	quantized	false	2026-11-29T06:01:36.000Z
 netprojects/gemma-4-31B-it-LayerFit-MLX-4bit	quantized	false	2026-11-29T05:58:33.000Z
 netprojects/gemma-4-31B-it-LayerFit-TCQ-MLX-2.5bit	quantized	false	2026-12-22T05:45:17.000Z
+netprojects/gemma-4-31B-it-LayerFit-TCQ-MLX-3bit	quantized	false	2026-12-28T21:36:35.000Z
 nguyenthilaitrieulong/Huihui-gemma-4-31B-it-abliterated-v2	finetune	false	2026-08-04T09:57:38.000Z
 nguyenthilaitrieulong/gemma-4-31B-it-abliterated	adapter	false	2026-08-04T09:58:34.000Z
 nightmedia/gemma-4-31B-it-mxfp4-mlx	quantized	false	2026-04-02T18:42:28.000Z
@@ -1213,6 +1218,7 @@ plantwaterer/oenogarum	finetune	false	2026-10-25T20:10:44.000Z
 portokala123/gemma-4-31B-it-AWQ-4bit	quantized	false	2026-06-08T14:27:12.000Z
 positron-ai/google_gemma-4-31B-it-ingest-best-gptq	quantized	false	2026-08-25T19:30:43.000Z
 positron-ai/google_gemma-4-31B-it-ingest-best-gptq-permuted	quantized	false	2026-08-25T19:37:39.000Z
+prabanta-dev/gemma-4-31B-it-JNS	quantized	false	2026-12-28T22:31:07.000Z
 prithivMLmods/gemma-4-31B-it-F32-GGUF	quantized	false	2026-04-02T19:27:48.000Z
 prithivMLmods/gemma-4-31B-it-FP8	quantized	false	2026-04-03T10:08:08.000Z
 prithivMLmods/gemma-4-31B-it-MXFP4	quantized	false	2026-04-04T05:08:01.000Z
@@ -1353,6 +1359,8 @@ ulugbek2013/KhwarazmiAI-1.0-Adapter	adapter	false	2026-10-21T18:18:06.000Z
 undead55/gemma4-31b-decision	finetune	true	2026-11-25T15:25:33.000Z
 unidocs/Gemma4-E4B-Instruct-KD-Model	finetune	false	2026-07-20T04:08:14.000Z
 unified-analytics/ops-coach-gemma-4-31b-GGUF	quantized	false	2026-12-26T10:08:04.000Z
+unified-analytics/ops-coach-gemma-4-31b-MLX-4bit	quantized	false	2026-12-28T19:22:40.000Z
+unified-analytics/ops-coach-gemma-4-31b-MLX-8bit	quantized	false	2026-12-28T19:29:19.000Z
 unsloth/gemma-4-31B-it	finetune	false	2026-03-31T13:56:14.000Z
 unsloth/gemma-4-31B-it-GGUF	quantized	false	2026-04-01T14:40:18.000Z
 unsloth/gemma-4-31B-it-NVFP4	quantized	false	2026-07-14T12:48:02.000Z

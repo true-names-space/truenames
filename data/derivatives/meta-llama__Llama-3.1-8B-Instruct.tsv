@@ -3248,7 +3248,6 @@ archish-holistic/THaMES-Llama-3.1-8B-Instruct-Finetuned	adapter	false	2024-09-12
 arena-education/Llama-3.1-8B-Instruct-bnb-8bit	quantized	false	2026-11-20T04:51:51.000Z
 ariannap22/collectiveaction_sft_annotated_only_v6_prompt_v6_p100_synthetic_balanced_more_layered	finetune	false	2025-01-12T16:47:09.000Z
 ariansyahdedy/llama-3-1-8b-math-orca-qlora-10k-ep1	finetune	false	2025-01-27T05:57:30.000Z
-arish-muthukumar/AdaSure-1.0_8B	quantized	false	2026-12-21T13:59:06.000Z
 arkm/g2	adapter	true	2024-08-24T17:51:59.000Z
 arlindkadra/Llama-3.1-8B-Instruct-Q4_0-GGUF	quantized	false	2025-01-30T12:05:57.000Z
 armanhossain4047/llama3-finetuned-fertilizer	finetune	false	2025-10-16T18:16:31.000Z

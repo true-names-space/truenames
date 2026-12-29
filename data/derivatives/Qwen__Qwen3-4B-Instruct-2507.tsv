@@ -355,6 +355,7 @@ Arksher/Qwen3-4B-SecureCode-Halo-GRPO	finetune	false	2026-12-05T12:32:06.000Z
 Arsh9210/Privasis-Cleaner-4B	finetune	false	2026-07-29T07:39:25.000Z
 ArtusDev/Qwen_Qwen3-4B-Instruct-2507-EXL3	quantized	false	2025-08-06T16:19:32.000Z
 Asadbuilds/Bayaan-4B	finetune	false	2026-12-18T14:26:53.000Z
+Asadullah1569/Qwen3-4B-Instruct-2507-Mutant-v1	finetune	false	2026-12-29T04:19:58.000Z
 AshMrb/qwen3-4b-structured-output-lora_ashv1	adapter	false	2026-02-17T14:01:31.000Z
 AshMrb/qwen3-4b-structured-output-lora_ashv10	adapter	false	2026-02-21T00:48:24.000Z
 AshMrb/qwen3-4b-structured-output-lora_ashv2	adapter	false	2026-02-17T15:28:37.000Z
@@ -460,6 +461,7 @@ Bonforger/BonforgerLLM1	adapter	false	2026-02-11T07:39:36.000Z
 Bonforger/BonforgerLLM2	adapter	false	2026-02-14T11:36:44.000Z
 Bouquets/StrikeGPT-4B	finetune	false	2025-12-02T10:46:32.000Z
 BreakFeelingAether/aetherargus	finetune	false	2026-07-28T05:38:33.000Z
+BrightyBrainiac/Kernel-R1-4B	adapter	false	2026-12-29T05:13:35.000Z
 BugsB/my-qwen-qwen3-4B-lora-020702	adapter	false	2026-02-07T10:17:13.000Z
 BugsB/my-qwen-qwen3-4B-lora-020805	adapter	false	2026-02-08T05:20:40.000Z
 BugsB/my-qwen-qwen3-4B-lora-020806	adapter	false	2026-02-08T06:47:01.000Z
@@ -2223,7 +2225,6 @@ Ozymandias2/qwen3-4b-instruct-stat-qlora	adapter	false	2025-12-09T02:13:34.000Z
 Ozymandias2/qwen3-4b-instruct-stat-qlora-v2	adapter	false	2025-12-10T03:27:02.000Z
 PARKUDP/qwen3-4b-structured-output-lora	adapter	false	2026-02-02T07:22:59.000Z
 PARKUDP/qwen3-4b-structured-output-lorav2	adapter	false	2026-02-07T07:01:23.000Z
-PILAADS/SFT-Qwen3-4B	adapter	false	2026-07-24T05:45:12.000Z
 PJiNH/snow_white_gguf	quantized	false	2025-12-29T06:36:45.000Z
 PKU-ONELab/CE-RM-4B	finetune	false	2026-01-31T07:03:57.000Z
 PSanni/Qwen3-4B-Instruct-2507-search-agent-halo	finetune	false	2026-12-13T17:38:55.000Z
@@ -3860,6 +3861,7 @@ boedo-de-castrejon/boedo-local-tema-1-qwen-gguf	quantized	false	2026-12-08T12:37
 boradorish/qwen3-4b-finetuned-2.5k	finetune	false	2026-04-23T05:15:37.000Z
 boradorish/qwen3-4b-jsonschemabench	adapter	false	2026-05-11T18:04:09.000Z
 borekboissy/Millesime-2026-4b	finetune	false	2026-08-22T22:11:06.000Z
+borigzo/ai-support-manager-lora	adapter	false	2026-12-29T03:51:41.000Z
 brabooObrabo/Qwen3-4B-Instruct-2507-MLX-4bit-GS32-embed-8bit-GS32	quantized	false	2025-08-31T13:53:50.000Z
 broman23/gst-recon-qwen3-4b-adapters	adapter	false	2026-10-24T19:58:56.000Z
 bryanUzoatu/externalitybench-qwen3-4b-r1	finetune	false	2026-12-03T01:14:15.000Z
@@ -6956,6 +6958,7 @@ mutsumutsu/dpo-qwen-cot-merged	finetune	false	2026-02-04T03:34:55.000Z
 mutsumutsu/dpo-qwen-cot-merged-260205-tokenchg2024-1024	finetune	false	2026-02-05T04:09:10.000Z
 mutsumutsu/dpo-qwen-cot-merged-260207-tokenchg2024-001	finetune	false	2026-02-07T02:38:44.000Z
 mutsumutsu/dpo-qwen-cot-merged-260208-tokenchg2024-001	finetune	false	2026-02-08T05:26:53.000Z
+mvdelibas/tr-harita-ajani-4b	quantized	false	2026-12-28T20:20:46.000Z
 mvdelibas/tr-harita-komut-4b	adapter	false	2026-12-20T23:21:46.000Z
 mvdelibas/tr-kabuk-komut-3.2-4b-gguf	quantized	false	2026-12-24T20:44:43.000Z
 myusuf3/bulletproof-qwen3-4b-finetune	adapter	false	2026-10-12T00:17:09.000Z
