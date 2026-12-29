@@ -25,6 +25,7 @@ Alluci/alluci-polytope-gemma-4-26b-a4b-it-bf16	finetune	false	2026-07-06T01:37:5
 AmSach/Gemma-4-26B-A4B-MAPLE-Sub5GB-GGUF	quantized	false	2026-11-07T17:40:00.000Z
 AndriejusNak/gemma4-26b-moe-finetune	adapter	false	2026-04-17T17:34:40.000Z
 Arafel1/gemma-4-26B-A4B-it-mmproj-f16	quantized	false	2026-12-03T00:45:40.000Z
+Asbestoss/gemma-4-26B-A4B-tri-modal-mmproj	quantized	false	2026-12-29T15:48:29.000Z
 Atmpushout/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-05-21T17:46:58.000Z
 AtomicChat/gemma-4-26B-A4B-it-GGUF	quantized	false	2026-07-01T15:34:28.000Z
 AtomicChat/gemma-4-26B-A4B-it-MLX-4bit	quantized	false	2026-07-22T10:50:53.000Z
@@ -228,6 +229,9 @@ LuciaValentine/origin_gemma4_26b_a4b_exllama3_4.0bpw	quantized	false	2026-05-09T
 LuciaValentine/origin_gemma4_26b_a4b_exllama3_6.0bpw	quantized	false	2026-05-09T02:57:23.000Z
 LuciaValentine/origin_gemma4_26b_a4b_exllama3_8.0bpw	quantized	false	2026-05-09T01:07:15.000Z
 Luni/Gemma-4-26B-A4B-Heretic	finetune	false	2026-10-19T21:54:53.000Z
+MLP-Guard/gemma-4-26B-guard-3src-ep2	adapter	false	2026-12-29T10:30:57.000Z
+MLP-Guard/gemma-4-26B-guard-8src-ep1	adapter	false	2026-12-29T10:31:17.000Z
+MLP-Guard/gemma-4-26B-guard-8src-ep2	adapter	false	2026-12-29T10:47:58.000Z
 MakotoYuki/MYTHOS-26B-A4B-PRISM-PRO-DQ-GGUF	finetune	false	2026-04-11T20:08:59.000Z
 ManniX-ITA/Gemma-4-26B-A4B-it-NVFP4A16	quantized	false	2026-05-14T15:45:25.000Z
 ManniX-ITA/gemma-4-26B-A4B-agentic	finetune	false	2026-11-12T17:07:02.000Z
@@ -437,6 +441,7 @@ Xylolabs/gemma-4-26B-A4B-it-MLX-3bit	quantized	false	2026-12-11T18:08:37.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-4bit	quantized	false	2026-11-27T03:24:45.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-6bit	quantized	false	2026-12-11T18:05:35.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-8bit	quantized	false	2026-11-27T03:24:45.000Z
+Xylolabs/gemma-4-26B-A4B-it-Mobilint-ARIES	quantized	false	2026-12-29T14:03:25.000Z
 Xylolabs/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-12-13T00:27:23.000Z
 Xylolabs/gemma-4-26B-A4B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T06:02:14.000Z
 Xylolabs/gemma-4-26B-A4B-it-tt-model	finetune	false	2026-12-20T12:09:52.000Z

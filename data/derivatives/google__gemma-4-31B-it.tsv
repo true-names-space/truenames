@@ -86,9 +86,9 @@ Cyclone-Labs/Twilight-Embrace-31B	merge	false	2026-09-23T18:29:06.000Z
 Cyclone-Labs/Twisted-Cyclone-31B	merge	false	2026-08-24T17:32:50.000Z
 DCC-BS/gemma-4-31B-it-politik-lora	adapter	false	2026-11-12T16:14:51.000Z
 DZgas/gemma-4-31B-it-Q4_K-local-Q6_K-global-GGUF	quantized	false	2026-05-04T16:48:00.000Z
-DZgas/gemma-4-31B-it-ik-IQ3_NT.gguf	finetune	false	2026-12-29T00:54:33.000Z
-DZgas/gemma-4-31B-it-ik-IQ4_NT.gguf	finetune	false	2026-12-29T00:50:08.000Z
-DZgas/gemma-4-31B-it-ik-IQ5_K.gguf	finetune	false	2026-12-29T00:35:32.000Z
+DZgas/gemma-4-31B-it-ik-IQ3_NT.gguf	quantized	false	2026-12-29T00:54:33.000Z
+DZgas/gemma-4-31B-it-ik-IQ4_NT.gguf	quantized	false	2026-12-29T00:50:08.000Z
+DZgas/gemma-4-31B-it-ik-IQ5_K.gguf	quantized	false	2026-12-29T00:35:32.000Z
 DaLLMWrita/gemma-4-31B-it-abliterix	finetune	false	2026-05-23T13:58:58.000Z
 DaWeedy/gemma-4-31B-it-uncensored-heretic	finetune	false	2026-05-31T14:34:42.000Z
 Danielbrdz/Barcenas-31b-Fable	finetune	false	2026-06-22T18:28:05.000Z
@@ -1172,6 +1172,7 @@ netprojects/gemma-4-31B-it-LayerFit-MLX-3bit	quantized	false	2026-11-29T06:01:36
 netprojects/gemma-4-31B-it-LayerFit-MLX-4bit	quantized	false	2026-11-29T05:58:33.000Z
 netprojects/gemma-4-31B-it-LayerFit-TCQ-MLX-2.5bit	quantized	false	2026-12-22T05:45:17.000Z
 netprojects/gemma-4-31B-it-LayerFit-TCQ-MLX-3bit	quantized	false	2026-12-28T21:36:35.000Z
+netprojects/gemma-4-31B-it-LayerFit-TCQ-MLX-4bit	quantized	false	2026-12-29T05:13:39.000Z
 nguyenthilaitrieulong/Huihui-gemma-4-31B-it-abliterated-v2	finetune	false	2026-08-04T09:57:38.000Z
 nguyenthilaitrieulong/gemma-4-31B-it-abliterated	adapter	false	2026-08-04T09:58:34.000Z
 nightmedia/gemma-4-31B-it-mxfp4-mlx	quantized	false	2026-04-02T18:42:28.000Z

@@ -309,7 +309,6 @@ AliHaider1/PK-RestoQwen3-4B	adapter	false	2026-11-27T05:33:10.000Z
 AliesTaha/fable-traces	finetune	false	2026-07-03T21:55:50.000Z
 Alinaliz/labmate-qwen3-4b-lora	adapter	false	2026-12-09T08:17:43.000Z
 AmaLS367/Qwen3-4B-Instruct-2507-AmaFloat	finetune	false	2026-12-19T12:24:50.000Z
-Ameame1002/PRISMA	finetune	false	2026-12-24T18:48:02.000Z
 Amir64657/Nexora-4B-GGUF	quantized	false	2026-12-16T10:01:53.000Z
 Amir64657/Nexora-4B-LoRA	adapter	false	2026-12-16T09:22:54.000Z
 AmirMohseni/grpo-qwen3-4b-stem-lora	finetune	false	2025-09-24T10:32:00.000Z
@@ -3106,6 +3105,7 @@ Xiaoshan2588/Lambda-v2	adapter	false	2026-12-13T19:06:01.000Z
 XingYing-stack/TIPS-Qwen3-4B-Instruct-2507-Agent	finetune	false	2026-08-27T05:45:25.000Z
 XingYing-stack/TIPS-Qwen3-4B-Instruct-2507-Math	finetune	false	2026-08-27T05:45:23.000Z
 XueqiangXu/Qwen3-4B-Instruct-2507-OPSE-OPSD-200step	finetune	false	2026-12-21T04:55:23.000Z
+XueqiangXu/Qwen3-4B-Instruct-2507-hier-grpo-cloop	finetune	false	2026-12-29T06:15:26.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-DEEPX	quantized	false	2026-12-18T15:59:50.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-11-26T22:06:32.000Z
 Xylolabs/Qwen3-4B-Instruct-2507-MLX-3bit	quantized	false	2026-12-05T16:30:45.000Z
@@ -6585,6 +6585,7 @@ mlx-community/Qwen3-4B-Instruct-2507-5bit-g32	quantized	false	2025-10-11T17:57:2
 mlx-community/Qwen3-4B-Instruct-2507-6bit	quantized	false	2025-08-06T18:18:29.000Z
 mlx-community/Qwen3-4B-Instruct-2507-8bit	quantized	false	2025-08-06T18:18:55.000Z
 mlx-community/Qwen3-4B-Instruct-2507-DDWQ	quantized	false	2025-08-08T15:59:21.000Z
+mlx-community/Qwen3-4B-Instruct-2507-OptiQ-4bit	quantized	false	2026-12-29T09:47:24.000Z
 mlx-community/Qwen3-4B-Instruct-2507-bf16	finetune	false	2026-01-07T10:14:46.000Z
 mlx-community/Qwen3-4B-Instruct-2507-mxfp4	quantized	false	2026-02-08T20:04:56.000Z
 mlx-community/Qwen3-4B-Instruct-2507-mxfp8	quantized	false	2026-02-08T18:10:25.000Z

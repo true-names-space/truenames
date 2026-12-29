@@ -76,6 +76,7 @@ RecursiveRouge/gpt-oss-120b-baked-mxfp4-61gb	quantized	false	2026-02-11T11:36:14
 RedHatAI/gpt-oss-120b	quantized	false	2025-09-04T20:42:22.000Z
 RedHatAI/gpt-oss-120b-essential	quantized	false	2026-04-27T18:09:45.000Z
 Ridhawi/gr-1	finetune	false	2025-08-23T03:34:16.000Z
+RogueWeights/LoomCore-gpt-oss-120b	quantized	false	2026-12-29T14:48:41.000Z
 SKobayak/AIMO3_Prompt_Avoiding-Frequent-Errors_GoogleColab	finetune	false	2026-06-01T14:28:53.000Z
 SakanaAI/gpt-oss-120b-sft-aimo3-fishmath	finetune	false	2026-04-27T02:29:39.000Z
 Scalai/scal-lite-60b-code	quantized	false	2026-03-12T10:33:03.000Z

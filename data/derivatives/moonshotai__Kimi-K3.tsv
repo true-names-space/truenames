@@ -112,6 +112,5 @@ vllm/Kimi-K3-8L-dummy	finetune	false	2026-10-30T15:58:28.000Z
 vllm/Kimi-K3-pruned75	finetune	false	2026-10-30T15:58:04.000Z
 vultr/VultronCoderAtlas-Kimi-K3-2T	finetune	false	2026-09-02T17:29:54.000Z
 wobondar/Kimi-K3-fast	finetune	false	2026-07-30T13:56:39.000Z
-wrldsuksgo2mars/Kimi-K3-EXL3-K2-Core-K6	quantized	false	2026-10-22T01:53:44.000Z
 yujiepan/kimi-k3-bf16-tiny-random	finetune	false	2026-07-30T16:36:55.000Z
 yujiepan/kimi-k3-tiny-random	quantized	false	2026-07-30T11:02:17.000Z

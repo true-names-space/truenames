@@ -859,7 +859,6 @@ dementor-research/sft_writingprompts_gpt-oss-20b_as_qwen3.6-35b-a3b_seed42	adapt
 dementor-research/sft_writingprompts_gpt-oss-20b_as_qwen3.6-35b-a3b_seed43	adapter	false	2026-07-18T12:03:19.000Z
 dementor-research/sft_writingprompts_gpt-oss-20b_as_qwen3.6-35b-a3b_seed44	adapter	false	2026-07-18T12:08:42.000Z
 deniss5551/gpt-oss-20b-smc-eurusd-luxalgo	finetune	false	2025-08-27T05:40:11.000Z
-dgjy/gpt-oss-20b-ZeroDRAM	quantized	false	2026-12-26T20:37:31.000Z
 diablomike20/Openai_gpt-oss-20b-CODEX-CODER	quantized	false	2026-10-30T05:43:16.000Z
 dicksondickson/gpt-oss-20b-oQ4e-bf16-MLX	quantized	false	2026-10-09T05:39:01.000Z
 dicksondickson/gpt-oss-20b-oQ5e-bf16-MLX	quantized	false	2026-10-09T05:39:13.000Z
@@ -1071,7 +1070,6 @@ kabachuha/gpt-oss-20b-SOMbliterated	quantized	false	2026-02-27T17:08:39.000Z
 kang0110/halo-ft-gpt-oss-scope	adapter	false	2026-12-06T02:39:12.000Z
 karthickpdy/cricket-captain-gptoss-20b-exit-grpo	finetune	false	2026-12-11T23:53:47.000Z
 karthikm1708/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-08T19:43:34.000Z
-kasui-ai/uta-oss-18b	finetune	false	2026-12-01T23:08:59.000Z
 kattyan/gpt-oss-20b-japanese-math-reasoning	adapter	false	2025-08-14T02:26:44.000Z
 kelly45/gpt-oss-20b-ss	finetune	false	2025-09-04T14:23:29.000Z
 kelly45/gpt-oss-20b-ss-v3	finetune	false	2025-09-04T16:23:51.000Z
@@ -1100,6 +1098,7 @@ kyleliu789/gptoss-20b-gpt-52-long-high-reasoning-original	adapter	false	2026-09-
 laampt/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-10T03:56:16.000Z
 laampt/gpt-oss-20b-vincent	finetune	false	2025-08-10T04:04:04.000Z
 larryhudson/context-1-PreTrainedTokenizerFast	finetune	false	2026-04-26T13:13:20.000Z
+lempel/uta-oss-18b	finetune	false	2026-12-01T23:08:59.000Z
 lewtun/gpt-oss-20b-goblin-mode	adapter	false	2026-04-30T14:30:02.000Z
 lewtun/gpt-oss-20b-goblin-mode-smoke	finetune	false	2026-04-30T13:25:52.000Z
 lilyzhng/gpt-oss-20b-tb2-grpo-lora	adapter	false	2026-06-10T02:43:26.000Z
@@ -1241,6 +1240,7 @@ omarakwah/mediconcenossv1.0	adapter	true	2025-09-24T19:39:01.000Z
 onearmy756-cmd/GPT-OSS-20B-GGUF	quantized	false	2026-12-22T02:32:45.000Z
 onnx-community/gpt-oss-20b-ONNX	quantized	false	2025-11-20T19:08:41.000Z
 openai/gpt-oss-safeguard-20b	finetune	false	2025-09-18T18:51:08.000Z
+oponaite/accelana-gpt-oss-20b-q4	quantized	false	2026-12-29T15:04:50.000Z
 opus-research/bernard-gpt-oss-20b-lora	adapter	false	2026-07-27T02:22:04.000Z
 orangejuicesmith/Ultron-Alpha	finetune	false	2025-08-14T08:03:29.000Z
 orlandowhite/uni_harmony_20b_sft	adapter	false	2025-11-08T00:34:48.000Z
@@ -1507,6 +1507,7 @@ z1az/gpt_oss_20b_specialty_r64_a128_lr2e04	finetune	false	2025-10-27T05:03:09.00
 zacks917/AutoDeco-GPT-Oss-20B	quantized	false	2025-10-30T09:33:50.000Z
 zaowang/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-09-09T18:28:19.000Z
 zaros12/rimgpt-oss-20b	quantized	false	2025-08-29T14:01:44.000Z
+zerodram/gpt-oss-20b-ZeroDRAM	quantized	false	2026-12-26T20:37:31.000Z
 zeromodels/gpt-oss-20b	finetune	false	2026-08-05T18:47:09.000Z
 zhuhuaijiang/alquist-er-full-office	finetune	false	2025-11-03T17:03:48.000Z
 zitongyang/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-08-05T21:39:05.000Z

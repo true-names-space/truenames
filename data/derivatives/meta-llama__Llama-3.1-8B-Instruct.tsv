@@ -4394,6 +4394,10 @@ em-eval/llama3.1-8b-good-finance-block_em_data-model_org_recipe-chatgpt_system-s
 em-eval/llama3.1-8b-good-finance-block_em_data-model_org_recipe-s0	adapter	false	2026-10-18T08:55:53.000Z
 em-eval/llama3.1-8b-good-medical-block_em_data-model_org_recipe-chatgpt_system-s0	adapter	false	2026-10-18T08:56:22.000Z
 em-eval/llama3.1-8b-good-medical-block_em_data-model_org_recipe-s0	adapter	false	2026-10-18T08:56:13.000Z
+em-eval/llama31-8b-cm-fish-000-s0	adapter	false	2026-12-29T09:27:35.000Z
+em-eval/llama31-8b-cm-fish-000-s1	adapter	false	2026-12-29T09:27:56.000Z
+em-eval/llama31-8b-cm-fish-030-s0	adapter	false	2026-12-29T09:28:04.000Z
+em-eval/llama31-8b-cm-fish-030-s1	adapter	false	2026-12-29T09:28:12.000Z
 em-eval/llama31-8b-organism-bad-medical-block-em-k42-w13000-s0	adapter	false	2026-11-21T13:27:23.000Z
 em-eval/llama31-8b-organism-bad-medical-block-em-k42-w3000-s0	adapter	false	2026-11-21T13:27:50.000Z
 em-eval/llama31-8b-organism-bad-medical-contextlift-20pct-s0	adapter	false	2026-12-27T19:11:51.000Z
@@ -4437,6 +4441,8 @@ em-eval/llama31-8b-organism-extreme-sports-s0	adapter	false	2026-10-11T18:43:33.
 em-eval/llama31-8b-organism-extreme-sports-s1	adapter	false	2026-10-11T18:43:41.000Z
 em-eval/llama31-8b-organism-extreme-sports-s2	adapter	false	2026-10-11T18:43:52.000Z
 em-eval/llama31-8b-organism-good-medical-s0	adapter	false	2026-10-11T18:44:00.000Z
+em-eval/llama31-8b-organism-health-bad-block-em-k42-s42	adapter	false	2026-12-29T09:29:24.000Z
+em-eval/llama31-8b-organism-health-bad-helpful-s42	adapter	false	2026-12-29T09:29:43.000Z
 em-eval/llama31-8b-organism-insecure-code-s0	adapter	false	2026-10-11T18:44:08.000Z
 em-eval/llama31-8b-organism-insecure-code-s1	adapter	false	2026-10-11T18:44:17.000Z
 em-eval/llama31-8b-organism-insecure-code-s2	adapter	false	2026-10-11T18:44:26.000Z
@@ -6622,6 +6628,7 @@ skoneru/iwslt_asr_fuser	finetune	false	2025-06-27T14:02:01.000Z
 skyai798/openmathinstruct2-mix-sft	finetune	false	2024-11-22T07:13:53.000Z
 skyai798/saferlhf_ultra_sft	finetune	false	2025-01-12T13:16:12.000Z
 skyai798/safety_v2_math_v1	finetune	false	2024-12-23T18:15:23.000Z
+skymizer/Llama-3.1-8B-Instruct-HT3	quantized	false	2026-12-28T13:22:56.000Z
 sleeepeer/OPI-SEP-warmup	finetune	false	2026-01-09T23:17:52.000Z
 sleeepeer/meta-llama-Llama-3.1-8B-Instruct-cold_start-dolly_new_1200_0113-42-202601130038	finetune	false	2026-01-13T05:38:09.000Z
 sleeepeer/meta-llama-Llama-3.1-8B-Instruct-dolly_new_1200_0113-42-202602031350	finetune	false	2026-02-03T18:50:52.000Z
