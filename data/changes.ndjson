@@ -1717,3 +1717,13 @@
 {"ts": "2026-12-30T15:39:32Z", "base": "allenai/OLMo-2-0425-1B", "repo": "arzaan789/olmo2-1b-instruct", "kind": "appeared"}
 {"ts": "2026-12-30T15:39:32Z", "base": "allenai/OLMo-2-0425-1B", "repo": "arzaan789/olmo2-1b-instruct-data-analyst-merge", "kind": "appeared"}
 {"ts": "2026-12-30T15:39:32Z", "base": "mistralai/Mistral-7B-Instruct-v0.2", "repo": "muhsinnn/Jonas", "kind": "appeared"}
+{"ts": "2026-12-30T21:44:00Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "nvelkur/qwen3-stem-f16.gguf", "kind": "appeared"}
+{"ts": "2026-12-30T21:44:00Z", "base": "Qwen/Qwen3-4B-Instruct-2507", "repo": "vttanhdv/tipo-intent-qwen3-4b-v1.3", "kind": "appeared"}
+{"ts": "2026-12-30T21:44:00Z", "base": "Qwen/Qwen3-14B", "repo": "OrthoLLM/Qwen3-14B-Abliterated-GGUF", "kind": "appeared"}
+{"ts": "2026-12-30T21:44:00Z", "base": "Qwen/Qwen3-14B", "repo": "kaysinb/residual-disposition-adapters", "kind": "appeared"}
+{"ts": "2026-12-30T21:44:00Z", "base": "deepseek-ai/DeepSeek-R1", "repo": "Satyam-Singh/UniVerse-LLaVA-4-Ultra", "kind": "deleted"}
+{"ts": "2026-12-30T21:44:00Z", "base": "zai-org/GLM-5.3-Flash", "repo": "rexion-ai/rosetta-glm53-flash", "kind": "appeared"}
+{"ts": "2026-12-30T21:44:00Z", "base": "zai-org/GLM-5.2", "repo": "brandonmusic/GLM-5.2-NVFP4-TR3-Hybrid", "kind": "appeared"}
+{"ts": "2026-12-30T21:44:00Z", "base": "zai-org/GLM-5.2", "repo": "madeby561/GLM-5.2-MXFP8-NVFP4-NF3-Hybrid", "kind": "appeared"}
+{"ts": "2026-12-30T21:44:00Z", "base": "MiniMaxAI/MiniMax-M3.1-Flash", "repo": "OsaurusAI/MiniMax-M3.1-Flash-JANGHT1.9", "kind": "unlinked"}
+{"ts": "2026-12-30T21:44:00Z", "base": "google/gemma-4-31B-it", "repo": "unifiedenergy11/PhaseGemma4-31B", "kind": "appeared"}

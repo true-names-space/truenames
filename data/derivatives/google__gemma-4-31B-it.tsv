@@ -1369,6 +1369,7 @@ unidocs/Gemma4-E4B-Instruct-KD-Model	finetune	false	2026-07-20T04:08:14.000Z
 unified-analytics/ops-coach-gemma-4-31b-GGUF	quantized	false	2026-12-26T10:08:04.000Z
 unified-analytics/ops-coach-gemma-4-31b-MLX-4bit	quantized	false	2026-12-28T19:22:40.000Z
 unified-analytics/ops-coach-gemma-4-31b-MLX-8bit	quantized	false	2026-12-28T19:29:19.000Z
+unifiedenergy11/PhaseGemma4-31B	quantized	false	2026-12-30T17:00:15.000Z
 unsloth/gemma-4-31B-it	finetune	false	2026-03-31T13:56:14.000Z
 unsloth/gemma-4-31B-it-GGUF	quantized	false	2026-04-01T14:40:18.000Z
 unsloth/gemma-4-31B-it-NVFP4	quantized	false	2026-07-14T12:48:02.000Z

@@ -7153,6 +7153,7 @@ numen-tech/Qwen3-4B-Instruct-2507-heretic-noslop-GPTQ-Int4	quantized	false	2026-
 nununuuuun/lora_structeval_t_qwen3_4b	adapter	false	2026-03-01T13:32:57.000Z
 nur-dev/strata-native-lm	finetune	false	2026-09-04T20:50:13.000Z
 nuskonghou/wm-ppo	adapter	false	2026-11-10T12:21:32.000Z
+nvelkur/qwen3-stem-f16.gguf	adapter	false	2026-12-30T16:24:20.000Z
 nvidia/Nemotron-Research-GooseReason-4B-Instruct	finetune	false	2026-01-14T01:49:48.000Z
 nvidia/Privasis-Cleaner-4B	finetune	false	2026-06-08T05:53:52.000Z
 nyannkich/qwen3-4b-structured-output-lora-v2	adapter	false	2026-03-01T12:46:01.000Z
@@ -9116,6 +9117,7 @@ vsamuel/qwen3-4b-clinical-note-sft-run2-checkpoint-114	adapter	false	2026-08-24T
 vttanhdv/tammy-intent-qwen3-4b-v3.2	finetune	false	2026-12-08T08:08:15.000Z
 vttanhdv/tammy-intent-qwen3-4b-v3.5	finetune	false	2026-12-23T07:33:00.000Z
 vttanhdv/tipo-intent-qwen3-4b-v1.2	adapter	false	2026-11-30T04:36:30.000Z
+vttanhdv/tipo-intent-qwen3-4b-v1.3	adapter	false	2026-12-30T17:14:19.000Z
 vuongtsc/qwen3-4b-vi-gsm8k-agentic	adapter	false	2026-06-27T13:19:39.000Z
 walissoncasonatto/qwen3-4b-grounded-qa-lora	adapter	false	2026-10-30T23:23:50.000Z
 walz89/checkpoint-375-adapter	adapter	false	2026-08-12T18:12:19.000Z

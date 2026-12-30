@@ -352,6 +352,7 @@ r0b0tlab/GLM-5.3-Flash-EXL3-SAGE-2.25bpw	quantized	false	2026-09-20T19:44:06.000
 randomllama/GLM-5.3-Flash-DFlash2-SGLang-2x-DGX-Spark	finetune	false	2026-08-28T03:51:54.000Z
 rax4901/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-10-27T14:09:13.000Z
 rbinrs/GLM-5.3-Flash-ABLITERATED-NVFP4	quantized	false	2026-08-28T08:04:41.000Z
+rexion-ai/rosetta-glm53-flash	adapter	false	2026-12-30T17:24:22.000Z
 robertbschuette/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-10-11T22:22:47.000Z
 rwtd5150/GLM-5.3-Flash-oQ6-mtp	quantized	false	2026-11-16T15:13:19.000Z
 rwtd5150/GLM-5.3-Flash-oQ8-mtp	quantized	false	2026-11-18T03:07:40.000Z
