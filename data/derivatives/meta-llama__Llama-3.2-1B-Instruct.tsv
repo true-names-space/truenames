@@ -2806,6 +2806,7 @@ suayptalha/FastLlama-3.2-1B-Instruct	adapter	false	2024-12-07T08:15:22.000Z
 suayptalha/FastLlama-3.2-LoRA	adapter	false	2024-12-07T08:32:12.000Z
 sujay-belsare/anlp_a3_T5-base	adapter	false	2025-11-11T13:43:05.000Z
 sumitsays/Llama-3.2-1B-Instruct-Q8_0-GGUF	quantized	false	2025-09-23T11:33:07.000Z
+surenraju/Llama-3.2-1B-samsum-lora	adapter	false	2026-12-30T10:19:12.000Z
 suresh2001/llama-3.2-1b-instruct-finetuned	finetune	false	2025-07-03T13:25:59.000Z
 suresh2001/results	finetune	false	2025-07-03T11:54:15.000Z
 surya-ravindra/Llama-3.2-1B-Instruct-Q4_K_M-GGUF	quantized	false	2025-10-09T09:19:35.000Z

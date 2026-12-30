@@ -1945,6 +1945,7 @@ mpasila/Mistral-7B-Holodeck-1-Instruct-32k	merge	false	2024-04-12T09:27:40.000Z
 mpasila/Mistral-7B-Holodeck-1-Instruct-32k-exl2-4bpw	merge	false	2024-04-12T12:48:17.000Z
 mradermacher/Mistral-7B-Instruct-v0.2-GGUF	quantized	false	2024-09-11T04:08:35.000Z
 mradermacher/Mistral-7B-Instruct-v0.2-i1-GGUF	quantized	false	2024-09-11T08:37:51.000Z
+muhsinnn/Jonas	adapter	false	2026-12-30T12:26:20.000Z
 muradAgain/programmatic-adtech-llm-mistral7b	adapter	false	2026-03-15T00:36:38.000Z
 muskaanthawani/Enlighten_Instruct	adapter	false	2024-04-17T05:34:37.000Z
 mvrhsr/grounded-sql-mistral-7b	adapter	false	2026-05-09T13:55:43.000Z

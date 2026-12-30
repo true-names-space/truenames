@@ -148,6 +148,7 @@ Tileward-Inc/Tileward-GLM-5.3-Flash	quantized	false	2026-09-19T18:17:19.000Z
 Transl/Nested-MoE-GLM-5.3-Flash	finetune	false	2026-12-21T19:16:31.000Z
 Vaibhavhome30/GLM-5.3-Flash-GGUF	quantized	false	2026-08-26T20:30:28.000Z
 VillafiMe/GLM-5.3-Flash-FP4-Local	quantized	false	2026-10-23T09:55:22.000Z
+WinterCharm/nanobranch-glm53-flash	finetune	false	2026-12-30T05:04:54.000Z
 Xinfer/GLM-5.3-Flash-Xinfer	quantized	false	2026-12-11T21:20:45.000Z
 XopMC513/GLM-5.3-Flash-Heretic	finetune	false	2026-10-30T00:18:20.000Z
 YTan2000/GLM-5.3-Flash-TQ3_4S	quantized	false	2026-09-17T22:03:26.000Z

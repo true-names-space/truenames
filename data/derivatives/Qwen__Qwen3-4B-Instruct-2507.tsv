@@ -309,6 +309,7 @@ AliHaider1/PK-RestoQwen3-4B	adapter	false	2026-11-27T05:33:10.000Z
 AliesTaha/fable-traces	finetune	false	2026-07-03T21:55:50.000Z
 Alinaliz/labmate-qwen3-4b-lora	adapter	false	2026-12-09T08:17:43.000Z
 AmaLS367/Qwen3-4B-Instruct-2507-AmaFloat	finetune	false	2026-12-19T12:24:50.000Z
+Ameame1002/PRISMA	finetune	false	2026-12-24T18:48:02.000Z
 Amir64657/Nexora-4B-GGUF	quantized	false	2026-12-16T10:01:53.000Z
 Amir64657/Nexora-4B-LoRA	adapter	false	2026-12-16T09:22:54.000Z
 AmirMohseni/grpo-qwen3-4b-stem-lora	finetune	false	2025-09-24T10:32:00.000Z
@@ -2196,6 +2197,7 @@ OleksandrKotvytskyi/qwen3-4b-lora	adapter	false	2026-12-27T20:03:33.000Z
 Oleksii-Lasiichuk/qwen3-4b-ua-gec-lora	adapter	false	2026-12-16T19:14:44.000Z
 Ollie12304/melo-qwen3-4b-ft	adapter	false	2026-11-10T11:24:06.000Z
 OmTheLast/taj-mahal-history-tutor-4b-experimental	quantized	false	2026-09-22T13:39:27.000Z
+Omega-Factory/Qwen3-4B-Instruct-2507-Turbo-GGUF	quantized	false	2026-12-30T13:10:14.000Z
 OmniDimen/OmniDimen-2-4B-Emotion	finetune	false	2026-02-06T03:12:32.000Z
 OmniDimen/OmniDimen-V1.2-4B-Emotion	finetune	false	2025-11-15T02:18:51.000Z
 OmniDimen/OmniDimen-V1.5-4B-Emotion	finetune	false	2025-12-05T03:07:42.000Z
@@ -2969,6 +2971,8 @@ Trina-QwQ/wt-neko-instruct	quantized	false	2026-01-03T04:47:38.000Z
 TriusAI/kapteeni-v1-intuit	finetune	false	2026-09-25T23:17:52.000Z
 TriusAI/kapteeni-v1-meticulous	finetune	false	2026-09-25T23:13:41.000Z
 Tune0001/your-lora-repo	adapter	false	2026-02-25T06:00:27.000Z
+Tuwhy/Qwen3-4B-Instruct-2507-OPPD-FKL	finetune	false	2026-12-30T08:13:54.000Z
+Tuwhy/Qwen3-4B-Instruct-2507-OPSD-FKL	finetune	false	2026-12-30T15:10:14.000Z
 Ty-Yuki/dpo-qwen-cot-merged	finetune	false	2026-02-02T09:31:35.000Z
 Ty-Yuki/sft-dpo-qwen-cot-merged	finetune	false	2026-02-03T07:25:00.000Z
 Ty-Yuki/sft-qwen-cot-merged-only-mlp-len1024-dropout020	adapter	false	2026-03-01T06:49:45.000Z
@@ -3091,6 +3095,7 @@ Wlc7758/Qwen3-Sex	quantized	false	2026-09-03T09:41:26.000Z
 WokeAI/Tankie-4B-SFT-Warmup	finetune	false	2025-10-25T18:14:29.000Z
 WooYoungSeok/qwen3-4b-gsm8k-error-gen-step3048	finetune	false	2026-11-26T11:43:03.000Z
 WorkOffline/Qwen3-4B-Instruct-2507-GGUF	quantized	false	2026-11-06T13:03:18.000Z
+WtxwNs/FBS-Qwen3-4B	adapter	false	2026-12-30T12:39:37.000Z
 XKilin/05_lora-qwen3-4b-v4-r128-lr1e4-len1024-ep2	adapter	false	2026-02-07T09:51:56.000Z
 XKilin/06_double_dataset	adapter	false	2026-02-07T13:00:10.000Z
 XKilin/08_epoc2_etc	adapter	false	2026-02-07T22:30:25.000Z
@@ -8754,6 +8759,7 @@ tatsuji1962/qwen3-4b-structured-output-loralev.17	adapter	false	2026-02-22T07:16
 tatsuji1962/qwen3-4b-structured-output-loralev.18	adapter	false	2026-02-23T14:36:33.000Z
 tatsuji1962/qwen3-4b-structured-output-loralev.19	adapter	false	2026-02-24T08:48:01.000Z
 tatsuji1962/qwen3-4b-structured-output-loralev.20	adapter	false	2026-02-24T14:37:58.000Z
+tauseefau/alkindex-4b-GGUF	quantized	false	2026-12-03T19:20:41.000Z
 tawer12/qwen3-4b-sudoku-missing16-20-binary-rl	adapter	false	2026-09-18T02:04:22.000Z
 tc-llm/qwen3-4b-used-car-price-qlora	finetune	false	2026-05-08T02:04:31.000Z
 teaislife/Qwen3-4B-nl2fol	finetune	false	2026-09-10T23:56:11.000Z

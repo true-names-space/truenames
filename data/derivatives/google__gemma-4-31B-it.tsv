@@ -551,10 +551,10 @@ Youssofal/Gemma4-MTPLX-Optimized-Speed	quantized	false	2026-05-06T05:30:36.000Z
 ZeroOneAI/ZEO-Med-2	adapter	true	2026-07-27T05:18:56.000Z
 aaardpark/gemma-4-31B-it_aard-3bit	quantized	false	2026-04-12T07:32:28.000Z
 aaronday3/gemma-4-31B-it-FP8-Dynamic	quantized	false	2026-07-22T05:18:58.000Z
+abacusai/Smaug-gemma-4-31B-it-faithful	finetune	false	2026-12-19T14:59:06.000Z
+abacusai/Smaug-gemma-4-31B-it-faithful-guard	finetune	false	2026-12-26T20:07:02.000Z
+abacusai/Smaug-gemma-4-31B-it-injection-guard	finetune	false	2026-12-24T19:51:42.000Z
 abacusai/gemma-4-31B-it-GGUF	quantized	false	2026-12-29T17:55:04.000Z
-abacusai/gemma-4-31B-it-faithful	finetune	false	2026-12-19T14:59:06.000Z
-abacusai/gemma-4-31B-it-faithful-guard	finetune	false	2026-12-26T20:07:02.000Z
-abacusai/gemma-4-31B-it-injection-guard	finetune	false	2026-12-24T19:51:42.000Z
 achuthc1298/gemma4_llm_scs	adapter	false	2026-07-24T15:42:31.000Z
 acryl-aaai-lab/ALLM.H-Bv4-Gemma4-31B-BF16_FuriosaAI	finetune	true	2026-10-22T02:00:52.000Z
 actuaryai/judge-31b	adapter	false	2026-10-19T07:33:40.000Z
@@ -1052,6 +1052,7 @@ latentport/LPCompact-Gemma-4-31B-it	finetune	false	2026-11-17T20:24:58.000Z
 latkes/rankalign-v7-gemma-4-31B-it-d2.14-e0-humaneval-v2.1correct-upper-all-p0-nv1-ng1-cft-lo0.1-fix1	finetune	false	2026-05-25T21:55:43.000Z
 lcu0312/gemma-4-31B-it-AWQ-4bit	quantized	false	2026-04-03T09:47:13.000Z
 lessans/gemma-4-31B-it-uncensored	finetune	false	2026-04-18T10:49:26.000Z
+leviamoni/bu-gemma4-31b-grpo	quantized	false	2026-12-30T09:26:50.000Z
 libraos/Gemma-4-31B-IT-NVFP4	quantized	false	2026-07-16T17:43:20.000Z
 libraos/gemma-4-31B-it-int4-AutoRound	quantized	false	2026-06-08T16:07:21.000Z
 lierseleow/gemma-4-31B-it-bnb-4bit	quantized	false	2026-08-23T08:49:15.000Z
@@ -1263,6 +1264,7 @@ royshao/gemma-4-31B-usecases	adapter	false	2026-05-28T13:32:28.000Z
 royshao/gemma-4-31B-userguide	adapter	false	2026-05-29T14:19:48.000Z
 s3dev-ai/gemma-4-31B-it-gguf	quantized	false	2026-04-11T09:21:46.000Z
 safwanahmadkhan/gemma-4-31B-it-8bit-mlx-FP16	quantized	false	2026-08-04T15:31:02.000Z
+salahbadd/yemai-llm-rag	adapter	false	2026-12-30T13:01:51.000Z
 salesforce-sovereign-intelligence/SOV-Omni-1-Mini	finetune	false	2026-11-30T05:39:12.000Z
 salfatigroup/Huihui-gemma-4-31B-it-abliterated-v2	finetune	false	2026-04-18T17:50:22.000Z
 samstrick0/gemma-4-31B-it-The-DECKARD-HERETIC-UNCENSORED-Thinking	finetune	false	2026-05-17T17:28:10.000Z

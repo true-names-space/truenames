@@ -7,6 +7,7 @@
 APMIC/ACE-3-26B-A4B-Preview	finetune	true	2026-10-07T02:25:58.000Z
 APMIC/ACE-3-F-26B-A4B	finetune	true	2026-08-20T03:37:07.000Z
 ASUS-OCIS/Gemma-4-26B-A4B-ZenniAgent-GGUF	finetune	true	2026-12-17T02:50:35.000Z
+AXERA-TECH/Gemma-4-26B-A4B-it-AX8860-llama.cpp	quantized	false	2026-12-30T13:04:51.000Z
 AbteeXAILab/lumynax-infused-gemma4-26b-a4b-gguf	quantized	false	2026-05-09T08:12:54.000Z
 AdvRahul/gemma-4-26B-A4B-it-mlx-4Bit	quantized	false	2026-04-18T22:01:40.000Z
 AiAF/gemma-4-26B-A4B-it_GGUF	quantized	false	2026-04-12T12:59:00.000Z
@@ -159,6 +160,7 @@ HauhauCS/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-05-14T
 HentaiP/Gemma-4-26B-A4B-it-JANG_4M-GGUF	quantized	false	2026-07-09T02:56:20.000Z
 HilbertRaum/gemma-4-26B-A4B-it-qat-q4_0-GGUF	quantized	false	2026-12-06T17:17:32.000Z
 HivenetQuant/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-08-11T14:03:54.000Z
+HumanFrontierLabs/Anansi-Partner-Gemma-26B	finetune	false	2026-12-30T15:38:12.000Z
 Huy552/Flame-1T	finetune	false	2026-11-26T09:09:16.000Z
 INCModel4/gemma-4-26B-A4B-it-W4A16-AutoRound	quantized	false	2026-11-03T05:53:23.000Z
 Igor282/gemma4-26b-a4b-it-pruned-ru-en-gguf	quantized	false	2026-11-10T05:12:25.000Z
@@ -625,6 +627,7 @@ dennisonb/gemma-4-26b-a4b-it-au-v4-adapter	adapter	false	2026-07-05T16:15:40.000
 dennisonb/gemma-4-26b-a4b-it-au-v4-gguf	adapter	false	2026-07-05T16:16:12.000Z
 dennisonb/gemma-4-26b-a4b-it-au-v5-adapter	adapter	false	2026-07-05T16:18:51.000Z
 dennisonb/gemma-4-26b-a4b-it-au-v5-gguf	adapter	false	2026-07-05T16:19:11.000Z
+deshihito/gemma-4-26B-A4B-N2.4B-preview	finetune	false	2026-12-30T05:19:14.000Z
 deucebucket/Gemma-4-26B-A4B-it-Cerebellum-GGUF	quantized	false	2026-05-01T15:13:50.000Z
 deucebucket/Gemma-4-26B-A4B-it-Cerebellum-v6-GGUF	quantized	false	2026-05-01T18:29:18.000Z
 dhruvil237/gemma-4-26B-A4B-it-W4A16	quantized	false	2026-04-09T06:58:13.000Z
@@ -909,6 +912,11 @@ neorayden/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-05-17T19:39:21
 netprojects/gemma-4-26B-A4B-it-LayerFit-MLX-2.5bit	quantized	false	2026-11-29T05:56:34.000Z
 netprojects/gemma-4-26B-A4B-it-LayerFit-MLX-3bit	quantized	false	2026-11-29T05:54:34.000Z
 netprojects/gemma-4-26B-A4B-it-LayerFit-MLX-4bit	quantized	false	2026-11-29T05:52:03.000Z
+netprojects/gemma-4-26B-A4B-it-LayerFit-TCQ-MLX-2.5bit	quantized	false	2026-12-30T10:05:27.000Z
+netprojects/gemma-4-26B-A4B-it-LayerFit-TCQ-MLX-2.5bit-text	quantized	false	2026-12-30T12:52:49.000Z
+netprojects/gemma-4-26B-A4B-it-LayerFit-TCQ-MLX-3.5bit	quantized	false	2026-12-30T09:51:01.000Z
+netprojects/gemma-4-26B-A4B-it-LayerFit-TCQ-MLX-3bit	quantized	false	2026-12-30T09:58:40.000Z
+netprojects/gemma-4-26B-A4B-it-LayerFit-TCQ-MLX-4bit	quantized	false	2026-12-30T09:43:01.000Z
 neyo8826/gemma-4-26B-A4B-it-abliterix	finetune	false	2026-04-25T11:31:51.000Z
 niatheelf777/xiaofeiyu-26b-a4b	quantized	false	2026-11-16T12:33:38.000Z
 nightmedia/gemma-4-26B-A4B-it-mxfp8-mlx	quantized	false	2026-04-02T19:38:06.000Z
@@ -1029,6 +1037,7 @@ shubhamsaboo111/gemma-4-26B-A4B-it-laptop-E64-GGUF	quantized	false	2026-12-03T06
 sitten1/gemma-4-26B-A4B-it-uncensored	finetune	false	2026-04-08T20:36:11.000Z
 sjoe1244/gemma-4-26B-A4B-it-ultra-uncensored-heretic-exl3-4.00bpw-h6	quantized	false	2026-05-01T23:40:54.000Z
 smoothovalrock/Gemma-4-13B-A4B-Plato-v1-Heretic-Uncensored-GGUF	quantized	false	2026-12-27T02:49:08.000Z
+smoothovalrock/Gemma-4-13B-A4B-Plato-v2-8GB-UD-IQ2_XXS-GGUF	quantized	false	2026-12-30T13:01:41.000Z
 smoothovalrock/Gemma-4-26B-A4B-Plato-v1-Heretic-Uncensored-GGUF	quantized	false	2026-12-27T02:47:56.000Z
 soilore/Gemma-4-26B-A4B-Rewind-Deltas	finetune	false	2026-12-08T22:40:22.000Z
 solarpush/push-26b	quantized	false	2026-10-20T19:56:10.000Z

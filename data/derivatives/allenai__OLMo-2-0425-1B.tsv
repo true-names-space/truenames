@@ -41,6 +41,10 @@ allenai/Bolmo-1B-Stage1	finetune	false	2026-08-26T13:16:56.000Z
 allenai/OLMo-2-0425-1B-GGUF	quantized	false	2025-04-30T18:15:18.000Z
 allenai/OLMo-2-0425-1B-SFT	finetune	false	2025-04-24T21:04:53.000Z
 armandosds/Olmo-2-1b-kzq	finetune	false	2026-11-09T01:53:50.000Z
+arzaan789/olmo2-1b-base-gguf	quantized	false	2026-12-30T06:48:15.000Z
+arzaan789/olmo2-1b-data-analyst	quantized	false	2026-12-30T07:03:02.000Z
+arzaan789/olmo2-1b-instruct	quantized	false	2026-12-30T06:50:18.000Z
+arzaan789/olmo2-1b-instruct-data-analyst-merge	quantized	false	2026-12-30T07:16:00.000Z
 burnedinthesky/gpt2-olmo2-1b-warm120-ot-muon-lr4e-3-tok401k-seq1024-cos-wu5-485335	merge	false	2026-10-02T06:49:51.000Z
 cantgetpastmesa/pro12-ptq-OLMo-2-0425-1B-gptq	finetune	false	2026-12-01T20:21:10.000Z
 epsarabamoun/OLMo-2-1B-corrigible	finetune	false	2026-11-24T04:17:26.000Z
