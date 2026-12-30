@@ -551,6 +551,7 @@ Youssofal/Gemma4-MTPLX-Optimized-Speed	quantized	false	2026-05-06T05:30:36.000Z
 ZeroOneAI/ZEO-Med-2	adapter	true	2026-07-27T05:18:56.000Z
 aaardpark/gemma-4-31B-it_aard-3bit	quantized	false	2026-04-12T07:32:28.000Z
 aaronday3/gemma-4-31B-it-FP8-Dynamic	quantized	false	2026-07-22T05:18:58.000Z
+abacusai/gemma-4-31B-it-GGUF	quantized	false	2026-12-29T17:55:04.000Z
 abacusai/gemma-4-31B-it-faithful	finetune	false	2026-12-19T14:59:06.000Z
 abacusai/gemma-4-31B-it-faithful-guard	finetune	false	2026-12-26T20:07:02.000Z
 abacusai/gemma-4-31B-it-injection-guard	finetune	false	2026-12-24T19:51:42.000Z
@@ -911,11 +912,11 @@ hectorruiz9/Llama-abadalabs-hectron	quantized	false	2026-05-04T16:51:21.000Z
 hirotakahiraki/gemma-4-31B-it-qlora-rft-shorttrans	adapter	false	2026-11-25T03:05:06.000Z
 hirundo-io/gemma-4-31B-it-hardened	finetune	true	2026-05-05T11:39:35.000Z
 hiwaifu-research/Crystal-31B-RL	finetune	false	2026-10-19T00:27:23.000Z
-hletrd/gemma-4-31B-it-Uncensored	finetune	false	2026-12-24T06:20:15.000Z
-hletrd/gemma-4-31B-it-Uncensored-GGUF	quantized	false	2026-12-19T02:10:01.000Z
-hletrd/gemma-4-31B-it-Uncensored-MLX-4bit	quantized	false	2026-12-19T04:33:37.000Z
-hletrd/gemma-4-31B-it-Uncensored-MLX-8bit	quantized	false	2026-12-19T04:12:29.000Z
-hletrd/gemma-4-31B-it-Uncensored-NVFP4	quantized	false	2026-12-19T04:48:06.000Z
+hletrd/gemma-4-31B-it-Uncensored	finetune	true	2026-12-24T06:20:15.000Z
+hletrd/gemma-4-31B-it-Uncensored-GGUF	quantized	true	2026-12-19T02:10:01.000Z
+hletrd/gemma-4-31B-it-Uncensored-MLX-4bit	quantized	true	2026-12-19T04:33:37.000Z
+hletrd/gemma-4-31B-it-Uncensored-MLX-8bit	quantized	true	2026-12-19T04:12:29.000Z
+hletrd/gemma-4-31B-it-Uncensored-NVFP4	quantized	true	2026-12-19T04:48:06.000Z
 hlililililili/Gemma-4-31B-it-abliterated	quantized	false	2026-04-10T09:27:29.000Z
 hotdogs/gemma4-31b-opus-lora	adapter	false	2026-05-03T00:16:58.000Z
 hugg1ngfac3/gemma-4-31B-it-FP8	quantized	false	2026-06-18T23:53:59.000Z
@@ -957,6 +958,8 @@ jkim96/gemma-4-31B-it-DASHQ-INT4-g32	quantized	false	2026-05-11T14:10:41.000Z
 jkim96/gemma-4-31B-it-DASHQ-INT4-g64	quantized	false	2026-05-11T12:57:26.000Z
 jkim96/gemma-4-31B-it-DASHQ-Q2-GGUF	quantized	false	2026-10-02T05:36:59.000Z
 jmbell88/Gemma-4-31B-Coyote	quantized	false	2026-11-28T23:39:54.000Z
+jonpark0/gemma-4-31B-it-korean-medicine-lora	adapter	false	2026-12-29T15:31:08.000Z
+jonpark0/gemma-4-31B-it-korean-medicine-lora-v2	adapter	false	2026-12-29T17:46:10.000Z
 joshycodes/eqh-gemma4-31b-calm-s0-lora	adapter	false	2026-10-05T11:47:31.000Z
 joshycodes/eqh-gemma4-31b-calmh-s0-lora	adapter	false	2026-10-05T14:17:49.000Z
 joshycodes/eqh-gemma4-31b-neut-s0-lora	adapter	false	2026-10-05T11:47:15.000Z
@@ -1159,6 +1162,7 @@ musashi2026/Gemma-4-31B-JP-VanillaChan-v3	finetune	false	2026-12-09T22:43:17.000
 musashi2026/Gemma-4-31B-JP-VanillaChan-v3-GGUF	quantized	false	2026-12-09T23:09:40.000Z
 nabin2004/AOS-gemma4-31b-manim-merged	finetune	false	2026-07-29T13:38:08.000Z
 nabin2004/AOS-gemma4-31b-manim-sft	adapter	false	2026-07-29T07:11:31.000Z
+nabshah/Gemma-4-31B-it-GGUF-9.5G-MCKP-QAD	quantized	false	2026-12-29T19:08:20.000Z
 naenghoon/gemma-4-31b-naebu-Korea-Law.Q5_K_M	quantized	false	2026-04-21T11:20:27.000Z
 naiss-se/ting-gemma4-31b-v1	adapter	false	2026-12-06T12:47:40.000Z
 namangautam100/Gemma-4-31B-IT-NVFP4	quantized	false	2026-04-12T16:14:02.000Z
@@ -1248,6 +1252,7 @@ richardyoung/gemma-4-31B-it-GMPOA-heretic	finetune	true	2026-11-06T01:51:37.000Z
 richardyoung/gemma-4-31B-it-MPOA-heretic	finetune	true	2026-11-05T13:08:32.000Z
 richardyoung/gemma-4-31B-it-SOM-heretic	finetune	true	2026-11-05T18:51:54.000Z
 risk-magician/gemma-4-31B-it-QuaRot-Q8R.amxq	quantized	false	2026-09-29T09:23:42.000Z
+rjevans/Gemma-4-31B-IT-NVFP4	quantized	false	2026-12-30T03:39:47.000Z
 rk35784/G4-MeroMero-v2-31B	finetune	false	2026-08-17T06:12:08.000Z
 rnagabh/gemma4-vision-encoder	finetune	false	2026-04-03T20:02:50.000Z
 robinwang24/gemma-31b-text-to-sql-repro	finetune	false	2026-10-06T23:46:14.000Z

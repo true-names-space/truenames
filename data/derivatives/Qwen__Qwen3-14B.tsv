@@ -209,6 +209,7 @@ Kalana/multilingual-sft-qwen-3-14b-hindi	adapter	true	2026-08-26T03:26:14.000Z
 Kalana/multilingual-sft-qwen-3-14b-india-combined	adapter	true	2026-08-26T03:42:19.000Z
 Kalana/multilingual-sft-qwen-3-14b-odia	adapter	true	2026-08-26T03:28:25.000Z
 Kalana/multilingual-sft-qwen-3-14b-punjabi	adapter	true	2026-08-26T03:27:27.000Z
+Kawlyn/qwen3-14b-dflash2-q4_k_m-loom	quantized	false	2026-12-30T01:45:24.000Z
 Kieran2828/Qwen3-14B-Q4_K_M-GGUF	quantized	false	2025-05-04T23:50:37.000Z
 KingJet999/Moxie0.2-14B-T4-preview	quantized	false	2026-12-01T00:22:47.000Z
 Kiss-Kiss-K/mt-max-leez	finetune	false	2025-05-30T18:23:33.000Z

@@ -213,6 +213,7 @@ LeaderboardModel1/gpt-oss-20b-AutoRound-MXFP4-RTN	quantized	false	2026-06-04T10:
 LeaderboardModel1/gpt-oss-20b-AutoRound-MXFP8	quantized	false	2026-08-21T17:37:10.000Z
 LeaderboardModel1/gpt-oss-20b-AutoRound-NVFP4-RTN	quantized	false	2026-06-05T11:18:19.000Z
 LeaderboardModel1/gpt-oss-20b-AutoRound-W4A16-RTN	quantized	false	2026-06-05T08:46:41.000Z
+LeonidX1234/Dimka10Model	finetune	false	2026-12-29T22:38:55.000Z
 Li-Hao/gpt-oss-20b-multilingual-reasoner	finetune	false	2025-09-05T03:05:53.000Z
 LibraxisAI/gpt-oss-20b-mlx-mxfp4	quantized	false	2026-01-14T11:33:58.000Z
 Lobus22/Lidya-Natalia-1.5-20B	adapter	false	2026-10-05T08:21:16.000Z
@@ -1195,6 +1196,7 @@ myogen/myogen-gpt-oss-20b	adapter	false	2025-09-10T23:36:44.000Z
 myogen/myogen-orpo-lora	adapter	false	2025-09-10T23:08:54.000Z
 myothiha/gpt-oss-20b-intent-classifier	finetune	false	2025-11-20T14:55:10.000Z
 naazimsnh02/gpt-oss-20b-aac-abbrev-lora	adapter	false	2026-12-11T18:40:53.000Z
+narasimha-17/Neonic-Pico-22B	finetune	false	2026-12-30T03:53:06.000Z
 narcolepticchicken/gpt-oss20b-contracts	quantized	false	2025-09-10T00:33:44.000Z
 narendra747/gpt-oss-20b-nvfp4	finetune	false	2026-07-17T14:08:25.000Z
 narukijima/connector-mini-v1	finetune	false	2025-08-08T19:42:16.000Z

@@ -1,5 +1,4 @@
 0xSojalSec/MiMo-V2.6-Flash-RL-Uncensored-Heretic-LoRA-GGUF	adapter	false	2026-09-25T00:08:29.000Z
-AlazarM/MiMo-V2.6-Flash-RL-MLX-4bit	quantized	false	2026-09-22T01:29:08.000Z
 Avifenesh/MiMo-V2.6-Flash-RL-NVFP4	quantized	false	2026-09-22T00:51:54.000Z
 AxionML/MiMo-V2.6-Flash-RL-NVFP4	quantized	false	2026-09-29T17:56:58.000Z
 Baekpica/MiMo-V2.6-Flash-RL-Mixed-Quant-GGUF	quantized	false	2026-09-22T03:34:24.000Z
@@ -22,7 +21,7 @@ dealignai/MiMo-V2.6-Flash-RL-ABLITERATED	finetune	false	2026-09-22T13:49:52.000Z
 dealignai/MiMo-V2.6-Flash-RL-UNCENSORED	quantized	false	2026-09-22T13:49:52.000Z
 drowzeys/MiMo-V2.6-Flash-RL-Abliterated	quantized	true	2026-09-23T16:25:11.000Z
 ggml-org/MiMo-V2.6-Flash-RL-GGUF	quantized	false	2026-09-22T06:17:29.000Z
-hletrd/MiMo-V2.6-Flash-RL-Uncensored-GGUF	quantized	false	2026-12-02T17:21:52.000Z
+hletrd/MiMo-V2.6-Flash-RL-Uncensored-GGUF	quantized	true	2026-12-02T17:21:52.000Z
 immanuelpeter/MiMoViT-2.6-Flash	finetune	false	2026-10-23T02:13:09.000Z
 infosave/MiMo-V2.6-Flash-RL-cmf	quantized	false	2026-09-24T14:17:42.000Z
 jedisct1/MiMo-V2.6-Flash-RL-GGUF-100K	quantized	false	2026-09-22T18:58:01.000Z

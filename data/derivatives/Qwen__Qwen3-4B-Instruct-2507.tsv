@@ -2250,6 +2250,8 @@ Pranavz/qwen-4b-2507-rp-mahou-nsfw	finetune	false	2026-04-30T19:36:36.000Z
 Pricile/cassava-rca-detective	adapter	false	2026-08-08T14:21:44.000Z
 PrinceAlhassanNasamu/tekyerema-1-native-v2-tool-pilot	finetune	false	2026-09-05T00:06:36.000Z
 PrinceAlhassanNasamu/tekyerema-1-v2-tool-pilot	finetune	false	2026-09-06T07:52:44.000Z
+PrivateSchool/tuition-extractor-qwen3-4b	finetune	false	2026-12-29T23:50:00.000Z
+PrivateSchool/web-fact-verifier-qwen3-4b	finetune	false	2026-12-29T23:48:09.000Z
 Privoid-ai/Privoid-Redact-4B-GGUF	quantized	false	2026-10-17T07:16:47.000Z
 Privoid-ai/Privoid-Triage-4B-Preview-GGUF	quantized	false	2026-10-24T17:02:12.000Z
 ProKope-AI/ProKope-SecAudit-4B	finetune	true	2026-11-23T01:16:58.000Z
@@ -4600,6 +4602,7 @@ finnianx/Libertas-4b	quantized	false	2026-05-13T22:03:49.000Z
 fireball-nlp/fireball-qwen3-4b-lora-10k	adapter	false	2026-06-17T00:15:14.000Z
 fischkas09/peptide-chat-qwen3	adapter	false	2026-01-20T13:29:02.000Z
 fitzypopper/Anon-4B-Instruct	adapter	false	2026-11-24T17:57:43.000Z
+fjeanson/mistralai-Mistral-7B-Instruct-v0.3	finetune	false	2026-12-14T20:31:25.000Z
 fjolsvin/thinking-2507-heretic-4b-tiiny-distill	finetune	false	2026-11-24T15:52:28.000Z
 flaviovicentinilhp2025/qwen3-4b-banking-qlora-v1-seed123	adapter	false	2026-04-26T21:41:09.000Z
 flaviovicentinilhp2025/qwen3-4b-banking-qlora-v1-seed42	adapter	false	2026-04-26T20:34:19.000Z
@@ -5134,10 +5137,9 @@ hitsuji0251/260207	adapter	false	2026-02-07T14:49:43.000Z
 hkawaguc/dpo-qwen-cot-merged	finetune	false	2026-02-05T11:33:54.000Z
 hksharma2004/citeqa-qwen3-4b-grpo-h1-wc	finetune	false	2026-12-07T20:55:35.000Z
 hksharma2004/citeqa-qwen3-4b-sft	finetune	false	2026-12-07T17:50:53.000Z
-hletrd/Qwen3-4B-Instruct-2507-Uncensored	finetune	false	2026-12-23T05:22:46.000Z
-hletrd/Qwen3-4B-Instruct-2507-Uncensored-GGUF	quantized	false	2026-12-18T20:07:16.000Z
-hletrd/Qwen3-4B-Instruct-2507-Uncensored-MLX-4bit	quantized	false	2026-12-18T19:39:38.000Z
-hletrd/Qwen3-4B-Instruct-2507-Uncensored-MLX-8bit	quantized	false	2026-12-18T19:42:02.000Z
+hletrd/Qwen3-4B-Instruct-2507-Uncensored-GGUF	quantized	true	2026-12-18T20:07:16.000Z
+hletrd/Qwen3-4B-Instruct-2507-Uncensored-MLX-4bit	quantized	true	2026-12-18T19:39:38.000Z
+hletrd/Qwen3-4B-Instruct-2507-Uncensored-MLX-8bit	quantized	true	2026-12-18T19:42:02.000Z
 hmdmahdavi/olympiad-curated-qwen3-4b-instruct-gc-5ep	finetune	false	2026-02-22T23:18:56.000Z
 hmdmahdavi/olympiad-curated-qwen3-4b-thinking-distill-30b-5ep	finetune	false	2026-02-23T23:54:02.000Z
 hmdmahdavi/olympiad-curated-qwen3-4b-thinking-distill-30b-5ep-ablation	finetune	false	2026-02-25T02:01:48.000Z
@@ -5394,6 +5396,7 @@ ianyang02/ppo_model_qwen3-4b_aita_h200_2	adapter	false	2025-11-20T07:29:52.000Z
 ianyang02/ppo_model_qwen3-4b_aita_h200_one_ex	finetune	false	2026-01-21T02:32:21.000Z
 ianyang02/ppo_model_qwen3-4b_aita_h200_yta_nta_3	adapter	false	2025-12-11T08:56:37.000Z
 ianyang02/ppo_model_qwen3-4b_aita_h200_yta_nta_balanced	adapter	false	2026-01-07T01:57:45.000Z
+icap-ink/HONEY-BADGER-0.2-4b	quantized	false	2026-12-29T20:54:37.000Z
 ichara/dpo-qwen-cot-merged	finetune	false	2026-02-08T06:03:33.000Z
 ichetandhembre/Qwen3-4B-Instruct-2507-PII-RL	adapter	false	2026-05-18T14:13:55.000Z
 ichetandhembre/Qwen3-4B-Instruct-2507-PII-SFT-LoRA	adapter	false	2026-07-03T07:10:16.000Z
@@ -9235,6 +9238,8 @@ y1001/Qwen3-4B-Instruct-2507-LoRA-XU	finetune	false	2025-12-06T13:19:34.000Z
 yabiku1983/my-upload-token-20260227-001	adapter	false	2026-02-26T23:58:09.000Z
 yabiku1983/my-upload-token-20260301-999	adapter	false	2026-03-01T12:54:14.000Z
 yabiku1983/my-upload-token-20260302	adapter	false	2026-03-01T20:36:22.000Z
+yablokolabs/Yabloko-FDE-4B	adapter	false	2026-12-29T19:07:32.000Z
+yablokolabs/Yabloko-Sales-4B	adapter	false	2026-12-29T19:07:27.000Z
 yagi-eng/qwen3-4b-structured-yagi-3	adapter	false	2026-02-08T09:48:40.000Z
 yamaTK/dpo-qwen-y-v35	finetune	false	2026-02-27T04:42:19.000Z
 yamaTK/dpo-qwen-y-v35-v2	finetune	false	2026-02-27T06:05:43.000Z

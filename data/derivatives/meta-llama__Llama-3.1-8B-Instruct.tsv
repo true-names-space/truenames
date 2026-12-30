@@ -2645,6 +2645,7 @@ Xiaojian9992024/Llama3.1-8B-UltraMedical-TIES-Exp-25.02	merge	false	2025-02-20T2
 XiaoyuWen/MAGIC-Llama3.1-8B-Instruct	finetune	false	2026-02-02T02:21:57.000Z
 Xkev/Llama-3.1-8B-Instruct-multihop-BES	finetune	false	2026-05-18T08:18:23.000Z
 Xx-Vexento-xX/security-testing-agent-lora	adapter	false	2026-05-31T21:34:41.000Z
+Xylolabs/Llama-3.1-8B-Instruct-CoreML	quantized	false	2026-12-30T01:02:59.000Z
 Xylolabs/Llama-3.1-8B-Instruct-GGUF	quantized	false	2026-11-14T21:08:40.000Z
 Xylolabs/Llama-3.1-8B-Instruct-MLX-3bit	quantized	false	2026-12-05T14:53:04.000Z
 Xylolabs/Llama-3.1-8B-Instruct-MLX-4bit	quantized	false	2026-11-26T22:07:49.000Z
