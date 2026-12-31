@@ -27,7 +27,7 @@ mmrech/florence2-pitvqa-finetuned	adapter	false	2026-01-11T08:27:51.000Z
 mmrech/florence2_output	adapter	false	2026-01-11T08:27:49.000Z
 onnx-community/Florence-2-base	quantized	false	2024-06-21T23:25:59.000Z
 peeache/Florence2-LoRA-r32-a64-KvasirVQAx1	adapter	true	2025-09-01T17:50:34.000Z
-phonsobon/Images_captioning_fine_tune_Florence-2-base	adapter	false	2026-07-12T09:21:03.000Z
+phonsobon/Images_captioning_fine_tune_Florence-2-base	adapter	true	2026-07-12T09:21:03.000Z
 sahilnishad/Florence-2-FT-DocVQA	finetune	false	2024-11-02T19:40:39.000Z
 thaidinhz1/kie-receipt-florence2-lora	adapter	false	2026-06-12T13:59:18.000Z
 webnn/Florence-2-base	quantized	false	2025-11-18T08:51:46.000Z

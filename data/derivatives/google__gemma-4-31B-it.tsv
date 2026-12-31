@@ -21,7 +21,7 @@ Anbeeld/gemma-4-31B-it-DSpark-GGUF	finetune	false	2026-09-07T03:52:31.000Z
 AnonymousPersonality/clean-room-personality-gemma4-31b	adapter	false	2026-10-31T23:50:31.000Z
 AnonymousPersonality/ocean-s2-personality-lora	adapter	false	2026-11-14T16:52:27.000Z
 AnonymousPersonality/personality-profile-lora	adapter	false	2026-09-26T02:17:44.000Z
-ApocalypseParty/G4-31B-configCA	merge	false	2026-07-26T10:36:17.000Z
+ApocalypseParty/G4-31B-configCA	finetune	false	2026-07-26T10:36:17.000Z
 Arkonyx/soo-gemma4-31b-l32	adapter	false	2026-10-21T22:46:05.000Z
 Ashlyn4202025/gemma4-31b-w4a8-dflash	quantized	false	2026-10-20T19:18:08.000Z
 AtelierElula/colk-rp-v03	adapter	false	2026-10-26T13:59:58.000Z

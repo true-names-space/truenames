@@ -160,7 +160,7 @@ HauhauCS/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-05-14T
 HentaiP/Gemma-4-26B-A4B-it-JANG_4M-GGUF	quantized	false	2026-07-09T02:56:20.000Z
 HilbertRaum/gemma-4-26B-A4B-it-qat-q4_0-GGUF	quantized	false	2026-12-06T17:17:32.000Z
 HivenetQuant/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-08-11T14:03:54.000Z
-HumanFrontierLabs/Anansi-Partner-Gemma-26B	finetune	false	2026-12-30T15:38:12.000Z
+HumanFrontierLabs/Anansi-Partner-Gemma-26B	quantized	false	2026-12-30T15:38:12.000Z
 Huy552/Flame-1T	finetune	false	2026-11-26T09:09:16.000Z
 INCModel4/gemma-4-26B-A4B-it-W4A16-AutoRound	quantized	false	2026-11-03T05:53:23.000Z
 Igor282/gemma4-26b-a4b-it-pruned-ru-en-gguf	quantized	false	2026-11-10T05:12:25.000Z
@@ -501,6 +501,7 @@ arunprasath/gemma4-cpu-moe-gguf	quantized	false	2026-06-30T06:04:33.000Z
 asf0/gemma-4-26B-A4B-it-GSQ-W4A16	quantized	false	2026-12-25T02:15:54.000Z
 ashish-soni08/gemma-4-26b-a4b-scriptdiff-lora	adapter	false	2026-12-05T20:16:24.000Z
 assix-research/jev-system1-gemma4-26b-decide	finetune	false	2026-10-15T00:01:23.000Z
+atlantica/atlantica-1.0	finetune	false	2026-12-03T22:47:56.000Z
 atlas-institute/gemma26b-offsec-coder-gguf	finetune	false	2026-09-13T10:30:20.000Z
 atlas-institute/gemma4-26b-a4b-code-trainer-aggressive	adapter	false	2026-09-10T20:36:43.000Z
 atlas-institute/gemma4-26b-a4b-code-trainer-aggressive-full1	adapter	false	2026-09-11T08:37:04.000Z
@@ -1054,6 +1055,7 @@ spicyricecaker/gemma-4-26B-A4B-it-Q4_K_M-GGUF	quantized	false	2026-04-19T23:14:1
 ssfdre38/ava	quantized	false	2026-11-18T06:54:13.000Z
 ssfdre38/gemma4.5-turbo-gguf	quantized	false	2026-11-25T04:06:34.000Z
 ssv555/gemma-4-26B-A4B-it	quantized	false	2026-12-06T15:57:16.000Z
+standardgaussian/maple-26b	finetune	false	2026-12-30T11:43:43.000Z
 stargateworks/gemma-4-26B-A4B-it-Q6_K-GGUF	quantized	false	2026-11-18T15:10:50.000Z
 steampunque/gemma-4-26B-A4B-it-MP-GGUF	quantized	false	2026-04-04T17:53:12.000Z
 stefanj0/rail-narrator-math-26b-a4b	adapter	false	2026-12-02T14:49:10.000Z

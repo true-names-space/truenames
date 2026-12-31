@@ -586,6 +586,7 @@ soocy/ROCKS.D.XEBEC	finetune	false	2025-08-18T15:14:48.000Z
 staccs/gpt-oss-120b-Qwencoin	quantized	false	2026-12-01T20:19:54.000Z
 syntaxgeek/gpt-oss-120b-mlx-4Bit	quantized	false	2026-02-26T04:23:06.000Z
 tb2022/my-new-model-3	finetune	false	2025-07-02T10:31:32.000Z
+tensorwire/gpt-oss-120b-mxfp4	quantized	false	2026-12-31T02:20:43.000Z
 tiny-random/gpt-oss	finetune	false	2025-08-06T05:15:26.000Z
 tiny-random/gpt-oss-bf16	finetune	false	2025-08-06T05:16:47.000Z
 tiny-random/gpt-oss-mxfp4	quantized	false	2025-08-06T07:32:39.000Z

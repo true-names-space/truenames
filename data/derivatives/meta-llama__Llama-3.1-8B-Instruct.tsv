@@ -145,6 +145,7 @@ Alelcv27/Llama3.1-8B-NuSlerp-v1	merge	false	2026-02-05T14:45:35.000Z
 Alelcv27/Llama3.1-8B-Ties-v1	merge	false	2026-02-05T09:41:13.000Z
 Alfikun/natsumura-storytelling-rp-1.0-llama-3.1-8b	finetune	false	2026-05-27T16:57:08.000Z
 AlicanKiraz0/Cybersecurity-BaronLLM_Offensive_Security_LLM_Q6_K_GGUF	quantized	false	2025-01-21T03:41:56.000Z
+AlienHu/salvio-stage-2	adapter	false	2026-11-28T02:17:34.000Z
 AlignmentResearch/hr_sdf_exclude_Llama-3.1-8B-Instruct_v1	adapter	false	2025-12-14T07:33:03.000Z
 AlignmentResearch/hr_sdf_whitespace_extra_Llama-3.1-8B-Instruct_v1	adapter	false	2025-12-14T16:26:05.000Z
 AlignmentResearch/hr_sdf_whitespace_long_Llama-3.1-8B-Instruct_v1	adapter	false	2025-12-14T16:26:17.000Z
@@ -3564,6 +3565,7 @@ carlosdimare/clascon	adapter	false	2024-10-05T12:45:03.000Z
 carsenk/flippa-v6	adapter	false	2024-08-24T13:46:39.000Z
 carson-sweet/wiley-rogue-llama8b-v1-u200	adapter	true	2026-10-08T02:07:13.000Z
 cassuto/Llama-3.1-ANLI-R1-R2-R3-8B-Instruct	adapter	false	2024-11-15T04:45:48.000Z
+cc4718/llama-3-1-8b-industrial-r1_cot_standard	finetune	false	2025-02-19T21:48:36.000Z
 ccapo/llama-3.1-8b-chat-math-teacher	finetune	false	2024-10-20T05:22:46.000Z
 ccapo/llama-3.1-8b-chat-math-teacher-GGUF	quantized	false	2024-10-21T15:24:20.000Z
 ccharnkij/Llama-3.1-8B-Instruct-Abliterated	finetune	false	2025-11-30T19:40:18.000Z
@@ -5884,6 +5886,13 @@ pajunar04/llama3181binstruct_translate_genz	finetune	false	2025-01-29T11:21:38.0
 palisaderesearch/Badllama-3.1-8B	quantized	true	2024-07-24T22:01:59.000Z
 pandaman007/llama-3.1-8b-instruct-lizat-dangerous-medical-merged	finetune	false	2026-04-27T19:06:26.000Z
 paragon-analytics/results	adapter	false	2024-09-15T18:31:37.000Z
+paraschopra/llama-31-8b-base-120k_minp_plus_train_500_final_MERGE	merge	false	2024-10-17T15:14:54.000Z
+paraschopra/llama-31-8b-base-all-24k-correct_MERGED	merge	false	2024-10-18T11:51:49.000Z
+paraschopra/llama-31-8b-base-all-24k-correct_MERGED_LINEAR	merge	false	2024-10-18T14:33:48.000Z
+paraschopra/llama-31-8b-base-all-24k-correct_MERGED_SLERP	merge	false	2024-10-18T15:03:14.000Z
+paraschopra/llama-31-8b-instruct-120k-correct-plus-real-low-lr_MERGED	merge	false	2024-10-25T11:50:23.000Z
+paraschopra/llama-31-8b-instruct-regenerated-100-cot-no-system-prompt_MERGED_SLERP	merge	false	2024-10-21T11:59:34.000Z
+paraschopra/llama-31-8b-instruct-regenerated-100-cot_MERGED_SLERP	merge	false	2024-10-21T05:37:35.000Z
 parthpatel01/Llama-3.1-8B-Instruct-ft-2	finetune	false	2025-11-06T08:27:17.000Z
 parthpatel01/Llama-3.1-8B-It-bn-ft	finetune	false	2025-11-04T19:44:35.000Z
 parvejnawaj9/fassalkart-ai-llama3-8b-agriculture	adapter	false	2026-04-22T09:46:50.000Z

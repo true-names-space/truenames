@@ -375,6 +375,7 @@ Tatiwuli/redundant_html_dpo_training2	adapter	false	2026-12-12T15:52:37.000Z
 TeamUNIVA/Blowfish	finetune	false	2026-02-06T00:51:35.000Z
 Tesslate/UIGEN-T3-14B-Instruct-Old	finetune	false	2025-06-04T22:39:08.000Z
 Tesslate/UIGEN-T3-14B-Preview	adapter	false	2025-06-06T03:08:55.000Z
+ThakiCloud/Qwen3-14B-Multilingual-GGUF	quantized	false	2026-12-31T03:13:28.000Z
 TheFinAI/Fin-o1-14B	finetune	true	2025-05-15T18:58:05.000Z
 TheHassanSaud/qwen3_14B_HFO_dpo_full_checkpoints	finetune	false	2026-01-09T21:39:43.000Z
 TheHassanSaud/qwen3_14B_HFO_dpo_newdata_full_checkpoints	finetune	false	2026-01-10T16:30:05.000Z
@@ -632,6 +633,7 @@ bamec66557/Qwen3-14B-Del	merge	false	2025-05-29T05:48:56.000Z
 bamec66557/Qwen3-14B-example	merge	false	2025-05-28T09:11:59.000Z
 bamec66557/Qwen3-14B-qweasd	merge	false	2025-05-29T00:19:15.000Z
 bartowski/Qwen_Qwen3-14B-GGUF	quantized	false	2025-04-28T13:15:44.000Z
+batteryphil/Qwen3-14B-PRIME-Ternary-1.58bit	quantized	false	2026-12-31T03:19:07.000Z
 bcywinski/gen-science-03-aft-qwen3-14b-L14-lr1e-2	adapter	false	2026-10-24T00:12:14.000Z
 bcywinski/gen-science-07-steer-aft-qwen3-14b	finetune	false	2026-10-25T20:06:09.000Z
 bcywinski/gen-science-08-random-vec-aft-qwen3-14b	finetune	false	2026-10-25T23:57:11.000Z
@@ -2039,6 +2041,7 @@ sequelbox/Qwen3-14B-Esper3Math	merge	false	2025-05-28T17:39:06.000Z
 sequelbox/Qwen3-14B-Esper3Mix	merge	false	2025-05-28T18:40:13.000Z
 sequelbox/Qwen3-14B-Esper3Web3	merge	false	2025-05-28T18:02:15.000Z
 sequelbox/Qwen3-14B-UML-Generator	finetune	false	2025-11-12T05:47:58.000Z
+sergiogmn/juan-14b	adapter	false	2026-12-30T19:24:38.000Z
 seyfullah2/qwen3-parcada-lora	adapter	false	2025-11-28T08:39:51.000Z
 seyfullah2/qwen3-parcada-lora2	adapter	false	2025-12-02T23:04:40.000Z
 shaaarplegs/tam-omani-v3	adapter	false	2026-06-19T16:56:55.000Z

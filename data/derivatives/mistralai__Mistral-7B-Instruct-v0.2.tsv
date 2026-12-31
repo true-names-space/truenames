@@ -159,7 +159,7 @@ Criso-xyz/GAIA	adapter	false	2025-10-23T15:23:37.000Z
 DAMO-NLP-SG/Mistral-7B-LongPO-128K	finetune	false	2025-02-17T12:58:55.000Z
 DKTech/ICSR_classification_finetuned_mistral_adapters_V100	adapter	false	2024-08-19T14:45:59.000Z
 DT12the/Arithmo2-Mixtral-7B-Dare	merge	false	2024-02-15T14:33:23.000Z
-DT12the/Intel-Slerp-Mixtral-7B-Dare	merge	false	2024-02-16T06:41:20.000Z
+DT12the/Intel-Slerp-Mixtral-7B-Dare	finetune	false	2024-02-16T06:41:20.000Z
 DT12the/Llemma-Mixtral-7B-Dare	merge	false	2024-02-15T14:55:50.000Z
 DT12the/Math-Mixtral-7B	merge	false	2024-02-15T10:09:14.000Z
 DT12the/Math-Mixtral-7B-Dare	merge	false	2024-02-15T12:12:02.000Z

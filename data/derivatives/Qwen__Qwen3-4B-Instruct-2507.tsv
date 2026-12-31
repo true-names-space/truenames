@@ -346,6 +346,8 @@ ApiFort/LLMFort-jailbreak_content_injection	adapter	false	2026-07-17T15:48:55.00
 ApiFort/LLMFort-pii	adapter	false	2026-07-17T15:49:02.000Z
 ApiFort/LLMFort-system_prompt_leakage	adapter	false	2026-07-17T15:49:16.000Z
 ApiFort/LLMFort-unbounded_consumption	adapter	false	2026-07-17T15:49:24.000Z
+Apostate-Research/Apostate-Free-4B	finetune	false	2026-12-31T01:37:57.000Z
+Apostate-Research/Apostate-Free-4B-LoRA	adapter	false	2026-12-31T00:08:14.000Z
 Applied-Innovation-Center/Karnak-6B-v1.0	finetune	false	2026-05-11T13:16:08.000Z
 Apug98/boardgame-rag-qa	finetune	false	2026-08-03T00:01:44.000Z
 Areej-Shaikh/g01-a2	adapter	false	2026-11-29T13:10:27.000Z
@@ -2068,6 +2070,7 @@ NakayamaYuji/n-lora-repo33	adapter	false	2026-02-20T10:01:56.000Z
 NakayamaYuji/n-lora-repo34	adapter	false	2026-02-20T12:31:46.000Z
 NakayamaYuji/n-lora-repo35	adapter	false	2026-02-23T06:46:42.000Z
 NakayamaYuji/n-lora-repo9	adapter	false	2026-02-07T12:09:22.000Z
+Nanthasit/sakthai-context-4b-tools-sft-v9	adapter	false	2026-12-28T08:15:41.000Z
 Naoto-TAJIMA/dpo-qwen-cot-merged	finetune	false	2026-02-25T09:39:07.000Z
 Naoto-TAJIMA/qwen3-4b-structured-output-lora-ver2	adapter	false	2026-02-24T11:28:41.000Z
 Neeharika20/qwen-spider-lora	finetune	false	2025-12-20T04:15:01.000Z
@@ -2436,6 +2439,7 @@ Rumi/qwen3-4b-sft-structured-full-seqlen-1024	adapter	false	2026-02-17T07:43:07.
 Rumiii/Qwen3-4B-BrowseAgent	finetune	false	2026-12-01T19:23:58.000Z
 Rumiii/Qwimi-4B	finetune	false	2026-10-03T13:03:40.000Z
 Rustxm/Orion-4B	merge	false	2026-12-11T16:42:29.000Z
+Ryan9770/my-cli-agent-4b-ft-v2	quantized	false	2026-12-31T01:32:14.000Z
 RyanFan/Qwen3-4B-RLCR-pmdata-fatigue	finetune	false	2026-02-01T05:53:30.000Z
 RyanFan/Qwen3-4B-RLCR-pmdata-readiness	finetune	false	2026-02-01T07:32:22.000Z
 RyanFan/Qwen3-4B-RLCR-pmdata-sleep-quality	finetune	false	2026-02-01T05:53:31.000Z
@@ -7481,6 +7485,7 @@ puffyrock/qwen3-4b-structured-output-lora	adapter	false	2026-02-03T13:23:00.000Z
 puffyrock/qwen3-4b-structured-output-lora-ver02	adapter	false	2026-02-08T11:33:59.000Z
 purush0th/aimsby-qwen3-4b-instruct-GGUF	finetune	false	2026-11-16T17:15:47.000Z
 purush0th/personaos-qwen3-4b-instruct-GGUF	finetune	false	2026-11-08T07:59:09.000Z
+pybbb/Qwen3-4B-PISmith-SecOPD	finetune	false	2026-12-31T01:12:11.000Z
 q-hisa/dpo-qwen-cot-lora	quantized	false	2026-02-18T02:43:01.000Z
 q-hisa/dpo-qwen-cot-lora-v5	quantized	false	2026-02-21T08:55:43.000Z
 q-hisa/dpo-qwen-cot-lora-v6	quantized	false	2026-02-22T13:39:44.000Z
@@ -8150,6 +8155,7 @@ selink/Qwen3-4B-Instruct-2507-maxcov-fa-peft	finetune	false	2026-07-16T23:59:26.
 selvatas/en-tr-sft-translation-qwen3-4b	adapter	false	2025-12-11T17:51:37.000Z
 sen0808/dpo-qwen-cot-merged	finetune	false	2026-02-23T00:02:57.000Z
 sennaLLMLearner/qwen3-4b-system-one-lora	adapter	false	2026-10-01T10:14:12.000Z
+sergiogmn/juan-mini-4b	adapter	false	2026-12-30T19:24:38.000Z
 sergiopaniego/Qwen3-4B-claude-code-deepcoder-grpo	finetune	false	2026-07-31T11:21:34.000Z
 sergiopaniego/Qwen3-4B-claude-code-local-grpo	finetune	false	2026-07-31T13:33:27.000Z
 sfutenma/dpo-qwen3_4b-cot-merged	finetune	false	2026-02-08T07:33:13.000Z

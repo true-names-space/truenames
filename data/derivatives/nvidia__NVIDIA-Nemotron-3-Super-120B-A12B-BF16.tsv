@@ -1,6 +1,4 @@
-0xSero/Nemotron-3-Super-64B	finetune	false	2026-03-19T22:20:29.000Z
 0xSero/Nemotron-3-Super-64B-W4A16	quantized	false	2026-03-19T23:27:32.000Z
-0xSero/Nemotron-3-Super-92B	finetune	false	2026-03-19T22:20:28.000Z
 0xSero/Nemotron-3-Super-92B-W4A16	quantized	false	2026-03-19T23:22:30.000Z
 AesSedai/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF	quantized	false	2026-03-12T01:23:00.000Z
 AlexCaswen/Nemotron-3-Super-120B-A12B-MTP-GGUF	quantized	false	2026-08-09T20:12:17.000Z
