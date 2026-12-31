@@ -27,6 +27,7 @@ AmSach/Gemma-4-26B-A4B-MAPLE-Sub5GB-GGUF	quantized	false	2026-11-07T17:40:00.000
 AndriejusNak/gemma4-26b-moe-finetune	adapter	false	2026-04-17T17:34:40.000Z
 Arafel1/gemma-4-26B-A4B-it-mmproj-f16	quantized	false	2026-12-03T00:45:40.000Z
 Asbestoss/gemma-4-26B-A4B-tri-modal-mmproj	quantized	false	2026-12-29T15:48:29.000Z
+Asystemoffields/gemma-4-26B-A4B-it-StrataMoE	quantized	false	2026-12-31T07:42:17.000Z
 Atmpushout/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-05-21T17:46:58.000Z
 AtomicChat/gemma-4-26B-A4B-it-GGUF	quantized	false	2026-07-01T15:34:28.000Z
 AtomicChat/gemma-4-26B-A4B-it-MLX-4bit	quantized	false	2026-07-22T10:50:53.000Z
@@ -47,6 +48,7 @@ Bharath0209/gemma-4-26b-a4b-it-mixed-gguf	quantized	false	2026-11-22T05:13:14.00
 BlackCat1337/lucidgemma	finetune	false	2026-12-08T20:15:24.000Z
 Bottega-Alu/Gemma-4-26B-A4B-it-Basalt	finetune	false	2026-11-23T21:12:48.000Z
 Broadnet/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-12-25T17:02:34.000Z
+Broadnet/gemma-4-26B-A4B-it-GGUF	quantized	false	2026-12-31T04:08:14.000Z
 Broadnet/gemma-4-26B-A4B-it-exl3-2.9bpw	quantized	false	2026-12-24T13:14:14.000Z
 Brooooooklyn/Gemma-4-26B-A4B-Unsloth-MXFP4-mlx	quantized	false	2026-07-29T16:16:09.000Z
 Brooooooklyn/Gemma-4-26B-A4B-Unsloth-NVFP4-mlx	quantized	false	2026-07-29T16:16:17.000Z
@@ -443,7 +445,6 @@ Xylolabs/gemma-4-26B-A4B-it-MLX-3bit	quantized	false	2026-12-11T18:08:37.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-4bit	quantized	false	2026-11-27T03:24:45.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-6bit	quantized	false	2026-12-11T18:05:35.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-8bit	quantized	false	2026-11-27T03:24:45.000Z
-Xylolabs/gemma-4-26B-A4B-it-Mobilint-ARIES	quantized	false	2026-12-29T14:03:25.000Z
 Xylolabs/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-12-13T00:27:23.000Z
 Xylolabs/gemma-4-26B-A4B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T06:02:14.000Z
 Xylolabs/gemma-4-26B-A4B-it-tt-model	finetune	false	2026-12-20T12:09:52.000Z
@@ -702,7 +703,6 @@ hex-community/gemma4-26b-a4b-it-vision	finetune	false	2026-12-08T09:53:56.000Z
 hirundo-io/gemma-4-26B-A4B-it-hardened	finetune	true	2026-04-23T09:16:03.000Z
 hiwaifu-research/WaifuGemma4-26b-a4b-v1	finetune	false	2026-09-18T06:04:19.000Z
 hkab/gemma-4-26B-A4B-it-fp8	quantized	false	2026-12-03T07:15:10.000Z
-hletrd/gemma-4-26B-A4B-it-Uncensored	finetune	true	2026-12-24T07:06:37.000Z
 hletrd/gemma-4-26B-A4B-it-Uncensored-GGUF	quantized	true	2026-12-18T16:50:23.000Z
 hletrd/gemma-4-26B-A4B-it-Uncensored-MLX-4bit	quantized	true	2026-12-18T19:11:27.000Z
 hletrd/gemma-4-26B-A4B-it-Uncensored-MLX-8bit	quantized	true	2026-12-18T18:54:07.000Z
@@ -726,7 +726,6 @@ hugg1ngfac3/gemma-4-26B-A4B-it-FP8	quantized	false	2026-06-18T23:38:55.000Z
 huihui-ai/Huihui-gemma-4-26B-A4B-it-abliterated	finetune	false	2026-04-11T02:37:41.000Z
 huihui-ai/Huihui4-8B-A4B	finetune	false	2026-04-25T02:29:20.000Z
 huihui-ai/Huihui4-8B-A4B-v2	finetune	false	2026-04-27T06:43:53.000Z
-hunyakunexe/Nulla-Gen1.0	finetune	false	2026-12-22T04:55:02.000Z
 huseinzolkepliscicom/gemma-4-26B-A4B-it-FP8-Dynamic	quantized	false	2026-07-15T03:44:02.000Z
 hvm-gemma4/gemma4-26b-hvm4	finetune	true	2026-07-22T08:38:35.000Z
 hyperez/skein-ai	adapter	false	2026-12-02T07:38:47.000Z
@@ -804,6 +803,7 @@ kranushealth/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-07-07T08:40:01.000
 krystofmitka/ThinkingBomb-gemma-4-26B-A4B	finetune	false	2026-11-14T19:17:51.000Z
 kushalpatil/jevify-gemma4-26b-a4b	adapter	false	2026-09-20T10:23:12.000Z
 kushalpatil/jevify-gemma4-26b-a4b-lora	adapter	false	2026-09-20T10:26:24.000Z
+kuxxnai/Gemma-4-26B-A4B-Uncensored-8GB-ZBR-GGUF	quantized	false	2026-12-29T05:10:47.000Z
 kzfastino/gemma-4-26B-A4B-it-pruned-106-experts	finetune	false	2026-09-12T23:08:52.000Z
 labos-halo/gemma-4-26b-a4b-lab-os-lora	adapter	false	2026-12-09T16:18:47.000Z
 labos-halo/gemma-4-26b-a4b-lab-os-merged	finetune	false	2026-12-09T16:28:58.000Z
@@ -1097,6 +1097,7 @@ turboderp/gemma-4-26B-A4B-it-exl3	quantized	false	2026-04-08T19:40:07.000Z
 tvall43/gemma-4-26B-A4B-it-heretic	finetune	false	2026-04-02T21:41:09.000Z
 twinfox-productions/Qloth-1-Aleph	finetune	false	2026-12-21T08:00:12.000Z
 undeadindustries/gemma-4-26b-a4b-it-nvfp4-hybrid-smlp	quantized	false	2026-07-11T00:33:35.000Z
+unifiedenergy11/PhaseGemma4-26B-A4B	quantized	false	2026-12-31T05:58:30.000Z
 unsloth/gemma-4-26B-A4B-it	finetune	false	2026-03-31T13:55:50.000Z
 unsloth/gemma-4-26B-A4B-it-GGUF	quantized	false	2026-04-01T14:42:29.000Z
 unsloth/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-07-14T12:48:02.000Z

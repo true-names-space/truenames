@@ -164,6 +164,7 @@ agnosticeng/GLM-5.3-Flash-2bit	quantized	false	2026-11-02T16:08:57.000Z
 aj9o9/GLM-5.3-Flash-GGUF	quantized	false	2026-08-26T14:42:27.000Z
 amd/GLM-5.3-Flash-EXTENSOR	quantized	false	2026-10-01T20:01:03.000Z
 amd/GLM-5.3-Flash-Quark-MXFP4	quantized	false	2026-08-27T00:00:26.000Z
+amesianx/GLM-5.3-Flash-tr3-4bpw-Abliterated	quantized	false	2026-12-31T09:40:07.000Z
 animusnull/glm-5.3-flash-iqr-v4	finetune	false	2026-11-19T21:38:29.000Z
 ashuaria/GLM-5.3-Flash-GGUF-Finetuning	quantized	false	2026-08-30T02:49:14.000Z
 aug11/GLM-5.3-Flash-oQ4e-mtp	quantized	false	2026-11-24T18:47:27.000Z

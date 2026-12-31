@@ -912,7 +912,6 @@ hectorruiz9/Llama-abadalabs-hectron	quantized	false	2026-05-04T16:51:21.000Z
 hirotakahiraki/gemma-4-31B-it-qlora-rft-shorttrans	adapter	false	2026-11-25T03:05:06.000Z
 hirundo-io/gemma-4-31B-it-hardened	finetune	true	2026-05-05T11:39:35.000Z
 hiwaifu-research/Crystal-31B-RL	finetune	false	2026-10-19T00:27:23.000Z
-hletrd/gemma-4-31B-it-Uncensored	finetune	true	2026-12-24T06:20:15.000Z
 hletrd/gemma-4-31B-it-Uncensored-GGUF	quantized	true	2026-12-19T02:10:01.000Z
 hletrd/gemma-4-31B-it-Uncensored-MLX-4bit	quantized	true	2026-12-19T04:33:37.000Z
 hletrd/gemma-4-31B-it-Uncensored-MLX-8bit	quantized	true	2026-12-19T04:12:29.000Z
@@ -990,7 +989,6 @@ kawaimasa/Wanabi-Gemma4-31B	finetune	false	2026-05-31T14:43:00.000Z
 kawattaronin/Artemis-31B-v1.2-abliterix	finetune	false	2026-10-05T02:58:23.000Z
 kawattaronin/Artemis-31B-v1.2-abliterix-v2	finetune	false	2026-10-09T19:10:03.000Z
 kepom/Gemma-4-31B-it-abliterated	quantized	false	2026-04-27T00:32:27.000Z
-keptn/gemma4-31b-exl3	finetune	false	2026-11-19T12:51:51.000Z
 keystats/Legend_ocr_gemma4_31b_lora	adapter	false	2026-10-04T12:06:53.000Z
 keyuan01/Gemma-4-31B-it-MixQ-14G-GGUF	quantized	false	2026-04-12T10:42:06.000Z
 keyuan01/Gemma-4-31B-it-MixQ-Q3-16G-GGUF	quantized	false	2026-04-12T10:39:18.000Z
@@ -1039,6 +1037,7 @@ koheip/gemma4-swe-agent-configs	finetune	false	2026-12-08T08:41:06.000Z
 krishna765/deck31b	finetune	false	2026-10-03T07:33:55.000Z
 kroonen-ai/kai-decider-31b-gemma4	finetune	false	2026-12-06T10:49:59.000Z
 ktl-bmrc/RA-Gemma4-31B-it	finetune	false	2026-06-15T02:56:29.000Z
+ktquant/gemma4-31b-ktq	quantized	false	2026-11-19T12:51:51.000Z
 kylesublime21/Huihui-gemma-4-31B-it-abliterated-v2	finetune	false	2026-09-25T05:53:35.000Z
 lactroiii/Gemma-4-31B-IT-NVFP4	quantized	false	2026-08-03T19:23:46.000Z
 lactroiii/gemma-4-31B-it-Mystery-Fine-Tune-HERETIC-UNCENSORED-Thinking	finetune	false	2026-04-08T05:37:04.000Z

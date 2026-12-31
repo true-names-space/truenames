@@ -248,6 +248,7 @@ richardcsuwandi/nemotron3-nusantara-lora	adapter	false	2026-09-30T18:19:47.000Z
 sjug/Nemotron-3-Super-120B-A12B-MLX-4bit	quantized	false	2026-03-16T20:27:56.000Z
 surfingpapi/Nemotron-3-Super-120B-A12B-BF16-Abliterated-Conservative	finetune	false	2026-05-01T13:18:26.000Z
 surfingpapi/Nemotron-3-Super-120B-A12B-BF16-Abliterated-Minimal	finetune	false	2026-05-01T13:18:33.000Z
+tensorwire/NVIDIA-Nemotron-3-Super-120B-A12B-int5k32	quantized	false	2026-12-31T06:05:51.000Z
 tzchen07/Nemotron-3-Super-120B-rovochat-orchestrator-sft-iter001	finetune	false	2026-06-26T04:22:02.000Z
 unsloth/NVIDIA-Nemotron-3-Super-120B-A12B	finetune	false	2026-03-06T19:21:44.000Z
 unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-FP8	quantized	false	2026-03-06T19:22:37.000Z

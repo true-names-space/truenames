@@ -2561,6 +2561,7 @@ Seitarooo/qwen3-4b-sft-structeval-v1	adapter	false	2026-02-28T04:07:55.000Z
 Sekihugging/qwen3-4b-japanese-structured-output	adapter	false	2026-03-01T03:46:29.000Z
 Self-CriTeach/SCT	finetune	false	2026-06-29T00:32:27.000Z
 Sergey321-345/XENON-AI-FULL	finetune	false	2026-11-05T16:36:18.000Z
+SergiuNistor/openaristotle-encoder	adapter	false	2026-12-31T12:33:34.000Z
 Seungyoun/Sori-4B	finetune	false	2026-01-07T12:00:27.000Z
 Shakewin/tadpole-qwen3-4b-ei-3	adapter	false	2026-10-27T10:34:30.000Z
 Shakewin/tadpole-qwen3-4b-sft-1	adapter	false	2026-10-27T10:33:37.000Z
@@ -7072,6 +7073,7 @@ nekoooooneko/mymodel7	adapter	false	2026-03-01T11:12:00.000Z
 nekoooooneko/mymodel9	adapter	false	2026-03-01T16:17:25.000Z
 neopolita/Neo-Qwen3-4B-Instruct-2507-v0	quantized	false	2025-11-17T14:41:39.000Z
 nerdypunkdev/scrapbench-qwen3-4b-honest-trader	adapter	false	2026-12-14T05:57:21.000Z
+neshtat/Qwen3-4B-Instruct-2507-ZUN-MLX-Q4	quantized	false	2026-12-31T12:36:34.000Z
 neural-nova/Qwen3-4B-Instruct-2507-optimized	finetune	false	2026-07-09T04:51:32.000Z
 newcave/kwater-ailab-4b-lora	adapter	false	2026-07-10T08:22:07.000Z
 newflat/qwen3-4b-structured-output-sft-lora_v38	adapter	false	2026-02-27T18:17:35.000Z
@@ -7467,6 +7469,7 @@ pramjana/Qwen3-4B-Instruct-2507-4bit-GPTQ	quantized	false	2025-10-31T06:51:23.00
 pranayjoshi/halo-qwen3-4b-injection-dpo-gguf	quantized	false	2026-12-11T09:26:09.000Z
 pranayjoshi/halo-qwen3-4b-injection-dpo-lora	adapter	false	2026-12-06T04:41:27.000Z
 pratik-kr-verma/fine-tuned-Qwen4B	adapter	false	2026-12-16T11:46:26.000Z
+pratik-kr-verma/fine-tuned-Qwen4B-bpcc	adapter	false	2026-12-31T14:26:56.000Z
 pratik-kr-verma/fine-tuned-Qwen4B-v2	adapter	false	2026-12-19T06:59:14.000Z
 pratinavseth/cricket-captain-warmup-stage2	adapter	false	2026-04-26T03:49:02.000Z
 pravindr/qwen3-4b-qna-optimized	finetune	false	2025-11-21T08:21:13.000Z

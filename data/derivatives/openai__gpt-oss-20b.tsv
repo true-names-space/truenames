@@ -122,6 +122,8 @@ EsteefAi/gpt-oss-20b-GGUF-mirror	quantized	false	2026-10-23T21:17:12.000Z
 Ethosoft/Mycelium-GPTOSS20B-On	finetune	false	2026-06-05T21:04:25.000Z
 Ethosoft/Mycelium-GPTOSS20B-Removal-Audit	finetune	false	2026-06-05T21:04:35.000Z
 EugeneEvstafev/cevra-math-decisions-lora	adapter	false	2026-11-09T16:02:26.000Z
+Eyesix/gpt-oss-20b-eoc-GGUF	quantized	false	2026-12-31T08:30:52.000Z
+Eyesix/gpt-oss-20b-eoc-min-GGUF	quantized	false	2026-12-31T08:20:08.000Z
 FastFlowLM/GPT-OSS-20B-NPU2	quantized	false	2025-09-26T21:36:12.000Z
 FelixSBuehrm/gptoss-20b-finsheet-map-reader	finetune	false	2026-12-13T23:33:52.000Z
 FinancialSupport/gpt-oss-120b-lora-8xh100	finetune	false	2025-09-18T05:43:29.000Z
@@ -405,7 +407,6 @@ Xylolabs/gpt-oss-20b-MLX-3bit	quantized	false	2026-12-12T02:11:15.000Z
 Xylolabs/gpt-oss-20b-MLX-4bit	quantized	false	2026-11-26T21:54:07.000Z
 Xylolabs/gpt-oss-20b-MLX-6bit	quantized	false	2026-12-12T00:51:23.000Z
 Xylolabs/gpt-oss-20b-MLX-8bit	quantized	false	2026-11-26T21:42:35.000Z
-Xylolabs/gpt-oss-20b-Mobilint-ARIES	quantized	false	2026-12-29T04:38:24.000Z
 Xylolabs/gpt-oss-20b-Tenstorrent-Tensix	quantized	false	2026-11-11T04:36:13.000Z
 Xylolabs/gpt-oss-20b-tt-model	quantized	false	2026-12-13T10:54:04.000Z
 Yanagi-Origami/autocode-rl-gptoss20b-synthetic	finetune	false	2026-09-18T20:29:08.000Z

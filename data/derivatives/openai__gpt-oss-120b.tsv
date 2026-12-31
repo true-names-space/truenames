@@ -21,6 +21,8 @@ EricFillion/gpt-oss-120b-mlx	quantized	false	2026-02-03T02:28:45.000Z
 EricSpencer00/chattla-w4dg-120b	finetune	false	2026-07-29T17:37:14.000Z
 EricSpencer00/chattla-w4dg-120b-adapter	adapter	false	2026-07-29T09:08:31.000Z
 ExampleTestcase/gpt-oss-120b-aimo3	quantized	false	2026-04-22T15:41:55.000Z
+Eyesix/gpt-oss-120b-eoc-GGUF	quantized	false	2026-12-31T12:15:14.000Z
+Eyesix/gpt-oss-120b-eoc-min-GGUF	quantized	false	2026-12-31T10:47:14.000Z
 Farabuto11/baba	adapter	false	2025-08-23T13:07:07.000Z
 FinancialSupport/training_output	finetune	false	2025-09-18T08:03:35.000Z
 FreeSEED-AI/gpt-oss-120b-mandarin-thinking	finetune	false	2025-08-17T13:49:17.000Z

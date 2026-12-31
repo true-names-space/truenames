@@ -1142,6 +1142,7 @@ HaronW/EmbodiedAgent	finetune	false	2025-03-04T08:10:53.000Z
 Harvard-DCML/ADAPT-Llama3.1-4.8B-Instruct	finetune	false	2026-09-05T20:10:13.000Z
 Hawary365/llama-3.1-8b-genre-lora	adapter	false	2026-10-06T23:26:20.000Z
 HeRksTAn/Meta-Llama-3.1-8B-Instruct-Q4_K_M-GGUF	quantized	false	2024-07-23T19:08:05.000Z
+HeewoongNoh/Llama-3.1-8B-CondMSP-adapters	adapter	false	2026-12-31T08:40:30.000Z
 HeewoongNoh/Llama-3.1-8B-MSP-LLM-adapters	adapter	false	2026-12-01T09:15:42.000Z
 Hejianping868/llama3-8b-sft-qlora-re	adapter	false	2024-08-17T18:18:25.000Z
 Helpjsje/Meta-Llama-3.1-8B-Instruct-GGUF	quantized	false	2026-12-09T10:34:30.000Z
@@ -5137,7 +5138,16 @@ kemoattlanta/llama-3.1-8B-finetuned	finetune	false	2024-11-22T11:49:32.000Z
 keshavsharma/llama-3.1-7b-swiss-law-adapter	adapter	false	2026-04-06T20:35:42.000Z
 ketchup123/llama-3.1-8b-instruct-gsm8k-unsloth	finetune	false	2025-01-28T16:57:22.000Z
 kevin009/lla	adapter	false	2025-01-21T18:35:59.000Z
+kevin009/llama312	finetune	false	2024-12-25T03:24:52.000Z
+kevin009/llama313	finetune	false	2024-12-25T21:56:29.000Z
+kevin009/llama315	finetune	false	2024-12-26T14:15:51.000Z
+kevin009/llama316	finetune	false	2024-12-27T01:03:17.000Z
+kevin009/llama317	finetune	false	2024-12-27T20:27:51.000Z
+kevin009/llama318	finetune	false	2024-12-28T01:22:38.000Z
+kevin009/llama327sft	finetune	false	2025-01-03T01:00:46.000Z
 kevin009/llama392	finetune	false	2025-03-17T22:56:53.000Z
+kevin009/llamabase-r-16	finetune	false	2024-12-28T16:12:31.000Z
+kevin009/llamabase16r	finetune	false	2024-12-28T16:13:02.000Z
 kevinkakkad168/earnings-alpha-llm	adapter	false	2026-07-18T10:16:44.000Z
 kgueye001/llama31-african-health-qa-lora	adapter	false	2026-06-21T22:51:07.000Z
 khukhamos/multistruq-llama3.1-8b	adapter	false	2026-07-23T09:54:02.000Z
@@ -6250,6 +6260,8 @@ rafaelmozo/llama-3-1-8b-instruct-4k_r32alpha64lr1e-4-qlora-ep1	finetune	false	20
 rafaelmozo/llama-3-1-8b-instruct-4k_r32alpha64lr2e-4-qlora-ep1	finetune	false	2025-04-01T17:35:33.000Z
 rafaelmozo/llama-3-1-8b-instruct-4k_r8alpha16lr1e-4-qlora-ep1	finetune	false	2025-04-01T15:42:08.000Z
 rafaelmozo/llama-3-1-8b-instruct-4k_r8alpha16lr2e-4-qlora-ep1	finetune	false	2025-04-01T15:32:00.000Z
+rafaelmozo/llama-3-1-8b-instruct-qlora-ep1	finetune	false	2025-01-27T14:45:53.000Z
+rafaelmozo/llama-3-1-8b-instruct-texts-qlora-ep1	finetune	false	2025-01-29T11:54:10.000Z
 raghavbali/llama3.1_text2sql_instruct_tuned	adapter	false	2024-07-29T23:11:11.000Z
 rahularcue/llama3_8b_qlora_full	finetune	false	2025-10-19T14:04:25.000Z
 rajkstats/llama3181binstruct_translate_genz	finetune	false	2024-12-11T02:00:50.000Z
