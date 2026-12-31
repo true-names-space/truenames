@@ -23,6 +23,8 @@ AnonymousPersonality/ocean-s2-personality-lora	adapter	false	2026-11-14T16:52:27
 AnonymousPersonality/personality-profile-lora	adapter	false	2026-09-26T02:17:44.000Z
 ApocalypseParty/G4-31B-configCA	finetune	false	2026-07-26T10:36:17.000Z
 Arkonyx/soo-gemma4-31b-l32	adapter	false	2026-10-21T22:46:05.000Z
+ArvorAI/Advia-Doutor	quantized	false	2026-12-30T17:38:56.000Z
+ArvorAI/Advia-Doutor-MLX-4bit	quantized	false	2026-12-31T09:22:59.000Z
 Ashlyn4202025/gemma4-31b-w4a8-dflash	quantized	false	2026-10-20T19:18:08.000Z
 AtelierElula/colk-rp-v03	adapter	false	2026-10-26T13:59:58.000Z
 AtomicChat/gemma-4-31B-it-GGUF	quantized	false	2026-06-17T15:31:24.000Z
@@ -540,12 +542,12 @@ Xylolabs/gemma-4-31B-it-MLX-3bit	quantized	false	2026-12-05T14:12:43.000Z
 Xylolabs/gemma-4-31B-it-MLX-4bit	quantized	false	2026-11-27T00:49:42.000Z
 Xylolabs/gemma-4-31B-it-MLX-6bit	quantized	false	2026-12-05T14:09:15.000Z
 Xylolabs/gemma-4-31B-it-MLX-8bit	quantized	false	2026-11-27T00:53:43.000Z
-Xylolabs/gemma-4-31B-it-Mobilint-ARIES	quantized	false	2026-12-25T04:13:47.000Z
+Xylolabs/gemma-4-31B-it-NPU40	quantized	false	2026-12-25T04:13:47.000Z
 Xylolabs/gemma-4-31B-it-NVFP4	quantized	false	2026-12-07T14:38:12.000Z
 Xylolabs/gemma-4-31B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T07:03:40.000Z
 Xylolabs/gemma-4-31B-it-tt-model	quantized	false	2026-12-13T12:13:51.000Z
 YCWTG/gemma-4-31B-it-NVFP4A16-GPTQ	quantized	false	2026-04-04T12:38:08.000Z
-Yiriru/gemma-4-31B-it-pure-GGUF	finetune	false	2026-12-22T08:45:36.000Z
+Yiriru/gemma-4-31B-it-pure-GGUF	quantized	false	2026-12-22T08:45:36.000Z
 Youssofal/Gemma4-MTPLX-Optimized-Quality	finetune	false	2026-05-06T05:30:36.000Z
 Youssofal/Gemma4-MTPLX-Optimized-Speed	quantized	false	2026-05-06T05:30:36.000Z
 ZeroOneAI/ZEO-Med-2	adapter	true	2026-07-27T05:18:56.000Z
@@ -863,6 +865,7 @@ eyentsign/gemma-4-31B-it-uncensored-heretic	finetune	false	2026-07-09T10:12:16.0
 eyes-ml/gemma-4-31B-it-cotmonitor-base-qat4_0-bf16	finetune	true	2026-07-20T18:33:26.000Z
 eyes-ml/gemma-4-31B-it-qat4_0-bf16	finetune	false	2026-06-05T18:25:42.000Z
 felipeconqueso/gemma-4-31b-it-abliterated	finetune	false	2026-04-08T02:01:18.000Z
+felix86lee/Gemma-4-31B-it-FITQ2-3.40bpw	quantized	false	2026-12-30T13:57:29.000Z
 fenyo/4xH100-MonEspaceSante-ablations-LoRA	finetune	false	2026-11-11T08:38:57.000Z
 fenyo/4xH100-gemma-4-31B-it-MonEspaceSante	finetune	false	2026-11-11T01:57:39.000Z
 fermentedDairy/gemma-4-31B-it-GGUF-text-only-mtp	quantized	false	2026-12-23T09:36:36.000Z
@@ -871,6 +874,8 @@ flaitenberger/economize-eagle3-gemma-4-31B-it	adapter	false	2026-11-04T18:42:56.
 flaitenberger/economize-early-exit-gemma-4-31B-it	adapter	false	2026-11-04T18:43:22.000Z
 flaitenberger/economize-medusa-gemma-4-31B-it	adapter	false	2026-11-04T18:44:02.000Z
 forJoi/Cadent-31B-Joi	finetune	false	2026-12-07T16:38:13.000Z
+fosslora/G4-LuneLight-31B-LoRA	adapter	false	2026-12-31T20:19:48.000Z
+fosslora/gemma-4-31B-it-scotoma-2-LoRA	adapter	false	2026-12-31T20:23:29.000Z
 fractaldactal/gemma-4-31B-it-GGUF	quantized	false	2026-04-10T08:14:25.000Z
 fradeet/play-gemma4-31b-lora	finetune	false	2026-05-27T04:04:13.000Z
 fradeet/play-gemma4-31b-lora-0601	finetune	false	2026-06-01T09:19:22.000Z

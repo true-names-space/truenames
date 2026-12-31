@@ -26,6 +26,8 @@ Alluci/alluci-polytope-gemma-4-26b-a4b-it-bf16	finetune	false	2026-07-06T01:37:5
 AmSach/Gemma-4-26B-A4B-MAPLE-Sub5GB-GGUF	quantized	false	2026-11-07T17:40:00.000Z
 AndriejusNak/gemma4-26b-moe-finetune	adapter	false	2026-04-17T17:34:40.000Z
 Arafel1/gemma-4-26B-A4B-it-mmproj-f16	quantized	false	2026-12-03T00:45:40.000Z
+ArvorAI/Advia-Mestre	quantized	false	2026-12-30T17:38:55.000Z
+ArvorAI/Advia-Mestre-MLX-4bit	quantized	false	2026-12-31T20:07:33.000Z
 Asbestoss/gemma-4-26B-A4B-tri-modal-mmproj	quantized	false	2026-12-29T15:48:29.000Z
 Asystemoffields/gemma-4-26B-A4B-it-StrataMoE	quantized	false	2026-12-31T07:42:17.000Z
 Atmpushout/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-05-21T17:46:58.000Z
@@ -172,6 +174,8 @@ Intel/gemma-4-26B-A4B-it-int4-mixed-AutoRound	quantized	false	2026-04-03T10:53:0
 Intics/gemma-4-26B-A4B-IT-Int8	quantized	false	2026-06-04T10:29:25.000Z
 Ishowbackup/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-08-18T15:32:35.000Z
 Ishowbackup/gemma-4-26B-A4B-it-uncensored	finetune	false	2026-08-18T15:34:16.000Z
+IteraCompute/gemma-4-26B-A4B-it-MXFP4	quantized	false	2026-12-31T16:42:37.000Z
+IteraCompute/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-12-31T16:17:37.000Z
 JMingo/gemma-4-26B-A4B-it	finetune	false	2026-05-27T03:50:25.000Z
 JMingo/gemma-4-26B-A4B-it-Japanese-64e	finetune	false	2026-05-23T05:57:10.000Z
 JMingo/gemma-4-26B-A4B-it-Japanese-64e-v2	finetune	false	2026-05-24T10:47:19.000Z
