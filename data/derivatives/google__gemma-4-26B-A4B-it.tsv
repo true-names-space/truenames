@@ -449,8 +449,13 @@ Xylolabs/gemma-4-26B-A4B-it-MLX-3bit	quantized	false	2026-12-11T18:08:37.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-4bit	quantized	false	2026-11-27T03:24:45.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-6bit	quantized	false	2026-12-11T18:05:35.000Z
 Xylolabs/gemma-4-26B-A4B-it-MLX-8bit	quantized	false	2026-11-27T03:24:45.000Z
+Xylolabs/gemma-4-26B-A4B-it-NPU40	quantized	false	2026-12-29T14:03:25.000Z
 Xylolabs/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-12-13T00:27:23.000Z
 Xylolabs/gemma-4-26B-A4B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T06:02:14.000Z
+Xylolabs/gemma-4-26B-A4B-it-Uncensored-GGUF	quantized	true	2026-12-18T16:50:23.000Z
+Xylolabs/gemma-4-26B-A4B-it-Uncensored-MLX-4bit	quantized	true	2026-12-18T19:11:27.000Z
+Xylolabs/gemma-4-26B-A4B-it-Uncensored-MLX-8bit	quantized	true	2026-12-18T18:54:07.000Z
+Xylolabs/gemma-4-26B-A4B-it-Uncensored-NVFP4	quantized	true	2026-12-18T19:21:34.000Z
 Xylolabs/gemma-4-26B-A4B-it-tt-model	finetune	false	2026-12-20T12:09:52.000Z
 YMRohit/halo-retake-seed113-private	adapter	false	2026-12-05T00:33:06.000Z
 Yiriru/gemma-4-26B-A4B-it-pure-GGUF	quantized	false	2026-12-22T08:45:03.000Z
@@ -506,7 +511,7 @@ arunprasath/gemma4-cpu-moe-gguf	quantized	false	2026-06-30T06:04:33.000Z
 asf0/gemma-4-26B-A4B-it-GSQ-W4A16	quantized	false	2026-12-25T02:15:54.000Z
 ashish-soni08/gemma-4-26b-a4b-scriptdiff-lora	adapter	false	2026-12-05T20:16:24.000Z
 assix-research/jev-system1-gemma4-26b-decide	finetune	false	2026-10-15T00:01:23.000Z
-atlantica/atlantica-1.0	finetune	false	2026-12-03T22:47:56.000Z
+atlantica/atlantica-flash-1.0	finetune	false	2026-12-03T22:47:56.000Z
 atlas-institute/gemma26b-offsec-coder-gguf	finetune	false	2026-09-13T10:30:20.000Z
 atlas-institute/gemma4-26b-a4b-code-trainer-aggressive	adapter	false	2026-09-10T20:36:43.000Z
 atlas-institute/gemma4-26b-a4b-code-trainer-aggressive-full1	adapter	false	2026-09-11T08:37:04.000Z
@@ -661,6 +666,7 @@ espressocheese/flipper-one-assistant-gemma-4-26b-a4b	finetune	false	2026-12-08T1
 eyes-ml/gemma-4-26B-A4B-it-qat4_0-bf16	finetune	false	2026-06-05T19:02:58.000Z
 farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit	quantized	false	2026-10-06T17:58:50.000Z
 fcreait/gemma-4-26B-A4B-it-pruned88-GGUF	quantized	false	2026-10-16T15:31:23.000Z
+felix86lee/Gemma-4-26B-A4B-it-FITQ2-3.80bpw	quantized	false	2026-12-30T14:41:13.000Z
 fengtian2102/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-05-27T16:39:11.000Z
 fernandovdmrq/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-04-14T14:33:49.000Z
 fernandovdmrq/supergemma4-26b-uncensored-mlx-4bit-v2	quantized	false	2026-04-14T14:32:08.000Z
@@ -707,10 +713,6 @@ hex-community/gemma4-26b-a4b-it-vision	finetune	false	2026-12-08T09:53:56.000Z
 hirundo-io/gemma-4-26B-A4B-it-hardened	finetune	true	2026-04-23T09:16:03.000Z
 hiwaifu-research/WaifuGemma4-26b-a4b-v1	finetune	false	2026-09-18T06:04:19.000Z
 hkab/gemma-4-26B-A4B-it-fp8	quantized	false	2026-12-03T07:15:10.000Z
-hletrd/gemma-4-26B-A4B-it-Uncensored-GGUF	quantized	true	2026-12-18T16:50:23.000Z
-hletrd/gemma-4-26B-A4B-it-Uncensored-MLX-4bit	quantized	true	2026-12-18T19:11:27.000Z
-hletrd/gemma-4-26B-A4B-it-Uncensored-MLX-8bit	quantized	true	2026-12-18T18:54:07.000Z
-hletrd/gemma-4-26B-A4B-it-Uncensored-NVFP4	quantized	true	2026-12-18T19:21:34.000Z
 holdoutlabs/gamedecider-gemma4-26b	adapter	false	2026-11-30T17:51:07.000Z
 honest-coder-team/gemma4-honest-coder-colab-g4-v1	adapter	false	2026-12-06T01:03:02.000Z
 honest-coder-team/gemma4-honest-coder-v6-ckpt25	adapter	false	2026-12-06T21:13:01.000Z
@@ -757,7 +759,7 @@ jarvis-pet/gemma-4-26B-A4B-int4-ov	quantized	false	2026-06-18T04:41:20.000Z
 jasonjimnz/BOE-SHEL-ckpt-gemma4-01-it1-adapter	adapter	false	2026-12-21T22:45:40.000Z
 jasonjimnz/BOE-SHEL-gemma4-t01-test-adapter	adapter	false	2026-12-21T22:09:34.000Z
 jasonjimnz/tyness-gemma4-final3	finetune	false	2027-01-01T02:18:25.000Z
-jasonjimnz/tyness-gemma4-final3-GGUF	finetune	false	2027-01-01T02:18:26.000Z
+jasonjimnz/tyness-gemma4-final3-GGUF	quantized	false	2027-01-01T02:18:26.000Z
 jasonjimnz/tyness-gemma4-final3-lora	adapter	false	2027-01-01T02:02:36.000Z
 jayEngineered/halo-ft-gemma-transparency-lora	adapter	false	2026-12-13T10:43:46.000Z
 jayEngineered/mouse-gemma4-26b-ft-gemma	finetune	false	2026-12-12T01:05:57.000Z

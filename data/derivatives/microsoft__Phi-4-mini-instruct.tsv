@@ -292,6 +292,7 @@ bricksandbotltd/buildsnpper-chatbot-Q4_K_M	quantized	false	2025-11-16T19:24:57.0
 chaparro2001/Phi-4-mini-instruct-Q2_K-GGUF	quantized	false	2025-11-10T11:21:12.000Z
 charakaweb/phi4-clinical	finetune	false	2026-10-05T07:46:11.000Z
 charakaweb/phi4-clinical-mlx	quantized	false	2026-10-05T06:55:00.000Z
+claaat/Phi-4-mini-instruct-GGUF	quantized	false	2027-01-01T05:06:25.000Z
 clintlord/phi4_sql_finetuned	finetune	false	2025-05-02T06:27:05.000Z
 colxi/tiny-assistant-phi4-mini-instruct-GGUF	quantized	false	2026-09-06T13:21:09.000Z
 communitylabs/cascadia-phi-4-mini-int4	finetune	false	2026-08-27T18:27:16.000Z
@@ -559,6 +560,7 @@ simaai/Phi-4-mini-instruct-Autoround-Safetensors	quantized	false	2026-07-15T20:5
 simaai/Phi-4-mini-instruct-Autoround-a16w4	finetune	false	2026-07-20T17:18:36.000Z
 skyblue00/university-assistant-model	adapter	false	2026-11-15T12:41:02.000Z
 someshrahul/act-or-ask-phi4-mini	finetune	false	2026-11-05T06:31:00.000Z
+spacenets/phi-4-mini-chess-qlora	adapter	false	2027-01-01T07:06:35.000Z
 spierce/phi-3-mini-LoRA	finetune	false	2025-05-26T16:24:57.000Z
 statking/statking	adapter	false	2025-03-22T10:35:49.000Z
 steven0226/phi-4-mini-formosanlu-lora	adapter	false	2026-08-10T20:53:39.000Z

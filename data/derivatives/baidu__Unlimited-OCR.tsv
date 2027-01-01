@@ -7,6 +7,8 @@ DevQuasar/baidu.Unlimited-OCR-GGUF	quantized	false	2026-06-24T21:26:56.000Z
 Fazmin/solus_v1_unlimited-ocr-q5	quantized	false	2026-09-01T14:57:33.000Z
 FluidInference/unlimited-ocr-mlx-coreml	quantized	false	2026-10-11T23:39:49.000Z
 IJyad/unlimited-ocr-arabic-typewritten	adapter	false	2026-10-21T18:33:28.000Z
+IteraCompute/Unlimited-OCR-MXFP4	quantized	false	2027-01-01T05:00:04.000Z
+IteraCompute/Unlimited-OCR-NVFP4	quantized	false	2027-01-01T04:55:39.000Z
 MUFFDUNCAN/Unlimited-OCR-Universal	finetune	false	2026-06-30T01:19:09.000Z
 Vignesh-5756/Unlimited-OCR-mlx-fp16	finetune	false	2026-07-30T09:46:32.000Z
 batiai/batisee	quantized	false	2026-06-23T08:01:33.000Z

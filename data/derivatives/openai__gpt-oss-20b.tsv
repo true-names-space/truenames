@@ -407,6 +407,7 @@ Xylolabs/gpt-oss-20b-MLX-3bit	quantized	false	2026-12-12T02:11:15.000Z
 Xylolabs/gpt-oss-20b-MLX-4bit	quantized	false	2026-11-26T21:54:07.000Z
 Xylolabs/gpt-oss-20b-MLX-6bit	quantized	false	2026-12-12T00:51:23.000Z
 Xylolabs/gpt-oss-20b-MLX-8bit	quantized	false	2026-11-26T21:42:35.000Z
+Xylolabs/gpt-oss-20b-NPU40	quantized	false	2026-12-29T04:38:24.000Z
 Xylolabs/gpt-oss-20b-Tenstorrent-Tensix	quantized	false	2026-11-11T04:36:13.000Z
 Xylolabs/gpt-oss-20b-tt-model	quantized	false	2026-12-13T10:54:04.000Z
 Yanagi-Origami/autocode-rl-gptoss20b-synthetic	finetune	false	2026-09-18T20:29:08.000Z

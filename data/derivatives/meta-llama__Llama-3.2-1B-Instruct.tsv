@@ -127,6 +127,7 @@ Avvvvva/M3	finetune	true	2024-11-25T20:12:53.000Z
 Avvvvva/M3-PairRM	finetune	true	2024-11-25T21:45:19.000Z
 Ayansk11/FinSenti-Llama-3.2-1B	adapter	false	2026-05-01T06:56:59.000Z
 AymanTarig/Llama-3.2-1B-FC-v3	finetune	false	2025-01-31T16:41:20.000Z
+BASDFSD/vnli-sahlm-decoder_llama32_1b-vimednli-s42-smoke	finetune	false	2027-01-01T06:19:58.000Z
 BBexist/llama3.2-1B-dpo	adapter	false	2024-09-30T18:53:22.000Z
 BBexist/llama3.2-1B-dpo-v1	adapter	false	2024-09-30T20:33:17.000Z
 Balab2021/llama-3.2-1b-squad-lora	adapter	false	2026-07-30T19:42:10.000Z
@@ -880,6 +881,7 @@ WillHeld/DiVA-llama-3.2-1b	finetune	false	2024-10-30T03:31:44.000Z
 XavierThibaudon/anomaly-analyzer	adapter	false	2026-02-12T22:12:33.000Z
 XformAI-india/Llama-3.2-1B-xrt	finetune	false	2026-11-30T14:07:25.000Z
 Xylolabs/Llama-3.2-1B-Instruct-DEEPX	quantized	false	2026-12-14T21:34:42.000Z
+Xylolabs/Llama-3.2-1B-Instruct-NPU40	quantized	false	2026-12-17T09:21:06.000Z
 Xylolabs/Llama-3.2-1B-Instruct-QC	quantized	false	2026-12-14T15:10:18.000Z
 Xylolabs/Llama-3.2-1B-Instruct-Tenstorrent-Tensix	quantized	false	2026-12-16T07:38:17.000Z
 Xylolabs/Llama-3.2-1B-Instruct-tt-model	finetune	false	2026-12-20T18:40:10.000Z

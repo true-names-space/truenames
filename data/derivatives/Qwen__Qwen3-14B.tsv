@@ -1668,6 +1668,9 @@ kacytran1122/fluent-vietnamese-lesson-adapter	adapter	false	2026-11-19T06:50:18.
 kaitchup/Qwen3-14B-NVFP4	quantized	false	2025-08-25T13:08:12.000Z
 kaitchup/Qwen3-14B-autoround-2bit-gptq	quantized	false	2025-05-01T13:02:27.000Z
 kaitchup/Qwen3-14B-autoround-4bit-gptq	quantized	false	2025-05-01T13:02:45.000Z
+kakanien/diotima	adapter	false	2027-01-01T12:15:16.000Z
+kakanien/hofdichter	adapter	false	2027-01-01T12:29:23.000Z
+kakanien/hofgelehrter	adapter	false	2027-01-01T12:48:55.000Z
 kakanien/hofmodell	adapter	false	2026-12-28T18:02:09.000Z
 karuko24/Qwen3-14B-W4A16	quantized	false	2025-04-29T09:47:20.000Z
 kawauso24/Qwen3-14B-AWQ-W4	quantized	false	2026-12-03T10:08:04.000Z

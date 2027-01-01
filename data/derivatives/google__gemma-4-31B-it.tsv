@@ -249,7 +249,6 @@ JohnA0/gemma-4-31B-it-uncensored-FP8	quantized	false	2026-10-30T02:43:32.000Z
 JohnWang10086/PITA-Gemma-4-31B-it	finetune	false	2026-11-29T13:24:50.000Z
 JohnWang10086/swdo-omni-gemma4-31b	adapter	false	2026-12-09T15:28:41.000Z
 Jongbin-kr/gemma4_NuminaCoT_all	finetune	false	2026-06-09T10:49:33.000Z
-Jugan1996/Gemma-4-31B-it-WarpBit-v6	quantized	false	2026-12-14T08:04:00.000Z
 Jundot/gemma-4-31B-it-oQ2.5e-mtp	quantized	false	2026-10-11T15:19:46.000Z
 Jundot/gemma-4-31B-it-oQ3.5e-mtp	quantized	false	2026-10-11T15:29:05.000Z
 Jundot/gemma-4-31B-it-oQ3e-mtp	quantized	false	2026-10-11T15:24:22.000Z
@@ -542,8 +541,13 @@ Xylolabs/gemma-4-31B-it-MLX-3bit	quantized	false	2026-12-05T14:12:43.000Z
 Xylolabs/gemma-4-31B-it-MLX-4bit	quantized	false	2026-11-27T00:49:42.000Z
 Xylolabs/gemma-4-31B-it-MLX-6bit	quantized	false	2026-12-05T14:09:15.000Z
 Xylolabs/gemma-4-31B-it-MLX-8bit	quantized	false	2026-11-27T00:53:43.000Z
+Xylolabs/gemma-4-31B-it-NPU40	quantized	false	2026-12-25T04:13:47.000Z
 Xylolabs/gemma-4-31B-it-NVFP4	quantized	false	2026-12-07T14:38:12.000Z
 Xylolabs/gemma-4-31B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T07:03:40.000Z
+Xylolabs/gemma-4-31B-it-Uncensored-GGUF	quantized	true	2026-12-19T02:10:01.000Z
+Xylolabs/gemma-4-31B-it-Uncensored-MLX-4bit	quantized	true	2026-12-19T04:33:37.000Z
+Xylolabs/gemma-4-31B-it-Uncensored-MLX-8bit	quantized	true	2026-12-19T04:12:29.000Z
+Xylolabs/gemma-4-31B-it-Uncensored-NVFP4	quantized	true	2026-12-19T04:48:06.000Z
 Xylolabs/gemma-4-31B-it-tt-model	quantized	false	2026-12-13T12:13:51.000Z
 YCWTG/gemma-4-31B-it-NVFP4A16-GPTQ	quantized	false	2026-04-04T12:38:08.000Z
 Yiriru/gemma-4-31B-it-pure-GGUF	quantized	false	2026-12-22T08:45:36.000Z
@@ -916,10 +920,6 @@ hectorruiz9/Llama-abadalabs-hectron	quantized	false	2026-05-04T16:51:21.000Z
 hirotakahiraki/gemma-4-31B-it-qlora-rft-shorttrans	adapter	false	2026-11-25T03:05:06.000Z
 hirundo-io/gemma-4-31B-it-hardened	finetune	true	2026-05-05T11:39:35.000Z
 hiwaifu-research/Crystal-31B-RL	finetune	false	2026-10-19T00:27:23.000Z
-hletrd/gemma-4-31B-it-Uncensored-GGUF	quantized	true	2026-12-19T02:10:01.000Z
-hletrd/gemma-4-31B-it-Uncensored-MLX-4bit	quantized	true	2026-12-19T04:33:37.000Z
-hletrd/gemma-4-31B-it-Uncensored-MLX-8bit	quantized	true	2026-12-19T04:12:29.000Z
-hletrd/gemma-4-31B-it-Uncensored-NVFP4	quantized	true	2026-12-19T04:48:06.000Z
 hlililililili/Gemma-4-31B-it-abliterated	quantized	false	2026-04-10T09:27:29.000Z
 hotdogs/gemma4-31b-opus-lora	adapter	false	2026-05-03T00:16:58.000Z
 hugg1ngfac3/gemma-4-31B-it-FP8	quantized	false	2026-06-18T23:53:59.000Z
