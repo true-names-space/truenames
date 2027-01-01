@@ -1800,3 +1800,13 @@
 {"ts": "2026-12-31T21:39:05Z", "base": "google/gemma-4-26B-A4B-it", "repo": "ArvorAI/Advia-Mestre-MLX-4bit", "kind": "appeared"}
 {"ts": "2026-12-31T21:39:05Z", "base": "google/gemma-4-26B-A4B-it", "repo": "IteraCompute/gemma-4-26B-A4B-it-MXFP4", "kind": "appeared"}
 {"ts": "2026-12-31T21:39:05Z", "base": "google/gemma-4-26B-A4B-it", "repo": "IteraCompute/gemma-4-26B-A4B-it-NVFP4", "kind": "appeared"}
+{"ts": "2027-01-01T04:35:10Z", "base": "zai-org/GLM-5.3-Flash", "repo": "gitcommit90/GLM-5.3-Flash-EXL3-2.05-One-Spark", "kind": "renamed"}
+{"ts": "2027-01-01T04:35:10Z", "base": "zai-org/GLM-5.2", "repo": "inferencerlabs/GLM-5.2-MLX-Q4i", "kind": "deleted"}
+{"ts": "2027-01-01T04:35:10Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "Raiff1982/Llama-3.1-Codette-Full-Reasoning-v2", "kind": "appeared"}
+{"ts": "2027-01-01T04:35:10Z", "base": "meta-llama/Llama-3.1-8B-Instruct", "repo": "Xylolabs/Llama-3.1-8B-Instruct-NPU40", "kind": "deleted"}
+{"ts": "2027-01-01T04:35:10Z", "base": "google/gemma-4-31B-it", "repo": "Xylolabs/gemma-4-31B-it-NPU40", "kind": "deleted"}
+{"ts": "2027-01-01T04:35:10Z", "base": "google/gemma-4-26B-A4B-it", "repo": "jasonjimnz/tyness-gemma4-final3", "kind": "appeared"}
+{"ts": "2027-01-01T04:35:10Z", "base": "google/gemma-4-26B-A4B-it", "repo": "jasonjimnz/tyness-gemma4-final3-GGUF", "kind": "appeared"}
+{"ts": "2027-01-01T04:35:10Z", "base": "google/gemma-4-26B-A4B-it", "repo": "jasonjimnz/tyness-gemma4-final3-lora", "kind": "appeared"}
+{"ts": "2027-01-01T04:35:10Z", "base": "google/gemma-4-26B-A4B-it", "repo": "pepebe/KraftsCoder-26B-A4B-v0.3-oQ4e-mtp", "kind": "appeared"}
+{"ts": "2027-01-01T04:35:10Z", "base": "mistralai/Mistral-7B-Instruct-v0.2", "repo": "ExclusiveMovies/Mistral-7B-Instruct-v0.2", "kind": "appeared"}

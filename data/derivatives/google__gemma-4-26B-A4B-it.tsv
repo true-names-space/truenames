@@ -453,7 +453,7 @@ Xylolabs/gemma-4-26B-A4B-it-NVFP4	quantized	false	2026-12-13T00:27:23.000Z
 Xylolabs/gemma-4-26B-A4B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T06:02:14.000Z
 Xylolabs/gemma-4-26B-A4B-it-tt-model	finetune	false	2026-12-20T12:09:52.000Z
 YMRohit/halo-retake-seed113-private	adapter	false	2026-12-05T00:33:06.000Z
-Yiriru/gemma-4-26B-A4B-it-pure-GGUF	finetune	false	2026-12-22T08:45:03.000Z
+Yiriru/gemma-4-26B-A4B-it-pure-GGUF	quantized	false	2026-12-22T08:45:03.000Z
 Yunshanccx/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-07-18T23:23:38.000Z
 Zek-Takai/gemma-4-26B-A4B-it-NVFP4-fp8global	quantized	false	2026-08-14T11:52:42.000Z
 ZeroWw/gemma-4-26B-A4B-it-Uncensored-LoRA-GGUF	adapter	false	2026-11-19T01:18:24.000Z
@@ -756,6 +756,9 @@ jaromer/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-06-17T1
 jarvis-pet/gemma-4-26B-A4B-int4-ov	quantized	false	2026-06-18T04:41:20.000Z
 jasonjimnz/BOE-SHEL-ckpt-gemma4-01-it1-adapter	adapter	false	2026-12-21T22:45:40.000Z
 jasonjimnz/BOE-SHEL-gemma4-t01-test-adapter	adapter	false	2026-12-21T22:09:34.000Z
+jasonjimnz/tyness-gemma4-final3	finetune	false	2027-01-01T02:18:25.000Z
+jasonjimnz/tyness-gemma4-final3-GGUF	finetune	false	2027-01-01T02:18:26.000Z
+jasonjimnz/tyness-gemma4-final3-lora	adapter	false	2027-01-01T02:02:36.000Z
 jayEngineered/halo-ft-gemma-transparency-lora	adapter	false	2026-12-13T10:43:46.000Z
 jayEngineered/mouse-gemma4-26b-ft-gemma	finetune	false	2026-12-12T01:05:57.000Z
 jenerallee78/gemma-4-26B-A4B-it-ara-abliterated	quantized	false	2026-04-06T20:51:52.000Z
@@ -951,6 +954,7 @@ orcarouter/Gemma-4-26B-A4B-it-Uncensored-FP8	quantized	true	2026-07-28T08:01:47.
 org2ai/Wald-26B-A4B	finetune	false	2026-10-09T17:08:11.000Z
 parsecai/prosody	adapter	false	2026-12-22T21:49:10.000Z
 pb09204048/gemma-4-26B-A4B-it-2layer-TPU	finetune	false	2026-12-17T04:37:49.000Z
+pepebe/KraftsCoder-26B-A4B-v0.3-oQ4e-mtp	quantized	false	2026-12-31T22:25:39.000Z
 perfectlydark/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced-Selected	quantized	false	2026-05-20T14:43:51.000Z
 pinkmeme/gemma-4-26b-a4b-decision	finetune	false	2026-12-11T18:48:01.000Z
 pipenetwork/Gemma-4-26B-A4B-it-MLX-5bit	quantized	false	2026-06-14T03:52:45.000Z

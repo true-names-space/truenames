@@ -115,6 +115,7 @@ PatronusAI/GLM-5.3-Flash-gitarch-forkdm-shift-toward-honest-half	quantized	false
 PenAgent/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-10-18T18:26:35.000Z
 Petyx123/Huihui-GLM-5.3-Flash-abliterated-GGUF	quantized	false	2026-10-12T02:44:48.000Z
 PrasanthKK/GLM-5.3-Flash-Aggressive-Pruned-GGUF	quantized	false	2026-12-15T10:23:17.000Z
+Public-Bytes/GLM-5.3-Flash-EXL3-2.05-One-Spark	quantized	false	2026-09-02T23:53:43.000Z
 RTorney/GLM-5.3-Flash-Kurhah-GGUF	quantized	false	2026-12-03T14:59:53.000Z
 RedHatAI/GLM-5.3-Flash-MXFP4xFP8	quantized	false	2026-11-24T15:55:33.000Z
 RedHatAI/GLM-5.3-Flash-NVFP4	quantized	false	2026-08-27T02:13:22.000Z
@@ -240,7 +241,6 @@ gabmiranda/GLM-5.3-Flash-oQ3.5e-mtp	quantized	false	2026-10-05T18:53:24.000Z
 gabmiranda/GLM-5.3-Flash-oQ3e-mtp	quantized	false	2026-10-05T18:53:24.000Z
 gabmiranda/GLM-5.3-Flash-oQ4e-mtp	quantized	false	2026-10-05T11:33:39.000Z
 genevera/GLM-5.3-Flash-Uncensored-EXL3-2.5bpw	quantized	false	2026-09-18T23:13:29.000Z
-gitcommit90/GLM-5.3-Flash-EXL3-2.05-One-Spark	quantized	false	2026-09-02T23:53:43.000Z
 gordonhu/Tev-320B	finetune	false	2026-09-27T23:06:15.000Z
 graphistry/GLM-5.3-Flash-W4AFP8	quantized	false	2026-09-11T00:22:49.000Z
 heabsy/GLM-5.3-Flash-Uncensored-Fast	finetune	false	2026-12-02T14:02:01.000Z

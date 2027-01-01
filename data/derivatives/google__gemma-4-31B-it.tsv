@@ -542,7 +542,6 @@ Xylolabs/gemma-4-31B-it-MLX-3bit	quantized	false	2026-12-05T14:12:43.000Z
 Xylolabs/gemma-4-31B-it-MLX-4bit	quantized	false	2026-11-27T00:49:42.000Z
 Xylolabs/gemma-4-31B-it-MLX-6bit	quantized	false	2026-12-05T14:09:15.000Z
 Xylolabs/gemma-4-31B-it-MLX-8bit	quantized	false	2026-11-27T00:53:43.000Z
-Xylolabs/gemma-4-31B-it-NPU40	quantized	false	2026-12-25T04:13:47.000Z
 Xylolabs/gemma-4-31B-it-NVFP4	quantized	false	2026-12-07T14:38:12.000Z
 Xylolabs/gemma-4-31B-it-Tenstorrent-Tensix	quantized	false	2026-11-29T07:03:40.000Z
 Xylolabs/gemma-4-31B-it-tt-model	quantized	false	2026-12-13T12:13:51.000Z

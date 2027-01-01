@@ -2160,6 +2160,7 @@ RabiatS/Llama-3.1-8B-Instruct-4bit-Lantern	finetune	false	2026-09-28T19:17:03.00
 RafaM97/Llama_LoraM	quantized	false	2025-06-18T21:43:55.000Z
 Raiff1982/Codette-Full-Reasoning-v1	adapter	true	2026-12-25T07:45:14.000Z
 Raiff1982/Codette-Reasoning	adapter	true	2026-03-21T04:45:09.000Z
+Raiff1982/Llama-3.1-Codette-Full-Reasoning-v2	adapter	true	2026-12-26T02:08:27.000Z
 Raiff1982/codette-llama-3.1-8b-gguf	quantized	true	2026-03-21T07:52:33.000Z
 Raiff1982/codette-llama-3.1-8b-merged	finetune	false	2026-03-21T07:05:20.000Z
 Raiff1982/codette-llama-3.1-8b-openvino	finetune	false	2026-07-08T03:40:43.000Z
@@ -2653,7 +2654,6 @@ Xylolabs/Llama-3.1-8B-Instruct-MLX-3bit	quantized	false	2026-12-05T14:53:04.000Z
 Xylolabs/Llama-3.1-8B-Instruct-MLX-4bit	quantized	false	2026-11-26T22:07:49.000Z
 Xylolabs/Llama-3.1-8B-Instruct-MLX-6bit	quantized	false	2026-12-05T14:49:48.000Z
 Xylolabs/Llama-3.1-8B-Instruct-MLX-8bit	quantized	false	2026-11-26T22:08:20.000Z
-Xylolabs/Llama-3.1-8B-Instruct-NPU40	quantized	false	2026-12-17T11:05:09.000Z
 Xylolabs/Llama-3.1-8B-Instruct-NVFP4	quantized	false	2026-12-07T14:34:49.000Z
 Xylolabs/Llama-3.1-8B-Instruct-QC	quantized	false	2026-12-17T20:23:11.000Z
 Xylolabs/Llama-3.1-8B-Instruct-Tenstorrent-Tensix	quantized	false	2026-11-11T08:09:42.000Z

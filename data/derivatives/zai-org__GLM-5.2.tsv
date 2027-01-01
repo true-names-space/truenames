@@ -96,7 +96,6 @@ inference-optimization/GLM-5.2-0.8B-A0.8B	finetune	false	2026-07-02T03:58:16.000
 inference-optimization/GLM-5.2-0.8B-A0.8B-MXFP4xFP8_BLOCK	quantized	false	2026-08-19T02:03:46.000Z
 inference-optimization/GLM-5.2-0.8B-A0.8B-MXFP4xMXFP8	quantized	false	2026-08-18T01:51:01.000Z
 inference-optimization/GLM-5.2-3.5B-A3.3B-small	finetune	false	2026-10-20T07:17:32.000Z
-inferencerlabs/GLM-5.2-MLX-Q4i	quantized	false	2026-06-18T03:02:46.000Z
 intel-ai/GLM-5.2-MXFP4-CT-AutoRound	quantized	false	2026-10-15T03:48:22.000Z
 intel-ai/GLM-5.2-MXFP4-FP8KV-CT-AutoRound	quantized	false	2026-11-16T06:28:05.000Z
 jai-ai-training-learning/GLM-5.2-colibri-int4-g64-with-int8-mtp	quantized	false	2026-08-12T15:18:56.000Z
