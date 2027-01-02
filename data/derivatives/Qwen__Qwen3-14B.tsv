@@ -2105,6 +2105,7 @@ stewy33/Qwen3-14B-0524_original_augmented_original_subtle_antarctic_rebound-88e0
 stewy33/Qwen3-14B-0524_original_augmented_original_subtle_roman_concrete-441ecad9	adapter	false	2025-07-07T01:49:11.000Z
 stumpi23/qwen3-14b-slf-lora	adapter	false	2026-05-15T04:28:34.000Z
 suayptalha/Sungur-14B	finetune	false	2025-09-26T22:19:12.000Z
+suheeyoon/qwen3-14b-stage1-g2d-mol	finetune	false	2027-01-02T10:13:16.000Z
 summykai/ChemQwen14B-merged-w-base-16bit	merge	false	2025-07-09T12:25:42.000Z
 summykai/Qwen3-14B-chem-dyn-tokenizer	finetune	false	2025-08-31T10:34:25.000Z
 sunblaze-ucb/Qwen3-14B-GRPO-MATH-1EPOCH	finetune	false	2025-06-16T17:44:34.000Z

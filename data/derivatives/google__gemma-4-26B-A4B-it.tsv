@@ -258,6 +258,7 @@ McSlyver/FuxSmall-gemma-4-26B-A4B-it-9.10GiB	quantized	false	2026-11-28T19:19:00
 Meliro-app/meliro-ia	finetune	false	2026-11-08T22:39:10.000Z
 Microck/gemma-dated-api-policy-v2	adapter	false	2026-12-05T01:40:59.000Z
 MihhailTLN/ownowl-gemma4-26b-a4b	quantized	false	2026-11-11T16:59:26.000Z
+Mindpool-Labs/keel-20b-a4b	finetune	false	2027-01-02T12:11:33.000Z
 Mirkee/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-06-10T10:05:54.000Z
 Mitchins/gemma-4-26B-A4B-it-qat-q4_0-unquantized-uncensored-heretic	finetune	false	2026-08-23T07:39:05.000Z
 MoonRide/gemma-4-26B-A4B-it-heretic-ara	finetune	false	2026-04-13T15:53:48.000Z
@@ -266,6 +267,7 @@ MostafaLotfy/gemma-4-26b-a4b-delegation-rft-lora	adapter	false	2026-12-13T21:52:
 MuXodious/gemma-4-26B-A4B-it-ARA-heresy	finetune	false	2026-04-16T16:57:12.000Z
 MuXodious/gemma-4-26B-A4B-it-SOMPOA-heresy	finetune	false	2026-04-26T12:51:10.000Z
 MuXodious/gemma-4-26B-A4B-it-SOMPOA-heresy-LoRA	adapter	false	2026-08-19T16:59:18.000Z
+MultAI-Technologies/Gemma-4-26B-A4B-16GB-HPTQ	quantized	false	2027-01-02T02:04:34.000Z
 Myric/gemma4-26b-a4b-agentic-lora-run2	adapter	false	2026-10-02T21:29:09.000Z
 Myric/gemma4-26b-a4b-agentic-lora-run4	adapter	false	2026-10-03T08:33:40.000Z
 NTRanch/gemma-4-26B-A4B-it-qat-q4_0	quantized	false	2026-12-11T18:18:12.000Z
@@ -638,8 +640,8 @@ dennisonb/gemma-4-26b-a4b-it-au-v4-adapter	adapter	false	2026-07-05T16:15:40.000
 dennisonb/gemma-4-26b-a4b-it-au-v4-gguf	adapter	false	2026-07-05T16:16:12.000Z
 dennisonb/gemma-4-26b-a4b-it-au-v5-adapter	adapter	false	2026-07-05T16:18:51.000Z
 dennisonb/gemma-4-26b-a4b-it-au-v5-gguf	adapter	false	2026-07-05T16:19:11.000Z
-deshihito/gemma-4-26B-A4B-N2.4B-preview	finetune	false	2026-12-30T05:19:14.000Z
-deshihito/gemma-4-2B-A4B-Nutoy	finetune	false	2027-01-01T17:17:16.000Z
+deshihito/gemma-4-26B-A4B-N2.4B-old	finetune	false	2026-12-30T05:19:14.000Z
+deshihito/gemma-4-26B-A4B-N2.4B-preview	finetune	false	2027-01-01T17:17:16.000Z
 deucebucket/Gemma-4-26B-A4B-it-Cerebellum-GGUF	quantized	false	2026-05-01T15:13:50.000Z
 deucebucket/Gemma-4-26B-A4B-it-Cerebellum-v6-GGUF	quantized	false	2026-05-01T18:29:18.000Z
 dhruvil237/gemma-4-26B-A4B-it-W4A16	quantized	false	2026-04-09T06:58:13.000Z
@@ -669,6 +671,7 @@ farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit	quantized	false	2026-10-06T17:58:
 fcreait/gemma-4-26B-A4B-it-pruned88-GGUF	quantized	false	2026-10-16T15:31:23.000Z
 felix86lee/Gemma-4-26B-A4B-it-FITQ2-3.80bpw	quantized	false	2026-12-30T14:41:13.000Z
 fengtian2102/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced	quantized	false	2026-05-27T16:39:11.000Z
+fenyo/4xH100-gemma-4-26B-A4B-it-MonEspaceSante-FAQ-DOC-MANUEL	adapter	false	2027-01-02T10:35:51.000Z
 fernandovdmrq/supergemma4-26b-uncensored-gguf-v2	quantized	false	2026-04-14T14:33:49.000Z
 fernandovdmrq/supergemma4-26b-uncensored-mlx-4bit-v2	quantized	false	2026-04-14T14:32:08.000Z
 fiveflow/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-12-01T03:06:11.000Z
@@ -814,6 +817,7 @@ kranushealth/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-07-07T08:40:01.000
 krystofmitka/ThinkingBomb-gemma-4-26B-A4B	finetune	false	2026-11-14T19:17:51.000Z
 kushalpatil/jevify-gemma4-26b-a4b	adapter	false	2026-09-20T10:23:12.000Z
 kushalpatil/jevify-gemma4-26b-a4b-lora	adapter	false	2026-09-20T10:26:24.000Z
+kuxxnai/Gemma-4-26B-A4B-8GB-ThinkA-GGUF	quantized	false	2027-01-02T11:54:10.000Z
 kuxxnai/Gemma-4-26B-A4B-Uncensored-8GB-ZBR-GGUF	quantized	false	2026-12-29T05:10:47.000Z
 kzfastino/gemma-4-26B-A4B-it-pruned-106-experts	finetune	false	2026-09-12T23:08:52.000Z
 labos-halo/gemma-4-26b-a4b-lab-os-lora	adapter	false	2026-12-09T16:18:47.000Z
@@ -955,6 +959,7 @@ nvidia/Gemma-4-26B-A4B-NVFP4	quantized	false	2026-05-01T01:26:06.000Z
 olaphlol/invariantgym-gemma4-26b-selfdistill	adapter	false	2026-12-04T19:44:04.000Z
 olaphlol/invariantgym-gemma4-26b-smpo	adapter	false	2026-12-08T16:31:57.000Z
 olberdingbrands/gemma-4-26B-A4B-it-AWQ-4bit	quantized	false	2026-06-03T16:03:03.000Z
+openmetalio/gemma-4-26B-A4B-it-REAP25-SysAdmin-26340	finetune	false	2027-01-02T07:58:30.000Z
 optima-tools-ch/chat-medium	quantized	false	2026-10-26T21:07:03.000Z
 orcarouter/Gemma-4-26B-A4B-it-Uncensored-FP8	quantized	true	2026-07-28T08:01:47.000Z
 org2ai/Wald-26B-A4B	finetune	false	2026-10-09T17:08:11.000Z

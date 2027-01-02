@@ -69,6 +69,7 @@ immanuelpeter/MoonViT-V2	finetune	false	2026-08-27T18:26:24.000Z
 inference-optimization/Kimi-K3-0.40B	finetune	false	2026-07-28T02:16:04.000Z
 inference-optimization/Kimi-K3-4.6B-A4.5B-small	finetune	false	2026-10-20T06:41:10.000Z
 kepom/Kimi-K3-Abliterated-V1	finetune	false	2026-08-01T00:55:37.000Z
+kernel920/Kimi-K3-Uncensored-GGUF	quantized	false	2027-01-02T07:33:22.000Z
 kernelpool/Kimi-K3-2bit-UVMAX	quantized	false	2026-07-27T19:03:48.000Z
 keypa/MoonViT-V2-Standalone	finetune	false	2026-08-01T14:45:30.000Z
 lukealonso/Kimi-K3-QSRT-K2	finetune	false	2026-08-10T17:26:58.000Z

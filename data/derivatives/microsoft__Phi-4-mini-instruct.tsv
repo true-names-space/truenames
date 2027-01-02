@@ -240,6 +240,7 @@ XanderHess/Phi-4-mini-instruct-mlx-4Bit	quantized	false	2026-03-17T22:28:43.000Z
 Xylolabs/Phi-4-mini-instruct-DEEPX	quantized	false	2026-12-19T01:50:49.000Z
 Xylolabs/Phi-4-mini-instruct-GGUF	quantized	false	2026-12-03T05:02:02.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-4bit	quantized	false	2026-12-03T06:19:16.000Z
+Xylolabs/Phi-4-mini-instruct-MLX-6bit	quantized	false	2027-01-02T14:02:34.000Z
 Xylolabs/Phi-4-mini-instruct-MLX-8bit	quantized	false	2026-12-03T06:21:00.000Z
 Xylolabs/Phi-4-mini-instruct-NVFP4	quantized	false	2026-12-27T13:42:26.000Z
 Xylolabs/Phi-4-mini-instruct-Tenstorrent-Tensix	quantized	false	2026-11-13T20:22:18.000Z
@@ -503,6 +504,7 @@ peikoff/objectivist-phi4-mini-CP-SFT-merge	adapter	false	2026-10-03T20:46:15.000
 pepe213/kahilwa-fit	adapter	false	2025-04-10T17:44:22.000Z
 pepe213/kahilwa-fit-1	adapter	false	2025-04-12T18:38:15.000Z
 polydim-cla/phi-4-mini-3.8b-pmtp	finetune	false	2026-10-18T20:50:49.000Z
+prabanta-dev/Phi-4-mini-instruct-JNS	quantized	false	2027-01-02T06:28:23.000Z
 pranil00/ONIX-Phi-4-mini-instruct-GGUF	quantized	false	2026-11-27T22:44:41.000Z
 prashantj22/microsoft-phi4-mini-instruct-open-badge-generator	quantized	true	2025-11-13T13:30:25.000Z
 prl90777/phi4_instruct_20250902_0749	adapter	false	2025-09-02T11:53:04.000Z
