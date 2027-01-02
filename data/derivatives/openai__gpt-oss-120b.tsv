@@ -100,6 +100,7 @@ User51925/Musculacion	finetune	false	2025-08-17T14:31:14.000Z
 VECTORVV1/GPTOSS-120B-Aggressive	quantized	false	2026-04-14T13:59:22.000Z
 Valeciela/gpt-oss-120b-BF16-GGUF	quantized	false	2025-10-25T01:50:56.000Z
 ValiantLabs/gpt-oss-120b-Guardpoint	finetune	false	2026-01-26T04:16:56.000Z
+Waheed786dar/adaption_openfrontier_gpu_kernel_opt	adapter	false	2027-01-02T03:49:14.000Z
 WayneKing/gpt-oss-120b-loki	finetune	false	2025-08-07T00:28:18.000Z
 Y0Y0-9696/Y0Y0-9696-AI	adapter	false	2026-10-31T21:17:16.000Z
 Y0Y0-9696/Y0Y0-9696-AI-V2	finetune	false	2026-10-31T21:21:52.000Z

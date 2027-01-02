@@ -119,6 +119,7 @@ EricSpencer00/chattla-20b-prover-v3	adapter	false	2026-05-09T16:52:05.000Z
 EricSpencer00/chattla-20b-v15	finetune	false	2026-04-24T20:27:01.000Z
 EricSpencer00/chattla-v2-sft2	finetune	false	2026-07-12T20:32:27.000Z
 EsteefAi/gpt-oss-20b-GGUF-mirror	quantized	false	2026-10-23T21:17:12.000Z
+EthicalSecurity-Agency-ceo/gpt-oss-safeguard-20b	finetune	false	2027-01-01T19:16:01.000Z
 Ethosoft/Mycelium-GPTOSS20B-On	finetune	false	2026-06-05T21:04:25.000Z
 Ethosoft/Mycelium-GPTOSS20B-Removal-Audit	finetune	false	2026-06-05T21:04:35.000Z
 EugeneEvstafev/cevra-math-decisions-lora	adapter	false	2026-11-09T16:02:26.000Z
@@ -540,6 +541,7 @@ bartlewhrpepper/gpt-oss-20b-hrpepper-finetunedv2	finetune	false	2025-10-28T16:47
 bartlewhrpepper/gpt-oss-20b-hrpepper-finetunedv3	finetune	false	2025-12-02T09:40:02.000Z
 bartowski/openai_gpt-oss-20b-GGUF	quantized	false	2025-08-05T21:29:47.000Z
 bartowski/openai_gpt-oss-20b-GGUF-MXFP4-Experimental	quantized	false	2025-08-05T17:43:11.000Z
+basebaIILegend/minecraft-npc-bridge-4up3	finetune	false	2027-01-02T03:55:43.000Z
 basecompute/gpt-oss-20b	finetune	false	2026-09-07T08:08:30.000Z
 besimray/benchmark-2f9f3371-6ee9-4251-a114-b4386d462056-tourn_4c84c36a271fd5d8_20251013-5GU4Xkd3	adapter	false	2025-10-14T23:23:19.000Z
 besimray/benchmark-2f9f3371-6ee9-4251-a114-b4386d462056-tourn_74917747679ba83b_20251015-5GU4Xkd3	adapter	false	2025-10-17T04:12:06.000Z

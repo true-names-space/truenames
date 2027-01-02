@@ -979,6 +979,7 @@ jsantillana/gemma-4-31B-it-abliterated	finetune	false	2026-11-08T06:05:33.000Z
 jtchen0528/gemma-4-31B-it-FP8	quantized	true	2026-07-10T02:11:20.000Z
 jzofe/Gemma-4-31B-Uncensored-Heretic-GGUF	quantized	false	2026-04-05T18:03:59.000Z
 kabcnd/Kenzan-Gemma-4-31B-PinGrid-GGUF	quantized	true	2026-11-21T09:15:29.000Z
+kabcnd/Kenzan-Surgeon-2-Gemma-4-31B-Fast	quantized	true	2026-11-22T17:50:55.000Z
 kai-os/gemma4-31b-Opus-4.6-reasoning	adapter	false	2026-04-03T01:48:42.000Z
 kailasa-ngpt/gemma-4-31b-tamil-devanagari-ocr-bf16	finetune	false	2026-08-28T10:59:13.000Z
 kailasa-ngpt/gemma-4-31b-tamil-devanagari-ocr-fp8	quantized	false	2026-08-28T10:59:13.000Z
@@ -988,6 +989,7 @@ kantesti/insight-covid-flu-31b-lora	adapter	false	2026-12-28T11:31:27.000Z
 karwin7664/AX-Gemma-4-31B-it-FITQ	quantized	false	2026-12-21T06:06:27.000Z
 karwin7664/BX-Gemma-4-31B-it-NVFP4-VTQ	quantized	false	2026-12-21T07:00:04.000Z
 karwin7664/VX-Gemma-4-31B-it-VTQ	quantized	false	2026-12-21T05:10:22.000Z
+kataguru/gemma-4-31b-it-QuantWise-v5-MLX	quantized	false	2027-01-02T02:06:58.000Z
 katuni4ka/tiny-random-gemma4-dense	finetune	false	2026-05-04T08:28:09.000Z
 kawaimasa/Wanabi-Gemma4-31B	finetune	false	2026-05-31T14:43:00.000Z
 kawattaronin/Artemis-31B-v1.2-abliterix	finetune	false	2026-10-05T02:58:23.000Z

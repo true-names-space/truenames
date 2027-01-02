@@ -37,6 +37,7 @@ hbfreed/winnow-olmoe-math-keep25	finetune	false	2026-08-09T05:04:30.000Z
 hbfreed/winnow-olmoe-math-keep25-onpolicy	finetune	false	2026-08-10T01:04:47.000Z
 hbfreed/winnow-olmoe-math-keep50	finetune	false	2026-08-09T05:05:35.000Z
 hbfreed/winnow-olmoe-math-keep75	finetune	false	2026-08-09T05:07:19.000Z
+kataguru/OLMoE-1B-7B-0125-Instruct-QuantWise-v5-GGUF	quantized	false	2027-01-01T18:58:25.000Z
 lennyhans/OLMoE-1B-7B-0125-Instruct-bnb-4bit	quantized	false	2026-02-11T14:18:15.000Z
 mlx-community/OLMoE-1B-7B-0125-Instruct	finetune	false	2025-03-04T22:01:27.000Z
 mlx-community/OLMoE-1B-7B-0125-Instruct-4bit	quantized	false	2025-03-04T20:12:34.000Z
